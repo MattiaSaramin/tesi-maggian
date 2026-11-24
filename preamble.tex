@@ -86,8 +86,8 @@
 
 % --- Websites: separate list after the References (Department guide).
 %     multibib on the same references.bib: \citepweb{key}, \citetweb{key}
-%     (also \citeweb, \citealpweb, \citealtweb, \nociteweb). BibTeX runs on
-%     web.aux as well (see latexmkrc). ------------------------------------
+%     (also \citeweb, \citealpweb, \citealtweb, \nociteweb). latexmk runs
+%     BibTeX on web.aux as well, with no configuration. --------------------
 \usepackage{multibib}
 \newcites{web}{Websites}
 \bibliographystyleweb{apalike}

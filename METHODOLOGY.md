@@ -642,6 +642,28 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   - Non corretto (fuori dal brief): il commento di `preamble.tex` sul
     multibib rinvia a un `latexmkrc` che non esiste (il record del brief 02
     dice che non serve).
+- **Correzioni dopo il riepilogo** (decise in conversazione il 24/11/2026):
+  - 2.2, premi: il rinvio segue subito gli importi (co. 542; art. 9 della
+    80217/RU come sostituito dalla 32051/RU, lett. l); la frase sul biglietto
+    vincente ha il suo (art. 7, co. 7-bis, aggiunto dalla 32051/RU, lett. h,
+    n. 4). Avviso C3 risolto.
+  - 2.2: «The rules in force since 2021…» diventa «The rules adopted when the
+    lottery started…». Avviso C3 risolto.
+  - 2.1, Portogallo: ogni paese di confronto ha la sua fonte, cioè il Brasile
+    Banfi (p. 4) e la Mongolia Fenochietto e Benítez (p. 14).
+  - `preamble.tex`: il commento del multibib non rinvia più a un
+    `latexmkrc` inesistente (latexmk lancia BibTeX su `web.aux` senza
+    configurazione).
+  - L'avviso C3 su «Status as of November 2026» nella nota della Table 1
+    resta, accettato come «robust»: la data serve perché ad aprile 2027 il
+    gioco croato sarà finito.
+  - Le pagine della 32051/RU in `legal-sources.md` sono corrette (numeri a
+    fine pagina): il brief 03 sbagliava di uno.
+  - Il messaggio del commit `71ace05` dice «aggiunta in Zotero da Mattia», ma
+    la voce `lsm2023` l'ha aggiunta Claude in conversazione. La storia non si
+    riscrive.
+  - `check_thesis.py --tutto` VERDE: C3 un avviso (la data della Table 1),
+    C4 un avviso («robust»), zero segnaposto.
 
 ## 5. Convenzioni
 
