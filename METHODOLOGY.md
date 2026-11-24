@@ -264,6 +264,136 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   - Il primo commit contiene i 12 PDF dei paper (circa 19 MB): il remote
     GitHub va creato privato.
 
+### Brief 01 — Pre-registrazione del capitolo III
+
+- **Data:** 2026-11-24.
+- **Brief:** `docs/briefs/brief_01_preregistrazione.md` (committato insieme
+  alla pre-registrazione).
+- **Commit:** `95063a2` (correzione di `code/01_extract_vat_gap.py`);
+  `72599d7` (date delle lotterie e pre-registrazione: è la data della
+  pre-registrazione); questo record nel commit che lo introduce. Nessun push.
+- **Prodotto:**
+  - `code/01_extract_vat_gap.py`: una riga della Tabella 205 del PDF con
+    codice `EU` o senza codice è un aggregato (media, poi mediana); se gli
+    aggregati non sono esattamente due lo script si ferma senza scrivere.
+    `pdftotext` lanciato con `-enc UTF-8` e letto con `encoding="utf-8"`,
+    `errors="replace"`;
+  - `data/manual/lottery_dates.csv` (12 righe, colonne del brief §4);
+  - METHODOLOGY §2, pre-registrazione P1-P12 (testo del brief, solo
+    formattazione); §5, `data/manual/`; `data/README.md`, sezione `manual/`;
+    `CLAUDE.md`, riga della mappa; `literature/ch3-reference-options.md`,
+    punto sulle date segnato come fatto.
+- **Controlli:**
+  - Script, verifica senza valori (copia della repository nello scratchpad,
+    hash SHA-256 contro `git show HEAD:` del CSV): CSV **identico** nei
+    quattro casi (xpdf 4.00 di Git o poppler 25.02 di TeX Live primo nel PATH,
+    con e senza `-X utf8`); in tutti «Check 1» e «Check 2» OK, 925 righe.
+    Prima, un confronto Excel/PDF che stampava solo conteggi: 925 righe, 37
+    codici, 0 differenze con entrambi i `pdftotext`.
+  - Detector 1 (brief §3): cella AT 2005 della Tabella 205 (G23) alterata con
+    `openpyxl` (+1 punto) nella copia: exit 1, «1 mismatches», CSV non
+    scritto. La riga del messaggio con i valori è stata mascherata prima di
+    leggerla.
+  - Detector 2 (regola nuova sugli aggregati): output di `pdftotext` con la
+    seconda riga aggregata tolta, con poppler e con xpdf: lo script si ferma
+    («1 aggregate rows found, 2 expected»).
+  - Valori mancanti nelle finestre (P4 e P5, conteggio senza valori, dopo il
+    commit `72599d7`): **0 in tutte le finestre** dei dieci paesi. Anni per
+    finestra: prima 3 ovunque; dopo P4 3 ovunque; dopo P5 3, tranne PL, LT e
+    IT con 2 (troncamento previsto dalla tabella P5). Nessuna finestra vuota.
+  - `python scripts/check_thesis.py --tutto`: VERDE prima del commit
+    `95063a2` e alla chiusura.
+- **Verifica delle fonti** (24/11/2026, WebFetch e ricerca web; «verificata»
+  = la data del CSV è sulla pagina):
+
+  | Paese | Fonte | Esito |
+  |---|---|---|
+  | MT | mga.org.mt/?p=2576 | verificata: «introduced in 1990» (pagina del 22/09/2022) |
+  | MT | finanzi.gov.mt VLR_2024_03.pdf | non raggiungibile (403); «in corso» non verificato |
+  | SK | sita.sk (16/09/2013) | verificata per gli scontrini dal 1/9/2013 e l'avvio del 16/9; prima estrazione solo «a fine mese» |
+  | SK | noviny.sk (27/08/2013) | verificata: scontrini dal 1/9, registrazione dal 16/9, prima estrazione il 30/9 (annunciata) |
+  | SK | spectator.sme.sk | non raggiungibile (redirect a un altro host); lo snippet della ricerca dice «September 2013 until February 2021», concorde |
+  | PT | diariodarepublica.pt DL 26-A/2014 | non leggibile (pagina vuota, JavaScript) |
+  | PT | diariodarepublica.pt Portaria 44-A/2014 | non leggibile (pagina vuota) |
+  | PT | portaldasfinancas faqs-00983 | non raggiungibile (404). La FAQ faqs-00632 dello stesso portale conferma DL 26-A/2014 e il «primeiro sorteio regular de abril de 2014», non la data di inizio degli acquisti né la sospensione |
+  | RO | legeaz.net OG 10/2015 | verificata per M.Of. 81 del 30/01/2015; il 2/2/2015 non è nell'atto; discorde: art. 8, co. 1 fissa la prima estrazione mensile a luglio 2015 |
+  | RO | capital.ro (10/04/2015) | verificata: scontrini «2 februarie – 28 martie 2015»; estrazione «luni în a doua zi de Paşte», cioè il 13/4/2015 (data implicita) |
+  | RO | avocatnet 54487 (21/04/2020) | verificata: OUG 48/2020, ultima estrazione il 22/3/2020 per gli scontrini di febbraio 2020 |
+  | RO | avocatnet 61691 (20/06/2022) | verificata: abolita con OUG 85/2022 dal 17/6/2022; OUG 153/2020 citata per il termine di ripresa, non come atto di sospensione |
+  | PL | infor.pl 746299 (14/09/2016) | verificata: inizio 1/10/2015, fine 31/03/2017 (come fine della lotteria, non delle registrazioni); giugno 2017 non trovato |
+  | PL | gazetaprawna.pl | non raggiungibile (403) |
+  | SI | fu.gov.si | verificata: legge applicata dal 2/1/2016, gioco introdotto insieme ai registratori; nessuna data del gioco |
+  | SI | gov.si 21/12/2020 | verificata: gioco interrotto, nel 2021 non previsto; «od leta 2016 dalje» |
+  | SI | gov.si 20/05/2021 | verificata: estrazione degli scontrini del 2020, «zadnje žrebanje» |
+  | CZ | mfcr.cz presentazione (redirect a mf.gov.cz) | verificata dal PDF estratto in locale: «Spuštění hry – 1.10.2017», prima estrazione 15 novembre |
+  | CZ | mf.gov.cz 14/04/2020 | verificata: ultima estrazione il 15/4/2020, avvio 1/10/2017; «scontrini di marzo 2020» non scritto |
+  | EL | aade.gr ΠΟΛ 1161/2017 | non raggiungibile (403) |
+  | EL | cnn.gr 107706 (30/11/2017) | verificata: prima estrazione il 30/11/2017, transazioni di ottobre |
+  | EL | forin.gr | non raggiungibile (403); il titolo parla di «10 estrazioni concluse», contenuto non letto |
+  | LT | anyksta.lt (02/01/2019) | verificata: «nuo 2017 metų lapkričio» |
+  | LT | alkas.lt (28/11/2017) | verificata: «nuo šiandien», cioè dal 28/11/2017 (data implicita) |
+  | LT | tv3.lt | verificata: ultimi vincitori il 5/11/2019, «paskutinė galimybė» (29/10/2019); fine di ottobre non scritta alla lettera |
+  | LV | tapportals.mk.gov.lv (legge) | non raggiungibile (ECONNRESET, tre tentativi) |
+  | LV | lvportals.lv (21/02/2023) | verificata: estrazione finale il 19/2/2023; avvio «2019. gada otrajā pusē» |
+  | LV | lsm.lv (05/01/2023) | concorde nella sostanza: gli scontrini di dicembre 2022 si potevano inviare fino al 5/1/2023 (termine di invio, non di acquisto) |
+  | IT | temi.camera.it | verificata: dal 1/2/2021, prima estrazione l'11/3/2021; la l. 232/2016 e il rinvio dal 1/1/2021 non sono sulla pagina |
+  | IT | ilfattoquotidiano.it (30/01/2021) | verificata: «parte come previsto lunedì 1° febbraio», prima estrazione l'11/3/2021 |
+  | HR | novilist.hr (08/07/2024) | verificata: gara del 2024 vinta da chi ha più punti (uno per scontrino) |
+  | HR | porezna-uprava.gov.hr | verificata (dal riassunto dello strumento, non dal testo alla lettera): «Svaki račun se računa!» dal 1/7/2026, estrazione a sorte |
+
+  Pagine ufficiali cercate per PL (gov.pl), RO (legislatie.just.ro), LT
+  (vmi.lt), SK (financnasprava.sk): nessuna trovata con la data;
+  `sources` invariato. Fonti in più lette per la verifica, non aggiunte al
+  CSV: cnn.gr 306798 (30/03/2022, estrazione delle transazioni di febbraio
+  2022: EL in corso almeno fino al 2022); eco.sapo.pt (05/01/2024, ultima
+  estrazione PT il 28/12/2023); podatki.biz (04/04/2017, fine PL «w piątek»,
+  dopo un anno e mezzo).
+- **Scelte e limiti:**
+  - `errors="replace"` e `-enc UTF-8` non sono nel brief, che chiedeva solo
+    `encoding="utf-8"`: con xpdf l'uscita di default è Latin-1 e anche con
+    `-enc UTF-8` xpdf 4.00 emette byte non validi fuori dalla tabella, e
+    `subprocess` restituiva `stdout = None`. Le righe della Tabella 205 sono
+    ASCII; il CSV identico nei quattro casi lo conferma.
+  - Colonne del CSV non fissate dal brief: `end_basis` con i valori
+    `last_eligible_purchases` e `last_draw` (PT `last_draw`: ultima
+    estrazione del 28/12/2023; gli altri dal mese o giorno degli ultimi
+    acquisti ammessi); `end_date` per CZ `2020-03` (scontrini di marzo 2020),
+    RO `2020-02`, SI `2020-12-31`; `t0` di MT scritto `before_2000`;
+    `start_date` di MT vuoto (quattro date discordanti in `notes`); HR
+    `start_date` `2024` (il lancio del 8/7/2024 è in novilist.hr ma non nel
+    brief), `end_status` `ongoing` riferito al gioco del 2026.
+  - `source_type`: `official` dove la data viene da un atto o da una pagina
+    di un'amministrazione (MT, PT, SI, CZ, EL, LV, IT, HR); per SK, RO, PL e
+    LT `press_citing_official` (la riproduzione dell'OG 10/2015 su legeaz.net
+    non è il sito ufficiale).
+  - Molti link alle fonti ufficiali non si leggono con WebFetch (403,
+    JavaScript, connessione chiusa): vanno aperti a mano da un browser prima
+    di citarli nella tesi.
+- **Discrepanze trovate** (nessuna cambia un `t0` o un `end_year`, quindi
+  nessuna domanda a Mattia; CSV e pre-registrazione come nel brief):
+  - RO: l'OG 10/2015 (art. 8, co. 1) fissa la prima estrazione mensile del
+    2015 a luglio; quella del 13/4/2015 è un'estrazione occasionale (art. 2,
+    co. 2, lett. a), ipotesi non scritta nelle fonti). t0 resta 2015.
+  - PT: le estrazioni si sono fermate dal 27/01/2023 e sono riprese il
+    30/03/2023 (eco.sapo.pt), prima della sospensione di dicembre 2023. Per
+    P3 («conta solo il primo periodo») la fine cadrebbe comunque nel 2023:
+    `end_year` resta 2023, e le finestre del PT finiscono nel 2017.
+  - LV: il termine del 5/1/2023 riguarda l'invio degli scontrini di
+    dicembre, non gli acquisti; `end_date` 2022-12-31 resta.
+  - PL: la fonte dà il 31/03/2017 come fine della lotteria, il brief come
+    fine delle registrazioni; le estrazioni di giugno 2017 non sono state
+    trovate. `end_year` 2017 in entrambi i casi.
+  - EL: il titolo dell'articolo di forin.gr («10 estrazioni concluse») non è
+    stato letto; la lotteria risulta in corso almeno fino a febbraio 2022,
+    oltre la fine della finestra P5 (2020).
+  - MT «in corso» e la data di inizio di LV dalla legge non verificati
+    (fonti irraggiungibili); per LV l'avvio nella seconda metà del 2019 è
+    confermato da lvportals.lv.
+  - **Valori visti nonostante la regola di cecità (§2 del brief):** nessuno.
+    Il messaggio del detector 1 conteneva il valore di AT 2005 (alterato e
+    originale), mascherato prima della lettura; tutti gli altri comandi
+    stampavano solo conteggi, hash, codici e intestazioni.
+
 ## 5. Convenzioni
 
 - **Paper.** PDF in `literature/papers/<primoautore>_<anno>.pdf`; una seconda
