@@ -37,5 +37,5 @@ Decision proposed: option A (+ B for Italy) stands. To confirm with Maggian when
 ## Still to check
 
 - That the 2025 EC report's data annex gives a consistent series for all adopting countries and years.
-- Adoption (and end) years of the later lotteries from primary sources.
+- [done 24/11/2026, brief 01] Adoption (and end) years of the later lotteries from primary sources: see `data/manual/lottery_dates.csv`.
 - Primary source for Italian participation data.

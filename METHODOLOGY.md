@@ -57,7 +57,44 @@ relatrice quando riceve i capitoli I e II.
 
 ### Pre-registrazione del capitolo III
 
-Da scrivere nel brief 01, prima di produrre qualunque tabella di risultati.
+Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (commit: quello che introduce questa sezione, `git log -1 -- METHODOLOGY.md` alla chiusura del brief 01). Questo testo non si riscrive: ogni scostamento va nel record del brief che lo introduce, con il motivo.
+
+**P1. Variabile.** VAT compliance gap in % della VTTL, Tabella 205 del Report 2025 (`data/processed/vat_compliance_gap_2000_2024.csv`), una sola edizione. Nessun'altra misura (gettito IVA sul PIL, C-efficiency o altro). Valori usati come pubblicati, a una cifra decimale, senza correzioni né interpolazioni. Il 2024 (stima rapida) non entra in nessuna media; compare solo nelle figure, segnato come stima rapida.
+
+**P2. Paesi.** Gli Stati membri UE con una lotteria nazionale degli scontrini elencati in `data/manual/lottery_dates.csv`: MT, SK, PT, RO, PL, SI, CZ, EL, LT, LV, IT, HR. Entrano nel confronto i paesi con almeno un anno prima e almeno un anno dopo fino al 2023: dieci. MT e HR si descrivono e basta (motivi nel CSV). I paesi extra-UE della Tabella 205 sono esclusi. Un paese trovato dopo questa data entra solo con un record che lo dichiari.
+
+**P3. Date.** Inizio: primo giorno da cui gli acquisti danno diritto a partecipare, secondo l'atto o l'annuncio ufficiale; se non è noto, la prima estrazione. t0 è l'anno solare dell'inizio. Fine: ultimo giorno di acquisti ammessi; se non è noto, il mese dell'ultima estrazione. Una lotteria è in funzione in un anno se lo è per almeno un giorno di quell'anno. Se una lotteria si interrompe e riparte, conta solo il primo periodo.
+
+**P4. Finestre, versione principale (come Burger e Schoeman 2021, che contano l'anno di adozione nel dopo).** Prima: t0−3, t0−2, t0−1. Dopo: t0, t0+1, t0+2, troncata all'ultimo anno in funzione e al 2023.
+
+**P5. Variante, dichiarata ora.** t0 escluso: dopo = t0+1, t0+2, t0+3, con gli stessi troncamenti; prima uguale. Le due versioni stanno affiancate nella stessa tabella.
+
+| Paese | t0 | Fine | Prima | Dopo (P4) | Dopo (P5) |
+|---|---|---|---|---|---|
+| SK | 2013 | 2021 | 2010-2012 | 2013-2015 | 2014-2016 |
+| PT | 2014 | 2023 | 2011-2013 | 2014-2016 | 2015-2017 |
+| RO | 2015 | 2020 | 2012-2014 | 2015-2017 | 2016-2018 |
+| PL | 2015 | 2017 | 2012-2014 | 2015-2017 | 2016-2017 |
+| SI | 2016 | 2020 | 2013-2015 | 2016-2018 | 2017-2019 |
+| CZ | 2017 | 2020 | 2014-2016 | 2017-2019 | 2018-2020 |
+| EL | 2017 | in corso | 2014-2016 | 2017-2019 | 2018-2020 |
+| LT | 2017 | 2019 | 2014-2016 | 2017-2019 | 2018-2019 |
+| LV | 2019 | 2022 | 2016-2018 | 2019-2021 | 2020-2022 |
+| IT | 2021 | in corso | 2018-2020 | 2021-2023 | 2022-2023 |
+
+**P6. Calcoli.** Per paese e finestra: media aritmetica dei valori disponibili e numero di anni. Differenza: media dopo meno media prima. Calcoli a precisione piena; arrotondamento a una cifra decimale (metà per eccesso) solo per la presentazione. Conteggio dei paesi con differenza arrotondata negativa, nulla o positiva, per P4 e per P5. Nient'altro: nessun test statistico, nessuna media fra paesi, nessuna regressione, nessun gruppo di controllo. Un anno mancante nella Tabella 205 riduce la finestra e si segnala; una finestra senza valori toglie il paese da quella versione.
+
+**P7. Andamento UE.** Media e mediana UE della Tabella 205, sulle stesse finestre di ogni paese, in colonne accanto, come contesto. Nessuna differenza fra paese e UE, nessuna stima al netto dell'andamento UE. Gli aggregati comprendono anche i paesi con la lotteria.
+
+**P8. Misure adottate negli stessi anni.** Per ogni paese, le misure contro l'evasione IVA entrate in vigore nelle finestre (registratori telematici, fatturazione elettronica, detrazioni per chi chiede la fattura e simili), solo da fonti citate. Dove non se ne trovano si scrive «nessuna nelle fonti consultate», non «nessuna». Non si prova a separarle dalla lotteria.
+
+**P9. Anni particolari.** Nessun anno escluso o corretto: né il 2020, né possibili rotture del backcast. Le rotture si discutono in 3.4 solo se documentate dal report (pp. 202-203). Il salto del Portogallo fra 2008 e 2009 resta fuori da tutte le finestre.
+
+**P10. Come si leggono i risultati.** Associazioni descrittive per i paesi e gli anni del campione. Nessuna frase causale, nessuna generalizzazione ad altri paesi o periodi (vincolo della relatrice, §2). I valori di Burger e Schoeman (2021), presi da edizioni precedenti del report, si citano solo in 3.4 come esempio di revisione delle stime, senza ricalcolarli.
+
+**P11. Prodotti (brief 03).** Tabella: per paese lotteria, inizio, fine, t0, finestre, medie prima e dopo, differenza e numero di anni per P4 e P5, media e mediana UE sulle stesse finestre. Figura: serie 2000-2024 per paese, una linea verticale a t0 e una alla fine, 2024 segnato come stima rapida, mediana UE come riferimento. Tutto da uno script in `code/`.
+
+**P12. Valori già visti prima di questa pre-registrazione.** Dalla Tabella 205, in conversazione o durante il brief 00: Italia 2020 e 2021; media UE 2020 e 2021; Portogallo 2008, 2009 e 2013-2015; l'intera serie 2000-2023 della media e della mediana UE. Dentro le finestre cadono quindi Italia 2020 (prima) e 2021 (dopo), Portogallo 2013 (prima) e 2014-2015 (dopo); le colonne UE di P7 sono già note per intero. Le regole P4 e P5 sono state scelte da Mattia il 24/11/2026, quando questi valori erano già noti. La finestra di tre anni è stata preferita a «tutti gli anni disponibili» anche perché con tutti gli anni il salto del Portogallo 2008-2009 sarebbe entrato nel prima.
 
 ## 3. Invarianti
 
@@ -238,6 +275,9 @@ Da scrivere nel brief 01, prima di produrre qualunque tabella di risultati.
   letture.
 - **Lingua.** `METHODOLOGY.md`, brief, commenti, docstring e commit in
   italiano. Tesi, note sui paper e `data/README.md` in inglese.
+- **Tabelle manuali:** `data/manual/` contiene tabelle compilate a mano da
+  fonti citate (non scaricate, non generate da uno script). Si modificano
+  solo con un record in §4.
 - **Cartelle generate** (mai modificate a mano): `data/processed/` (da
   `code/`), `results/` (tabelle e numeri della tesi, quando ci saranno),
   le figure generate in `figures/`, `build/` (compilazione di

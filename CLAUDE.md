@@ -35,6 +35,7 @@ Se una regola qui e una in `METHODOLOGY.md` divergono, vale `METHODOLOGY.md`.
 | `literature/papers/` | PDF; `txt/` = testo estratto: leggi questo, non i PDF |
 | `data/raw/` | file scaricati, mai modificati; `data/README.md` li descrive |
 | `data/processed/` | solo output degli script in `code/` |
+| `data/manual/` | tabelle compilate a mano da fonti citate (`lottery_dates.csv`); si modificano solo con un record in METHODOLOGY §4 |
 | `code/` | script Python che producono ogni tabella, figura e numero del testo |
 | `figures/` | figure generate e logo Ca' Foscari (`UNIVE_eng.png`) |
 | `scripts/` | `check_thesis.py` (sensori) e `style_blocklist.txt` |
