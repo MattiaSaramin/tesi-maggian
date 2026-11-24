@@ -12,6 +12,13 @@ PDFs go in literature/papers/, named <firstauthor>_<year>.pdf (e.g. burger_2021.
 - [x] Bazart, C., Pickhardt, M. (2011). Fighting Income Tax Evasion with Positive Rewards. Public Finance Review, 39(1), 124-149. doi:10.1177/1091142110381639 (confirmed).
       Lab experiment: lottery prizes for honest taxpayers raise compliance. Use in 1.2.
 
+## Theory for 1.2 (added in brief 02)
+
+- [x] Allingham, M. G., Sandmo, A. (1972). Income Tax Evasion: A Theoretical Analysis. Journal of Public Economics, 1(3-4), 323-338. doi:10.1016/0047-2727(72)90010-2
+      Standard deterrence model. Only a few lines in 1.2 (supervisor's instruction).
+- [x] Kahneman, D., Tversky, A. (1979). Prospect Theory: An Analysis of Decision under Risk. Econometrica, 47(2), 263-292.
+      Overweighting of small probabilities (pp. 263, 281). Use in 1.2.
+
 ## Background suggested by the supervisor
 
 - [ ] Hommes, C. (2021). Behavioral and Experimental Macroeconomics and Policy Analysis: A Complex Systems Approach. Journal of Economic Literature, 59(1), 149-219.
