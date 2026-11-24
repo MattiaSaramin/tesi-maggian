@@ -521,6 +521,128 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
     Naritomi del 30% (p. 3044): il 20% è il valore dopo agosto 2015
     (Fenochietto, p. 15). La bozza usa Naritomi.
 
+### Passaggio — Siti in Zotero e fonti normative (24/11/2026, in conversazione, senza brief)
+
+- Mattia ha inserito in Zotero le 13 pagine di `websites-to-add.md` con le
+  chiavi proposte e la lingua impostata sulle 10 non inglesi; `references.bib`
+  committato come `9adf259` e pushato da Mattia (unico push; `main` =
+  `origin/main`).
+- Pagine riaperte il 24/11/2026 (riassunto in brief 03, §4): confermano quanto
+  le bozze prendevano da loro, salvo lvportals.lv, che dà l'ultima estrazione
+  nel febbraio 2023 ma non dice che valevano gli scontrini fino a fine 2022.
+  CNN Grecia conferma pagamenti con carta e bonifici; le regole croate
+  (`porezna2026`) fissano il gioco dal 1/7/2026 all'11/1/2027 con estrazione
+  casuale; Camera e guida dell'Agenzia delle Entrate: solo premi, nessun
+  rimborso.
+- Letti su Normattiva con il browser integrato (non WebFetch): testo vigente
+  della l. 232/2016, art. 1, co. 540-544; d.lgs. 117/2026, art. 78, co. 3, che
+  dal 1/1/2027 riprende il co. 540 (abrogato).
+- Mattia ha copiato dal PDF ufficiale il testo della determinazione ADM-AdE
+  32051/RU del 29/1/2021 in `literature/legal/`.
+- Revisione delle bozze con Mattia; decisioni: i numeri aggregati di Naritomi
+  restano solo in 2.3; la data di fine degli scontrini lettoni viene da
+  lsm.lv, da mettere in Zotero; la percentuale di Banfi (0,0048% del gettito
+  IVA) esce dal testo; l'abrogazione del co. 540 dal 2027 va in una nota a piè
+  di pagina, non nel testo; la revisione diventa il brief 03 e il capitolo III
+  passa al brief 04.
+
+### Brief 03 — Revisione dei capitoli I e II
+
+- **Data:** 2026-11-24.
+- **Brief:** `docs/briefs/brief_03_revisione_cap1_cap2.md` (committato con
+  questo record).
+- **Commit:** `095fcc0` (`literature/legal/`); `3045f5f` (preambolo);
+  `71ace05` (`references.bib` con la voce `lsm2023`, aggiunta da Mattia in
+  Zotero prima del brief e trovata non committata: committata a parte, file
+  non modificato); `781f8fc` (`legal-sources.md`, `websites-to-add.md`, note
+  di Banfi e Fooken, `lottery_dates.csv`); `816061a` (testo); questo record con
+  il brief. Nessun push.
+- **Prodotto:**
+  - `preamble.tex`: `combelow` (titolo rumeno di `avocatnet2022`: nel PDF la
+    «ț» esce con la virgola sotto); `\bibname` = «References», anche dentro
+    `\captionsenglish` perché babel lo reimposta a `\begin{document}`.
+  - 1.1: paragrafo su Naritomi senza il 21%, con rinvio alla 2.3; tolto
+    l'ultimo paragrafo («the firm … receives nothing»).
+  - 1.2: Nosenzo (IBE e QRE con avversione alle perdite, pp. 629-630, 635);
+    Bazart con il premio all'esercente italiano; Banfi e Kahneman-Tversky
+    riscritti come da brief; «Survey evidence from Portugal».
+  - 2.1: frase senza fonte sui «most countries» tolta; Grecia da `cnngr2017`;
+    misure portoghesi precedenti la lotteria (Fooken p. 18, Banfi p. 4); gli
+    11 segnaposto `WEB:` diventati `\citepweb`, più `lsm2023` (già in
+    `references.bib`) per la Lettonia; Croazia fino all'11/1/2027; nota della Table 1 nuova.
+  - 2.2 riscritta sul testo del brief (determinazioni 80217/RU, attraverso la
+    32051/RU, e 32051/RU; nota a piè di pagina sul d.lgs. 117/2026).
+  - 2.3: Wan «at least 17.1 percent, depending on the specification»; limiti
+    di Burger e Schoeman; ultimo paragrafo senza la frase sulla conferma.
+  - `legal-sources.md`: righe aggiornate (l. 232/2016 vigente, l. 178/2020,
+    32051/RU con le pagine, 80217/RU), riga nuova per il d.lgs. 117/2026,
+    «Acts not yet looked for» con 168441/RU, d.lgs. 127/2015 e cashback;
+    definizione di «letto» con il browser in conversazione.
+  - `websites-to-add.md`: colonna «Inserted» (13 righe, correzione su
+    lvportals.lv) e riga di lsm.lv (già inserita come `lsm2023`).
+  - Note: avviso sulla percentuale in `banfi_2019.md`; in `fooken_2015.md` la
+    pagina (18) della detrazione portoghese del 15%, che era già nell'intervallo
+    della nota.
+  - **`data/manual/lottery_dates.csv`, riga IT:** aggiunto l'URL del PDF della
+    32051/RU alle `sources` e, nelle `notes`, che la data di avvio segue dal
+    suo calendario (art. 1, lett. r, nn. 4-5). Date invariate; C6 rigenera la
+    Table 1 identica.
+- **Controlli:** `python scripts/check_thesis.py --tutto` VERDE alla chiusura
+  (C1, C2, C6 OK). Nessun controllo nuovo, quindi nessuna prova su input
+  cattivi. Segnaposto aperti: zero. PDF di 26 pagine: capitolo I pp. 3-6,
+  capitolo II pp. 7-12; References a p. 19 con quel titolo, Websites a p. 21
+  (titolo e voce dell'indice «Websites»); le 13 pagine più `lsm2023` sono
+  nell'elenco Websites e non nei References; Table 1 con la nota nuova; nota a
+  piè di pagina in 2.2 (p. 11), accettata da C3 grazie a `\act{}`.
+  `\citepweb{camera2021,ade2021}` compila con due chiavi.
+- **Avvisi rimasti:**
+  - C4: solo «robust» in 2.3 (Mattos et al.), come previsto.
+  - C3: tre avvisi nuovi, tutti su testo dato dal brief e quindi lasciato:
+    nota della Table 1 («Status as of November 2026», una data); 2.2, «The
+    rules in force since 2021 give consumers part of this» (una data); 2.2,
+    la frase sugli importi dei premi, la cui fonte (\act sulla 32051/RU,
+    lett. l) è nella frase seguente. Per l'ultima Mattia può decidere se
+    spostare o duplicare il rinvio alla lett. l).
+- **Scelte e limiti:**
+  - 1.2, fine del paragrafo su Fooken e Wilks: con «Survey evidence from
+    Portugal» il seguito «in Portugal the lottery» diventava ripetitivo; resta
+    «the lottery ranks…». Nessun'altra parola fuori dal brief. La prosa è
+    quella del brief (già passata con la humanizer); le sole aggiunte mie sono
+    di una parola, per questo non ho ripassato la skill.
+  - 2.1, Portogallo: Banfi (p. 4) dice che, come in Brasile, la lotteria
+    portoghese venne con altre misure, che possono aver contribuito al calo
+    dell'evasione; l'inferenza regge per Portogallo e Brasile. La Mongolia non
+    è in Banfi: il confronto si appoggia a Fenochietto e Benítez (p. 14),
+    citati nel paragrafo precedente. Frase lasciata come da brief.
+  - URL dei siti in `howpublished` senza `\url`: nessun overfull, ma righe
+    molto spaziate nell'elenco Websites (18 underfull box). Da risolvere in
+    Zotero o nella rifinitura.
+- **Discrepanze trovate:**
+  - Banfi (p. 1): 53 milioni pari allo «0,0048 per cento del gettito IVA nel
+    2018» è incoerente (implicherebbe un gettito di circa 1.100 miliardi). Tolta
+    dal testo, avviso nella nota; valore giusto non calcolato.
+  - `legal-sources.md` descriveva i co. 1096-1097 della l. 178/2020 come
+    trattamento fiscale del cashback: per le premesse della 32051/RU il
+    co. 1096 modifica l'art. 18, co. 2 del DL 119/2018. Corretto; i due commi
+    restano non letti.
+  - La bozza del brief 02 faceva segnalare ai consumatori «irregolarità»
+    negli scontrini: la guida descrive il controllo degli scontrini, l'art. 13
+    nuovo l'assistenza tecnica e le segnalazioni del co. 540 (rifiuto del
+    codice). Tolto.
+  - lvportals.lv non dice che gli scontrini valevano fino a fine 2022: ora la
+    frase cita `lsm2023`.
+  - «The firm whose compliance is at stake receives nothing» (1.1) è smentito
+    dai premi agli esercenti italiani (32051/RU, lett. h e l). Tolto.
+  - Pagine della 32051/RU: il brief (§5.3) dà c) p. 3, l) p. 4, n) pp. 5-6,
+    p) p. 6, r) p. 7, leggendo i numeri in linea come inizio di pagina.
+    L'intestazione del file dice che sono a fine pagina, la copia finisce con
+    «8» dopo le firme e il testo prima del «2» è lungo circa due pagine: in
+    `legal-sources.md` ci sono c) p. 4, h) e l) p. 5, n) pp. 6-7, p) p. 7,
+    r) p. 8. Da confermare sul PDF (Mattia).
+  - Non corretto (fuori dal brief): il commento di `preamble.tex` sul
+    multibib rinvia a un `latexmkrc` che non esiste (il record del brief 02
+    dice che non serve).
+
 ## 5. Convenzioni
 
 - **Paper.** PDF in `literature/papers/<primoautore>_<anno>.pdf`; una seconda
