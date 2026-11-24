@@ -77,6 +77,21 @@
 \usepackage[authoryear,round]{natbib}
 \bibliographystyle{apalike}
 
+% --- Websites: separate list after the References (Department guide).
+%     multibib on the same references.bib: \citepweb{key}, \citetweb{key}
+%     (also \citeweb, \citealpweb, \citealtweb, \nociteweb). BibTeX runs on
+%     web.aux as well (see latexmkrc). ------------------------------------
+\usepackage{multibib}
+\newcites{web}{Websites}
+\bibliographystyleweb{apalike}
+
+% --- Legal acts: cited in the text only, by article and paragraph, never
+%     in the bibliography (Department guide; brief 02, §4). \act{...}
+%     prints its argument unchanged: it exists so that the checks in
+%     scripts/check_thesis.py (C3) treat the sentence as sourced.
+%     Example: \act{Law No.~232 of 11 December 2016, Article~1, paragraph~540}
+\newcommand{\act}[1]{#1}
+
 % --- Placeholders ------------------------------------------------------
 % \placeholder{...} marks text or numbers that are not written yet.
 % Every placeholder is also written to the log: `grep PLACEHOLDER main.log`.

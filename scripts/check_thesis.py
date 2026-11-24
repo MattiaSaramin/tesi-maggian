@@ -5,12 +5,12 @@ Uso (dalla radice della repository):
     python scripts/check_thesis.py --tutto    # C6 sempre
 
 Controlli (METHODOLOGY §3, brief 00 §5.2):
-    C1  ogni chiave di \\cite, \\citet, \\citep (e varianti natbib) esiste in
-        references.bib                                               bloccante
+    C1  ogni chiave di \\cite, \\citet, \\citep (varianti natbib e varianti
+        «web» di multibib) esiste in references.bib                  bloccante
     C2  latexmk compila (build in build/, ignorata da git) senza citazioni o
         riferimenti non definiti                                     bloccante
     C3  numeri scritti a mano in sections/*.tex: frase con una cifra senza
-        \\cite né \\placeholder                                       avviso
+        \\cite, \\act né \\placeholder                                avviso
     C4  stile: lineette e voci di scripts/style_blocklist.txt        avviso
     C5  pagine del PDF e \\placeholder aperti (dal log)               riepilogo
     C6  se code/ o data/ sono cambiati rispetto a HEAD: rigenera ogni CSV
@@ -47,8 +47,12 @@ GENERATORS = [
 ]
 C6_WATCHED = ["code", "data"]
 
+# Varianti natbib e, con il suffisso «web», quelle che multibib definisce per
+# l'elenco Websites (\citepweb, \citetweb, \citeweb, \citealpweb, \citealtweb,
+# \nociteweb; vedi preamble.tex). Il suffisso precede l'eventuale asterisco.
 CITE = re.compile(
-    r"\\(?:cite|citet|citep|citealt|citealp|citeauthor|citeyear|citeyearpar)\*?"
+    r"\\(?:cite|citet|citep|citealt|citealp|citeauthor|citeyear|citeyearpar|nocite)"
+    r"(?:web)?\*?"
     r"((?:\s*\[[^\]]*\]){0,2})\s*\{([^}]*)\}")
 COMMENT = re.compile(r"(?<!\\)%.*$")
 
@@ -197,7 +201,8 @@ def c3():
             clean = c3_clean(sent)
             if not re.search(r"\d", clean):
                 continue
-            if re.search(r"\\cite|\\placeholder", clean):
+            # \act{...} (atto normativo citato per articolo e comma) vale come fonte.
+            if re.search(r"\\cite|\\placeholder|\\act\{", clean):
                 continue
             warnings.append(f"{rel(path)}:{n}: {sent[:100]}")
     return warnings
