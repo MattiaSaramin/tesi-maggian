@@ -1,94 +1,122 @@
-# Bachelor's thesis: receipt lotteries and VAT evasion
+# Tesi sulle lotterie degli scontrini: guida per Claude Code
 
-Mattia Saramin (student ID 904394), Bachelor's Degree Programme in Economics,
-Markets and Finance, Ca' Foscari University of Venice. Supervisor: Prof.ssa Valeria Maggian
-(Public Economics; behavioural and experimental economics).
+Tesi triennale di Mattia Saramin (matricola 904394), Economia, mercati e
+finanza, Ca' Foscari. Relatrice Prof.ssa Valeria Maggian (economia pubblica,
+economia comportamentale e sperimentale). Titolo provvisorio: *Receipt
+Lotteries as a Tool Against VAT Evasion: Evidence from European Countries*.
+Mattia ti parla in italiano; la tesi è in inglese.
 
-Working title: *Receipt Lotteries as a Tool Against VAT Evasion: Evidence from
-European Countries*. The thesis is written in English. Mattia speaks to you in
-Italian.
+Questo file dice **dove guardare**; le regole vere stanno in `METHODOLOGY.md`.
+Se una regola qui e una in `METHODOLOGY.md` divergono, vale `METHODOLOGY.md`.
 
-Target: extraordinary session of April 2027. Length 10 to 30 pages; the
-supervisor judges content, not length. Deadlines are in `admin/deadlines.md`.
+## Prima di toccare qualcosa
 
-## Supervisor constraints (from her email of 23/11/2026, full text in `admin/supervisor.md`)
+- Il lavoro arriva da un brief: `docs/briefs/brief_NN_*.md`. Leggilo tutto,
+  poi le sezioni di `METHODOLOGY.md` che cita.
+- `METHODOLOGY.md`: §1 scopo e domanda; §2 indice approvato, vincoli della
+  relatrice (testo alla lettera), capitolo III e sua pre-registrazione;
+  §3 invarianti (vincolanti); §4 record dei passaggi e dei brief, cioè lo
+  stato del progetto; §5 convenzioni.
+- Vincoli della relatrice, in breve: Allingham-Sandmo solo come breve apertura
+  della 1.2; capitolo III aderente a uno o due studi pubblicati, nessuna
+  assunzione in più, nessuna validità esterna; niente modello ad agenti salvo
+  decisione di Mattia. Se una richiesta li contraddice, dillo prima di farla.
+  Cambiare l'indice richiede l'approvazione della relatrice.
 
-1. Allingham-Sandmo gets no section of its own. It appears only as a short
-   opening in Section 1.2, which then moves straight to the behavioural topics.
-2. Chapter III is an exercise that sticks closely to existing literature. It
-   reuses the data and method of one or two published studies. No assumptions
-   beyond what those studies make, and no claims of external validity. Results
-   are associations for the countries and years in the sample.
-3. She did not comment on the agent-based extension. Leave it out unless Mattia
-   decides otherwise.
+## Mappa
 
-When a request conflicts with these constraints, say so before doing it.
+| Dove | Cosa |
+|---|---|
+| `main.tex` | solo `\input` e lo stretto necessario: niente pacchetti qui |
+| `preamble.tex` | tutti i pacchetti e l'impaginazione |
+| `sections/` | un file per capitolo, più `titlepage.tex` |
+| `references.bib` | esportato da Zotero (Better BibTeX): **mai modificarlo** |
+| `literature/` | una nota per paper (da `_template.md`), `reading-list.md`, `ch3-reference-options.md` |
+| `literature/papers/` | PDF; `txt/` = testo estratto: leggi questo, non i PDF |
+| `data/raw/` | file scaricati, mai modificati; `data/README.md` li descrive |
+| `data/processed/` | solo output degli script in `code/` |
+| `code/` | script Python che producono ogni tabella, figura e numero del testo |
+| `figures/` | figure generate e logo Ca' Foscari (`UNIVE_eng.png`) |
+| `scripts/` | `check_thesis.py` (sensori) e `style_blocklist.txt` |
+| `admin/` | corrispondenza con la relatrice, scadenze |
+| `docs/briefs/` | brief dei passaggi |
+| `build/` | compilazione di `check_thesis.py`, ignorata da git |
 
-## Approved structure
+Il modello ufficiale Ca' Foscari è in
+`../abm-thesis/thesis/CaFoscariUniversityofVenice-ThesisTemplateLatex/`.
+La repository `abm-thesis` è in **sola lettura assoluta**: solo lettura di
+file e git di consultazione con `--no-optional-locks`.
 
-Introduction; I. VAT Evasion and Compliance Incentives (1.1 Consumers as
-Auditors, 1.2 Probabilistic Incentives); II. Receipt Lotteries (2.1
-International Experiences, 2.2 The Italian Receipt Lottery, 2.3 Existing
-Empirical Evidence); III. Empirical Analysis (3.1 Reference Approach, 3.2 Data,
-3.3 Results, 3.4 Limitations); IV. Discussion and Policy Implications;
-Conclusions; References. Changing this structure needs the supervisor's
-approval.
+## Regole che non si negoziano (dettagli in METHODOLOGY §3)
 
-## Repository layout
+- **Fonti.** Mai inventare una fonte, una chiave, una pagina o una citazione.
+  Ogni chiave `\cite` esiste in `references.bib`; se manca una fonte, chiedi a
+  Mattia di aggiungerla in Zotero, non scrivere tu la voce. Le affermazioni su
+  un paper vengono dalla sua nota o dal testo in `literature/papers/txt/`; se
+  la nota non basta, leggi il testo o chiedi.
+- **Numeri.** Ogni numero viene da uno script in `code/` o da una fonte
+  citata con pagina. Mai scritto a mano. Testo o numero non pronto:
+  `\placeholder{...}` (`grep PLACEHOLDER build/main.log` li elenca).
+- **Detector prima di crederci.** Un controllo nuovo si prova prima su un
+  input noto come cattivo.
+- **Prosa.** Inglese accademico semplice. Prima di consegnarla passala con la
+  skill humanizer: niente lineette, niente «not X but Y», niente enfasi.
+- **Decide Mattia** che cosa entra nella tesi: proponi, abbozza, segnala
+  problemi; non riscrivere sezioni approvate senza che te lo chieda.
+- **Git.** Commit locali sì, in italiano; push mai senza conferma esplicita
+  di Mattia. Nessun trailer `Co-Authored-By`.
 
-- `main.tex`: only `\input` lines and the bare minimum. Do not add packages here.
-- `preamble.tex`: every package and layout setting.
-- `sections/`: one file per chapter, plus `titlepage.tex`.
-- `references.bib`: auto-exported by Zotero (Better BibTeX). Never edit it.
-- `literature/`: one Markdown note per paper, from `_template.md`;
-  `reading-list.md` tracks what is read. PDFs in `literature/papers/`,
-  extracted text in `literature/papers/txt/` (read the text, not the PDFs).
-- `data/raw/`: downloaded files, never modified. `data/processed/`: script output.
-- `code/`: Python scripts that build every table, figure and number in the text.
-- `figures/`: generated figures and the Ca' Foscari logo (`UNIVE_eng.png`).
-- `admin/`: supervisor correspondence and deadlines.
+## Formattazione (guida del Dipartimento di Economia + modello Ca' Foscari)
 
-## Formatting (Department of Economics guide + official Ca' Foscari template)
+Impaginazione già impostata in `preamble.tex`: margini, Times 12 pt,
+interlinea 1,5, capitoli in numeri romani su pagina dispari, numeri di pagina
+in basso al centro. Scrivendo:
 
-Title page and logo come from the official Ca' Foscari LaTeX template, a copy
-of which is in `../abm-thesis/thesis/CaFoscariUniversityofVenice-ThesisTemplateLatex/`
-(read only, never modify that repository). Layout follows the Department guide
-and is already set in `preamble.tex`: margins, 12 pt Times, 1.5 spacing, Roman
-chapter numbers, chapters on odd pages, page numbers bottom centre. When writing:
+- Tabelle e figure: didascalia descrittiva, riga `\source{...}`, anni e unità
+  dei dati. Si citano come «Table 1», mai «the table below».
+- Citazioni autore-anno (natbib, `apalike`): `\citet{key}` per «Author (2019)
+  shows», `\citep{key}` a fine frase o paragrafo, `\citep[p.~20]{key}` per le
+  citazioni letterali. Note a piè di pagina solo per spiegazioni, mai per i
+  riferimenti.
+- Fonti normative per articolo e comma (es. art. 2447-bis, co. 1, lett. a),
+  c.c.).
+- Siti web consultati in un elenco «Websites» separato (da impostare al primo
+  che serve).
 
-- Tables and figures: descriptive caption, a `\source{...}` line, reference
-  years and units for numeric data. Refer to them as "Table 1", never "the
-  table below".
-- Citations are author-year (natbib, `apalike` as in the template): `\citet{key}` for "Author (2019) shows",
-  `\citep{key}` at the end of the sentence or paragraph for indirect references,
-  `\citep[p.~20]{key}` for direct quotes. Footnotes only for explanations,
-  never for plain references.
-- Legal sources by article and paragraph (e.g. art. 2447-bis, co. 1, lett. a), c.c.).
-- Websites consulted go in a separate "Websites" list (to set up when the
-  first one is needed).
+## Sensori automatici (`.claude/hooks/sensori.py`)
 
-## Rules
+- `python scripts/check_thesis.py [--tutto]` esegue: C1 chiavi `\cite` in
+  `references.bib`; C2 compilazione `latexmk` in `build/` senza citazioni o
+  riferimenti non definiti; C3 cifre in frasi senza `\cite` né `\placeholder`
+  (avviso); C4 lineette e voci di `scripts/style_blocklist.txt` (avviso);
+  C5 pagine e `\placeholder` aperti; C6 se `code/` o `data/` sono cambiati,
+  rigenera i CSV in una cartella temporanea e li confronta con quelli
+  committati. Bloccanti: C1, C2, C6.
+- **A fine turno:** se il diff di `sections/`, `preamble.tex`, `main.tex`,
+  `code/` o `data/` è cambiato dall'ultimo verde, partono i controlli; rossi,
+  il turno non si chiude (dopo 3 tentativi sullo stesso diff si chiude e
+  avvisa).
+- **Su `git commit`:** negato con controlli bloccanti rossi o con un trailer
+  `Co-Authored-By`. `git push` chiede sempre conferma.
+- Finché `references.bib` è vuoto, C1 è rosso appena si cita qualcosa: è
+  voluto. Non aggirarlo; dillo a Mattia.
+- `code/01_extract_vat_gap.py` vuole `pdftotext` di poppler (quello di TeX
+  Live, non quello di Git) e il modo UTF-8 di Python (`python -X utf8`):
+  C6 li imposta da sé.
 
-- Never invent a source, a citation key, a page number or a quote. Every
-  `\cite` key must exist in `references.bib`. If a source is missing, tell
-  Mattia to add it in Zotero instead of writing the entry yourself.
-- Claims about a paper come from its note in `literature/` or from the PDF.
-  If the note does not cover the claim, read the paper or ask.
-- Every number in the text comes from a script in `code/` or from a cited
-  source. Never type a computed number by hand. Text or numbers not ready
-  yet go in `\placeholder{...}`; `grep PLACEHOLDER main.log` lists them.
-- Write plain academic English. Before handing over prose, check it with the
-  humanizer skill: no em dashes, no "not X but Y", no inflated wording.
-- Mattia decides what goes into the thesis. Draft, propose and point out
-  problems; do not rewrite approved sections without being asked.
+## Chiusura di un brief
+
+- Record in METHODOLOGY §4 nel formato dei record esistenti (Data, Brief,
+  Commit, Prodotto, Controlli, Scelte e limiti, Discrepanze trovate).
+- `python scripts/check_thesis.py --tutto` verde.
+- Commit locali, nessun push.
 
 ## Build
 
-`latexmk -pdf main.tex`, or compile on Overleaf (pdfLaTeX, BibTeX).
+`latexmk -pdf main.tex` (o `-outdir=build`), oppure Overleaf (pdfLaTeX,
+BibTeX).
 
-## Current status
+## Lingua
 
-- 23/11/2026: index approved by the supervisor.
-- 24/11/2026: notes written for the 11 papers in `literature/papers/` (one `.md` per paper in `literature/`; extracted text in `literature/papers/txt/`, read those instead of the PDFs). Reference approach for Chapter III chosen: Burger and Schoeman (2021), updated with the single-vintage EC series (see `literature/ch3-reference-options.md`), to confirm with the supervisor.
-- 24/11/2026: EC VAT gap data in `data/raw/`; country series 2000-2024 (Table 205, Excel) built and cross-checked against the PDF by `code/01_extract_vat_gap.py` (see `data/README.md`).
-- Next: draft Chapters I and II.
+`METHODOLOGY.md`, brief, commenti, docstring e commit in italiano. Tesi, note
+sui paper e `data/README.md` in inglese.

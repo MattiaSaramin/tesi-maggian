@@ -1,0 +1,61 @@
+# Blocklist di stile per il controllo C4 di scripts/check_thesis.py.
+# Fonte: skill humanizer, sezioni 1 (Not X but Y), 12 (parole abusate dai
+# modelli) e 13 (importanza gonfiata).
+# Una voce per riga: espressione regolare Python, senza distinzione fra
+# maiuscole e minuscole, cercata in ogni frase di sections/*.tex (commenti e
+# \cite tolti). Le righe che iniziano con # sono commenti.
+# Gli esiti sono avvisi: una voce può avere un uso legittimo (es. "robust"
+# negli errori standard, "key" come sostantivo). Si decide caso per caso.
+
+# --- §1 Not X but Y ---------------------------------------------------------
+\bnot\s+(just|only|merely)\b
+\bit'?s\s+not\b[^.]*\bit'?s\b
+\bnot\b[^.;]{1,60},?\s+but\b
+\brather\s+than\b
+\bthis\s+does\s+not\s+mean\b
+
+# --- §12 Parole abusate -----------------------------------------------------
+\bactually\b
+\badditionally\b
+\balign(s|ed)?\s+with\b
+\bbolster(ed|s)?\b
+\bcrucial\b
+\bdeep\s+dive\b
+\bdelv(e|es|ed|ing)\b
+\benduring\b
+\benhanc(e|es|ed|ing)\b
+\bgarner(s|ed)?\b
+\bgat(e|ed|ing)\b
+\bhighlight(s|ed|ing)?\b
+\binterplay\b
+\bintricate\b|\bintricacies\b
+\bkey\b
+\blandscape\b
+\bmeticulous(ly)?\b
+\bpivotal\b
+\bquietly\b
+\brobust\b
+\bshowcas(e|es|ed|ing)\b
+\btapestry\b
+\btestament\b
+\bunderscor(e|es|ed|ing)\b
+\bvaluable\b
+\bvibrant\b
+
+# --- §13 Importanza gonfiata ------------------------------------------------
+\bstands?\s+as\s+a\s+testament\b
+\b(pivotal|crucial)\s+moment\b
+\bplays?\s+a\s+(key|crucial|pivotal|vital)\s+role\b
+\b(marking|shaping)\s+the\b
+\bunderscores?\s+(its|the)\s+importance\b
+\breflects?\s+a\s+broader\b
+\b(enduring|lasting)\s+legacy\b
+\bsetting\s+the\s+stage\s+for\b
+\bevolving\s+landscape\b
+\bindelible\s+mark\b
+\bdespite\s+these\s+challenges\b
+\bcontinues?\s+to\s+thrive\b
+\bfuture\s+outlook\b
+\bthe\s+future\s+looks\s+bright\b
+\bexciting\s+times\s+ahead\b
+\ba\s+step\s+in\s+the\s+right\s+direction\b
