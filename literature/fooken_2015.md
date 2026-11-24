@@ -22,7 +22,7 @@ Workshop report, not a research paper. Tax authorities of Malta, Slovakia, Portu
 
 ## Portugal (pp. 18-20)
 
-- Before the lottery: e-invoice system (all traders issue invoices and report them monthly) and a consumer benefit of 15% of the VAT paid in four sectors (car and motorcycle repair, accommodation and food, hairdressing and beauty). The four sectors grew 2.5-9.5% faster than others in 2013; companies issuing receipts up almost 40%.
+- Before the lottery: e-invoice system (all traders issue invoices and report them monthly) and a consumer benefit of 15% of the VAT paid in four sectors (car and motorcycle repair, accommodation and food, hairdressing and beauty) (p. 18, first page of the Portuguese presentation). The four sectors grew 2.5-9.5% faster than others in 2013; companies issuing receipts up almost 40%.
 - Lottery ("Lucky Invoice"), weekly draws from April 2014 plus two extraordinary draws a year; one coupon per EUR 10 of invoice; cars as prizes; invoices must carry the consumer's NIF, usually registered by the seller.
 - First draw: 207 million coupons, 7.9 million buyers, 171,000 issuers. "no evaluation of the lottery scheme exists" (p. 20).
 
