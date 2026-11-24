@@ -1,0 +1,89 @@
+% =====================================================================
+%  preamble.tex: packages and layout
+%  Layout follows the Department of Economics guide
+%  ("Istruzioni per la redazione della prova finale", Ca' Foscari):
+%  margins 3 cm left/right and 2.5 cm top/bottom, 12 pt Times-like font,
+%  1.5 line spacing, justified text, page numbers bottom centre,
+%  chapters in Roman numerals starting on odd pages.
+%  Title page and logo: official Ca' Foscari LaTeX template
+%  (sections/titlepage.tex). The template itself uses 1 inch margins:
+%  to switch, change the geometry line below.
+% =====================================================================
+
+% --- Language and encoding ---------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{csquotes}
+
+% --- Font: Times (text and maths) ----------------------------------------
+\usepackage{mathptmx}
+
+% --- Page layout -------------------------------------------------------
+\usepackage[a4paper,left=3cm,right=3cm,top=2.5cm,bottom=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+% Page numbers bottom centre (plain style is already bottom centre)
+\pagestyle{plain}
+
+% --- Maths, tables, figures --------------------------------------------
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage[font=small,labelfont=bf]{caption}
+
+% Tables and figures numbered independently of chapters (Table 1, Figure 1)
+\usepackage{chngcntr}
+\counterwithout{table}{chapter}
+\counterwithout{figure}{chapter}
+
+% Source line below tables and figures: \source{Eurostat (2024).}
+\newcommand{\source}[1]{\par\vspace{2pt}{\footnotesize\textit{Source:} #1}}
+
+% --- Numbering: chapters in Roman numerals, sections as 1.1 ------------
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand{\thesection}{\arabic{chapter}.\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\theequation}{\arabic{chapter}.\arabic{equation}}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+
+% --- Heading formats ---------------------------------------------------
+\usepackage{titlesec}
+% Chapter: 14 pt, bold, centred, new (odd) page
+\titleformat{\chapter}[display]
+  {\centering\bfseries\fontsize{14}{17}\selectfont}
+  {\chaptertitlename\ \thechapter}{0.6em}{}
+\titleformat{name=\chapter,numberless}[display]
+  {\centering\bfseries\fontsize{14}{17}\selectfont}{}{0pt}{}
+\titlespacing*{\chapter}{0pt}{0pt}{2em}
+% Section: 12 pt, bold, left, indented, number followed by a period
+\titleformat{\section}
+  {\normalfont\normalsize\bfseries}{\hspace*{\parindent}\thesection.}{0.5em}{}
+% Subsection: 12 pt, italic, left, indented, number followed by a period
+\titleformat{\subsection}
+  {\normalfont\normalsize\itshape}{\hspace*{\parindent}\thesubsection.}{0.5em}{}
+
+% --- Footnotes: 11 pt, single spacing ----------------------------------
+\usepackage{footmisc}
+\renewcommand{\footnotesize}{\fontsize{11}{13}\selectfont}
+\setlength{\footnotesep}{0.5\baselineskip}
+
+% --- Bibliography: author-year (natbib + BibTeX, apalike as in the
+%     official Ca' Foscari template) ------------------------------------
+\usepackage[authoryear,round]{natbib}
+\bibliographystyle{apalike}
+
+% --- Placeholders ------------------------------------------------------
+% \placeholder{...} marks text or numbers that are not written yet.
+% Every placeholder is also written to the log: `grep PLACEHOLDER main.log`.
+\usepackage{xcolor}
+\newcommand{\placeholder}[1]{%
+  \typeout{PLACEHOLDER: #1}%
+  {\color{red!75!black}\bfseries [TO DO: #1]}}
+
+% --- Links (load last) -------------------------------------------------
+\usepackage[hidelinks]{hyperref}

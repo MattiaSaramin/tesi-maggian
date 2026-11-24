@@ -1,0 +1,1082 @@
+                                                ISSN 1725-7565 (PDF)
+                                             ISSN 1725-7557 (Printed)
+
+
+
+
+  TAXATION PAPERS            Improving VAT
+WORKING PAPER N. 51 – 2014
+                             compliance –
+              Jonas Fooken
+        Thomas Hemmelgarn    random awards
+                             for tax compliance
+         Benedikt Herrmann
+
+
+
+
+                             Taxation and
+                             Customs Union
+Taxation Papers are written by the staff of the European Commission’s Directorate-General for Taxation and
+Customs Union, or by experts working in association with them. Taxation Papers are intended to increase
+awareness of the work being done by the staff and to seek comments and suggestions for further analyses.
+These papers often represent preliminary work, circulated to encourage discussion and comment. Citation
+and use of such a paper should take into account of its provisional character. The views expressed in the
+Taxation Papers are solely those of the authors and do not necessarily reflect the views of the European
+Commission.
+
+
+Comments and inquiries should be addressed to:
+TAXUD TAXATION-PAPERS@ec.europa.eu
+
+Cover photo made by Milan Pein
+Despite all our efforts, we have not yet succeeded in identifying the authors and rights holders for some of
+the images. If you believe that you may be a rights holder, we invite you to contact the Central Audiovisual
+Library of the European Commission.
+
+
+
+This paper is available in English only.
+
+
+
+
+Europe Direct is a service to help you find answers
+to your questions about the European Union
+Freephone number:
+00 800 6 7 8 9 10 11
+A great deal of additional information on the European Union is available on the Internet.
+It can be accessed through EUROPA at: http://europa.eu.
+
+For information on EU tax policy visit the European Commission’s website at:
+http://ec.europa.eu/taxation_customs/taxation/index_en.htm
+
+Do you want to remain informed of EU tax and customs initiatives? Subscribe now to the Commission’s
+e-mail newsflash at: http://ec.europa.eu/taxation_customs/common/newsflash/index_en.htm
+
+Cataloguing data can be found at the end of this publication.
+
+Luxembourg: Office for Official Publications of the European Communities, 2015
+
+doi:10.2778/944663 (printed)                 doi:10.2778/609727 (PDF)
+ISBN 978-92-79-44639-9 (printed)             ISBN 978-92-79-44640-5 (PDF)
+
+© European Union, 2015
+Reproduction is authorised provided the source is acknowledged.
+
+PRINTED ON WHITE CHLORINE-FREE PAPER
+Improving   VAT compliance
+       –random awards for tax compliance
+
+              Fiscalis Workshop
+
+              06.05.2014
+
+              Ispra (IT)
+
+
+
+              Report
+              DG Taxation and Customs Union (TAXUD)
+
+              Joint Research Centre (JRC)
+European Commission
+Joint Research Centre
+Institute for Health and Consumer Protection
+
+https://ec.europa.eu/jrc/en/institutes/ihcp
+https://ec.europa.eu/jrc
+
+Legal Notice
+Neither the European Commission nor any person acting on behalf of the Commission
+is responsible for the use which might be made of this publication.
+
+JRC90599
+
+© European Union, 2014
+Executive summary
+The use of receipt-based tax lotteries to increase      While the general idea of a tax lottery is rela-
+(VAT) tax compliance has been of growing in-            tively straightforward, the specifics of how best
+terest amongst EU Member States. Some coun-             to design and introduce the lottery are often
+tries have introduced such lottery schemes,             less clear. Also the positive fiscal effect (the
+namely Malta in 1997, Slovakia in 2013 and              cost of the lottery being outweighed by the re-
+Portugal in 2014. Others have been intrigued            duction of VAT evasion) is an empirical ques-
+about the possibility of introducing a lottery.         tion. Furthermore, the political economy (i.e.,
+The use of tax lotteries also has a history out-        considerations of how to get such a scheme
+side of Europe, notably in Taiwan since the             into the political process) of a tax lottery re-
+1950s. While there is growing interest in the           quire consideration in advance. Additionally,
+use of tax lotteries throughout Europe, the un-         the tax lottery can also serve other purposes,
+derstanding of best practises and success fac-          such as serving as a communication vehicle
+tors, is still limited. Therefore, this workshop        to the citizens to stress the importance of tax
+brought together countries with experience              payments. They may also trigger a public dis-
+and those interested in running tax lotteries.          cussion about the two-way character of taxes
+TAXUD and the JRC in this context coordi-               (them being more than just a tribute, but some-
+nated, establishing a platform for discussion           thing from which citizens expect something
+amongst the Member States.                              in return). To discuss these points, Euro­pean
+                                                        countries who had already a lottery scheme in
+Tax receipts lotteries are designed to increase the     place (Malta, Slovakia, Portugal) were invited
+issuance of receipts in business-to-consumer-trans­     to present their experiences, additional to pres-
+actions. This way, transactions are more likely to      entations by a further invited specialist (Geor-
+be part of the official (not the shadow) economy        gia), a researcher on this topic (with an imple-
+and VAT can be collected. The idea of lottery           mentation proposal for Greece) as well as the
+schemes is to provide consumers with an incen-          TAXUD and the JRC together with interested
+tive to ask for a receipt. The incentive is that the    countries, to discuss the specificities.
+receipt is not just a piece of paper documenting
+the transaction made, but serves as a (potential)       Participants came together for a one-day work-
+lottery ticket, giving consumers eligibility to         shop. Points of particular importance were to
+participate in a tax lottery. The lottery in turn       consider the moral issue of lotteries, to flank
+gives the chance to win a prize if for a randomly       the lottery with an informational campaign,
+drawn receipt. Hence, while obtaining the re-           to use the lottery as a data collection tool, to
+ceipt is (for any legal transaction) of no extra cost   keep transaction costs of participating in the
+to the consumer, it becomes valuable, as it serves      lottery low, to consider all the actors involved,
+as a lottery ticket. For the tax authority the cost     and to use the data generated in the process
+of paying prizes (and administering the lottery)        of the lottery. It was also discussed that the
+is, in turn, outweighed by the extra revenue of         fiscal success of the lottery can be significantly
+an increased tax base, and by a citizen-policing        increased if focussing on particularly problem-
+effect of detecting VAT-dodging businesses.             atic sectors, where cash-in-hand practises are
+
+                                                                                 Executive summary | 3
+more prevalent, while putting less emphasis           section the motivation and elements of the
+on large corporations and retail chains, for          workshop are summarised briefly. More detail
+which the fiscal effect is minimal.                   is included later, consisting of presentation
+                                                      protocols, the agenda, the participant list, an
+This report summarises the workshop, follow-          evaluation and reference to further informa-
+ing a pyramidal approach. In the following            tion.
+
+
+
+
+4 |   Improving VAT compliance – random awards for tax compliance
+Table of contents
+                     3 Executive summary
+                     7 Report
+                     7		Introduction
+                     8		 Role of TAXUD and JRC
+                     9		 Role of participating countries
+                    			 and speakers
+                    10		Evaluation
+                    10		Outlook
+                    11 Protocols
+                    11		 Welcoming by the management
+                    			 of the IHCP
+                    11		 Prize competition–a behavioural
+                    			 economic view on a surprising
+                    			 phenomenon
+                    12		 Fiscal receipts random awards
+                    			 schemes–experiences of Malta
+                    14		 Impact of random awards for VAT tax
+                    			 receipts–the experience of Slovakia
+                    17		 APODIXI–An idea for a new
+                    			 random awards for tax compliance
+                    			 scheme in Greece
+                    18		 ‘Lucky invoice’: a tax citizenship
+                    			 project as an instrument to fight tax
+                    			 evasion in Portugal
+                    20		 Impact of random awards for VAT tax
+                    			 receipts–the experience of Georgia
+                    21		 Random awards for tax compliance
+                    			 –medicine for all problems?
+                    			 Potential and limitations
+                    23 Programme
+                    24 List of participants
+                    26 Participant evaluation and feedback
+                    29 Further information
+
+
+
+
+                                          Table of contents | 5
+Report
+Introduction                                           case, once a receipt is issued it becomes more
+                                                       difficult for sellers to evade VAT, independent
+Combatting and reducing tax evasion is an              of the cash register system of a country.
+evergreen topic for tax administrations. While
+many tax administrations are already well-             However, fiscal receipts are often of no use for
+geared to improve tax compliance using ad-             consumers. They are only an extra piece of pa-
+vanced control and fine systems, in recent             per which can (and is) typically disposed of
+times interest has be growing in the use of            immediately after the purchase. Even more, in
+softer measures, many of them being intro-             many countries the social norm is not to ask
+duced in the wake of research in behavioural           for a receipt. A receipt would only be costly for
+economics.                                             the seller and the consumer, even though the
+                                                       cost in any legal transaction is minor (ink and
+One such behavioural economic tool is the              paper for the seller, the extra work of dispos-
+use of fiscal receipts lotteries, mainly to in-        ing the receipt for the consumer). However,
+crease VAT compliance. Not least since the             not asking for a receipt facilitates evasion by
+introduction of a fiscal receipts lottery in Slo-      the seller. Particularly from the consumer side
+vakia in 2013 and the large media echo which           this societal cost of facilitating evasion is often
+followed its announcement, has increased               not considered and the possibility to obtain
+the interest of numerous EU Member States              the receipt is foregone. To change this attitude
+to introduce similar measures. The workshop            is the main aim of a tax receipts lottery. The
+was therefore designed to collect information          idea of introducing such a lottery is to make
+about the status quo of the Slovakian and              the receipt (even if only psychologically) valu-
+other lottery systems that have already been           able to the consumer. If the receipt serves as a
+introduced throughout Europe, to investigate           lottery ticket, consumers might have a reason
+potential success factors and to allow those           to request it. Furthermore, in a country where
+countries with experience in lottery schemes           the prevalent norm is not to ask for a receipt,
+to exchange their experiences, while potential-        it can also serve in a (desirable) blame game:
+ly also bringing value to those countries new,         as there is a (minimal) cost of issuing the re-
+but open to the idea of introducing a lottery.         ceipt for the seller, a consumer who requests a
+                                                       receipt but has no use from the receipt might
+The concept of a tax receipts lottery is based         indicate that he would like to introduce so-
+on the idea that a consumer purchase is much           cial waste. Or he even distrusts the honesty of
+easier to record in the official economy, where        the seller and openly states his mistrust when
+it can be taxed by the authorities, if sellers issue   asking for the receipt. The consumer might
+a fiscal receipt to the customer. In some coun-        therefore refrain from requesting the receipt
+tries, if an advanced cash register system is in       in order not to upset the seller. However, if a
+place which directly communicate transac-              lottery is in place, asking for a receipt may not
+tions to the tax authorities, all transactions for     indicate mistrust, but simply the desire to par-
+which a receipt is issued will be taxed. In any        ticipate in the lottery. The psychological cost
+
+                                                                                             Report | 7
+of asking may therefore be reduced. Hence,            been applied. However, recently, research in
+for the consumer the value of the receipt is in-      the area of behavioural economics has in-
+creased, while the potential cost is decreased.       creased in order to gain a better understanding
+Therefore, he will be more likely to ask for a        of behavioural factors of decision-making in
+receipt and help move transactions into the           general and tax payment decisions in particu-
+official economy.                                     lar. The basic idea of behavioural economics
+                                                      is to combine insights from economics and
+Furthermore, additional to this idea, the tax         psychology, typically in decision frameworks
+receipts lottery also often aims to increase          in which economic decision motivators, often
+awareness for tax evasion. In a way, consum-          monetary in nature or at least quantifiable,
+ers are pointed to the general problem of VAT         determine decisions jointly with psychologi-
+evasion and are even potentially given a small        cal motivators, which are based on potentially
+policing rule–they are being more aware of            latent mental processes and difficult to deter-
+whether sellers issue receipts and can identify       mine exactly. Tax payment decisions, where
+those who (maybe notoriously) don’t. Based            moral concerns interact with clear monetary
+on these observations they can report misbe-          incentives, are one example for behavioural
+haviour to the authorities and potentially in-        economics. Decisions about the use of lot-
+crease the fairness between sellers. Therefore,       teries are another prominent example of be-
+the consideration of communicating the pro-           havioural economics, as quantifiable factors,
+ject well to consumers is important and it is         mainly the probability of winning together
+necessary to provide consumers with ways to           with the prize to be won, play a role in lottery
+contribute also to this second element of im-         participation decisions in conjunction with
+proved enforcement measures.                          non-economic motives, such as the subjective
+                                                      perception of the objective probabilities of
+Finally, the interest in running lottery schemes      winning the lottery (the role of low probabili-
+is that they may, in comparison to other ways         ties in decisions is a major area of behavioural
+of increasing compliance that are open to the         economic research) or the enjoyment individ-
+tax agency, be very cheap. This is also why           uals may draw from gambling.
+many tax authorities started to be interested
+into the topic. To meet this increasing inter-        Another important characteristic of behav-
+est and to provide potential scientific support,      ioural economics is that it is less theory-driven
+TAXUD and the JRC decided to create a plat-           and theory-dogmatic compared to the classi-
+form for discussion and exchange between the          cal economic approach. Therefore, the use of
+Member States, increasing the knowledge base          empirical data and particularly of economic
+on the topic and to dwell into concrete and           experiments is much more central in the field
+specific issues regarding the question of tax         of behavioural economics. This also means
+lotteries.                                            that research and (policy) application are con-
+                                                      nected much closer: the best way to imple-
+Role of TAXUD and JRC                                 ment a certain policy may not be evident from
+                                                      a (potentially very unrealistic) pre-determined
+As mentioned before, tax collection and en-           economic model. Instead, much of the fine-
+forcement have classically been domains in            tuning and of crucial success factors may still
+which legal control and fine systems have             have to be determined. While this does not
+
+8   | Improving VAT compliance – random awards for tax compliance
+mean that behavioural economists start with         Role of participating
+an unclear idea about what can be expected          countries and speakers
+based on existing theory, research and experi-
+ence, however, they are often more inclined to      As outlined in the previous section, the main
+find out about the specificities and run a tai-     aim of the workshop was to provide a plat-
+lored experiment to pre-test potential policies,    form for discussion between the Member
+as the exact interaction of psychological, cul-     States. This included discussion between those
+tural and economic factors can often not be         countries who had already experience with tax
+easily predicted. At the same time, although        receipt lotteries and those who didn’t. Further-
+hard to predict, they may be tested relatively      more, it was tried to organise alternative ideas
+cheaply in a small-scale experiment, while the      to implement a lottery scheme, to be informa-
+impact from behavioural insights may be very        tive for the participating countries interested
+high for a given policy.                            in implementing a tax receipts lottery scheme.
+
+Due to the important influence of behaviour-        Based on these considerations, the countries
+al economic factors in tax payment decisions        who had already implemented a lottery were
+and the research-orientation of behavioural         identified: Malta, Slovakia and Portugal. Fur-
+economics when providing policy advice,             thermore, a lottery had also been introduced
+TAXUD and the Behavioural Economics                 in Georgia, therefore a specialist from this
+Team of the JRC have established a research         non-EU state was invited. Finally, another
+collaboration, mainly aiming to provide a           researcher was invited who had developed a
+common platform for discussions between             framework for how the lottery could be in-
+the Member States, with members of TAXUD            troduced in Greece (or another country), to
+and the JRC present and on tax topics in            provide participants with an alternative blue
+which behavioural economics factors play            print and to give those countries with interest
+an important role, and where exchange and           of introducing a lottery and idea of what they
+small-scale scientific advice is useful. As tax     may want to consider when implementing a
+receipts lotteries are clearly such an area, fol-   lottery.
+lowing a general workshop on the usefulness
+of a behavioural economic approach in tax           All of the intended speakers, i.e. the relevant
+compliance which was conducted in the pre-          specialists from Malta, Slovakia, Portugal and
+vious year, they decided to organise the cur-       Georgia, as well as the Greek specialist with his
+rent workshop to allow for exchange between         lottery design agreed to attend the workshop
+relevant experts from EU Member States.             and to present their design. Additionally, two
+                                                    short presentations were given by the JRC to
+TAXUD and the JRC hence mainly took a co-           put everything into a common framework and
+ordinating and moderating role between the          TAXUD moderated the concluding general
+countries. They also provided an introduction       discussion.
+into the logic and methodology of behaviour-
+al economics, and guided through the final
+discussions.
+
+
+
+
+                                                                                         Report | 9
+Evaluation                                           Outlook
+The workshop was very successful given its            The workshop was organised as a free-stand-
+aims. There was a large interest by the Mem-          ing event which does not require any formal
+ber States, with a total of 39 participants at-       follow-up. However, due to the large interest
+tending. Participating Member States (typical-        by Member States to introduce lotteries, some
+ly with two representatives) included Cyprus,         form of continuation should not be excluded.
+Czech Republic, Estonia, Finland, Greece,             Furthermore, in the course of the workshop
+Hungary, Latvia, Lithuania, Luxemburg, the            not only known success factors were discussed
+Netherlands, Malta, Poland, Portugal, Spain           and exchanged, but also the need for a quanti-
+and Slovakia. Presentations were followed             tative evaluation was mentioned by essentially
+with interest, with the presentations triggering      all countries currently running a lottery. Due
+fruitful discussions. Furthermore, much detail        to this request the JRC offered to provide some
+was communicated to the participants, mak-            small-scale scientific support, given its limited
+ing the workshop useful for those interested in       personnel resources. Results from this evalu-
+introducing similar schemes, as well as leading       ation could be another outcome to be made
+to real information exchange between those            available to all interested Member States and
+countries with existing experience.                   to the research community, providing a useful
+                                                      tool for improved government efficiency and
+The workshop was also evaluated using a post-         governance across Europe.
+workshop questionnaire. The full evaluation
+can be found at the end of the report. Sum-
+marizing from this evaluation, the feedback
+has been overwhelmingly positive, with the
+only real request for improvement regarding
+the workshop’s location and limited space,
+which, however, was largely due to the surpris-
+ingly high uptake from interested participants
+upon short notice.
+
+
+
+
+10   | Improving VAT compliance – random awards for tax compliance
+Protocols
+Welcoming by the                                   models that rely exclusively on the assumption
+management of the IHCP                             of fully rational and selfish decision-makers.
+                                                   As such, behavioural economics tries to ob-
+C. Nicholl, Unit Head, Public Health Policy        serve and understand real behaviour, instead
+Support (PHPS), IHCP, JRC                          of viewing it mainly through a predefined
+                                                   theoretical framework. This is one reason why
+Unit Head Ciarán Nicholl welcomed partici-         behavioural economic research relies heavily
+pants to the workshop. He also introduced the      on economic experiments, where different
+JRC as one of the organisers of the event, out-    scenarios can be investigated and potential
+lining its mission and structure. As such he set   causal effects identified in a more clean way.
+the wider framework of the workshop.
+                                                   To make participants familiar with the experi-
+                                                   mental approach in behavioural economic
+                                                   methodology and to make it more intuitive
+Prize competition                                  how non-monetary factors may influence the
+–a behavioural economic                            decisions of individuals, a decision-making
+view on a surprising                               experiment was conducted with the partici-
+phenomenon                                         pants. The experiment used was a prize con-
+                                                   test, where participants overinvest, compared
+B. Herrmann, Team Leader, Behavioural              to the prediction when assuming rational deci-
+Economics Team, PHPS, IHCP, JRC                    sion makers, in order to win a prize. A similar
+                                                   logic driving overinvestment in this experi-
+Benedikt Herrmann, in his role as the team         ment (behaviour confirmed by decisions of
+leader of the Behavioural Economics Team           the participants) is also what is driving par-
+(BET), introduced participants to the idea of      ticipation in the lottery (participation in the
+behavioural economics, the branch of eco-          lottery would not necessarily be rational for
+nomics which is researching phenomena like         as many people as it is observed, because the
+the use of lottery schemes and ways to em-         opportunity costs of participation may exceed
+ploy soft measures to influence individual be-     the expected gain from winning the lottery).
+haviour in a desirable way. A central insight      The experiment was incentivized–towards the
+from behavioural economics is that economic        end of the workshop two participants were
+and psychological factors are jointly responsi-    paid (in chocolate) based on the decisions they
+ble for determining decision-making. Hence,        had written down on their decision paper.
+monetary incentives together with non-mon-
+etary incentives, as well as cognitive effects     After conducting and discussing the experi-
+(the capability to fully understand a decision     ment, the logic and approach of tax lotteries
+framework) can interplay in ways that lead to      was outlined. This was done based on empiri-
+crucial changes in decisions made compared to      cal evidence from Taiwan, where the impact of
+what would be predicted by classical economic      the lottery was argued to have increased VAT
+
+                                                                                   Protocols | 11
+revenue by up to 20%. Further indication, in-         lion. VAT revenues being responsible for rais-
+cluding the intricate dynamics of such a tool,        ing 22% of government income. It was also
+was also given based on experimental econom-          outlined that the issuing of receipts for busi-
+ic evidence generated in a study in Greece that       ness-to-consumer purchases is important for
+had been conducted by the BET of the JRC.             the tax authority to know the tax base. For
+The experiment showed that the introduction           this reason it is also a legal obligation (though
+of a tax lottery increased initial compliance in      it cannot be legally sanctioned) for customers
+the laboratory substantially, though the effect       to retain receipts from purchases for 24 hours
+of the lottery on total tax payments faded over       after the purchase has been made. This obliga-
+time. It was therefore argued that both artifi-       tion was introduced into the legislation to fa-
+cial scientific (based on economic laboratory         cilitate field audits. A similar motivation as for
+experiments) and field-based empirical (based         this legal obligation to get a fiscal receipt in
+on data and experience of the Member States)          purchases is the reason for the existence of the
+evidence should be used together for design-          Maltese tax receipts lottery. Hence, the lottery
+ing optimal policies. With this basic idea the        is seen to provide consumers with an incen-
+topic was handed to the presenters from the           tive to ask for the receipt and keep it, which
+Member States.                                        in turn makes it easier for tax authorities to
+                                                      control VAT compliance.
+
+Fiscal receipts                                       Afterwards, more detail was provided about
+random awards schemes                                 the lottery scheme. The lottery was originally
+                                                      introduced in 1997 and was partly electronic,
+–experiences of Malta                                 and partly contained the physical draw of
+C. Vella, Director-General, VAT Department            lottery tickets. The current scheme, which is
+of the Ministry for Finance, Malta                    employing an actual draw of physical receipts
+                                                      from a very large drum, is in place since 2000.
+First experience on the use of a tax receipts         More specifically, there is one draw per month,
+lottery was presented by Malta. Malta has             taking place on the 15 th of every month (pro-
+been the first European country to introduce          vided it is a weekday), with all fiscal and VAT-
+a tax receipts lottery, as early as 1997, and con-    relevant receipts from the previous month be-
+sequently has a long history and experience           ing eligible to be part of the lottery. Eligible
+with running the lottery. To give the audience        receipts are handwritten receipts (on forms
+a better idea, first the lottery was put into         provided by the VAT department to the sup-
+the scope of Malta, as some particularities of        plier), fiscal cash register receipts (with sealed
+Malta as an island-state have to be taken into        memory), and receipts issued by computerised
+account when contemplating to extrapolate             systems that have been authorised by the tax
+the Maltese lottery scheme to another (and            authorities. To be able to participate in the lot-
+necessarily larger) European country. That is,        tery, receipts have to be submitted by the 10 th
+it was outlined that Malta is the EU’s small-         of the month by hand or sent by mail, follow-
+est Member State, with a population of about          ing the month in which the receipt has been
+400 000 living in a geographically small area.        issued. Receipts have to be identifiable by hav-
+Furthermore, the role of VAT in the govern-           ing the name, surname and identity card num-
+ment budget was outlined, with EUR 587 mil-           ber recorded on the back side of the receipt.
+
+12   | Improving VAT compliance – random awards for tax compliance
+Lottery participants can also (optionally) re-         While no major data analysis takes place in the
+cord their address and telephone number.               course of the lottery, some figures have been
+                                                       recorded. It has been observed that the lottery
+The lottery itself pays every receipt that has         is becoming more popular with a tendency of
+been drawn 100 times its value, while there is         a rising number of receipts submitted for the
+a minimum prize threshold of EUR 233 and a             lottery, with 32.5 million in 2007 up to 35.7 mil-
+maximum threshold of EUR 11647. If the win-            lion in 2013. The number of receipts is thereby
+ning receipt is below the minimum (of EUR              estimated from the weight of total receipts in
+2.33) or above the maximum (of EUR 116.47),            the lottery drum. While this is an indicator of
+it is treated as if it had the minimum or maxi-        the sustained popularity of the lottery, no sci-
+mum value, respectively. Furthermore, the lot-         entific or quantitative evaluation of the success
+tery works with a fixed winning amount. That           of the lottery has been conducted. Hence, it is
+is, further lottery tickets are being drawn until      not known whether the lottery has increased
+the allocated budget of EUR 58234 has been ex-         VAT compliance in the short or long term.
+hausted (or exceeded, as further tickets are being     This, together with practical issues that would
+drawn until the number of awarded prizes has           have to be considered when implementing the
+reached this number). There are no limits on the       Maltese lottery to a country with much larger
+number of receipts a single individual can enter       population makes it more difficult to directly
+into the lottery and the same individual may           provide advice to other Member States of how
+win several times in the same lottery drawn.           to introduce a similar scheme in their country.
+
+Practically, the lottery is done by mixing all par-    Discussion: The presentation was followed by a
+ticipating fiscal receipts in a large drum, organ-     discussion of the Maltese representatives with
+ised by the Department of Lotto. The draw is           the audience. This included:
+public, conducted in a public place and super-         • the eligibility of foreigners to the lottery,
+vised by an ad-hoc board. There are representa-        • the further use of receipts by the tax author-
+tives from the Notary to Government, VAT de-              ities (e.g. to support audits),
+partment, the Lotto department, the National           • how the collection of receipts is done prac-
+Audit Office, the public present at the drawing.          tically and if it is necessary to submit them
+Single receipts are being drawn from 8 holes of           physically,
+a rotating drum in a successive order. When be-        • the data that is collected in the process and
+ing drawn, receipts are verified by the board and         what it is used for.
+the respective prize is allocated if the receipt has
+been found valid. Based on these draws winners
+are being determined and receive cheques with
+the winning amount, organised by the Lotto
+department. Results are also published online
+by the Department of Information and in the
+local newspaper on the day after the draw. Due
+to data protection issues (since more recent
+times) the winners can be identified only by
+their ID number. After the lottery draw receipts
+are removed from the drum and recycled.
+
+                                                                                         Protocols | 13
+Impact of random awards                               In order to understand the sources of the tax
+for VAT tax receipts–                                 gap, authorities took several steps. One in-
+                                                      cluded the identification of problematic can-
+the experience of Slovakia                            didates, that is, sectors in which VAT evasion
+M. Filko, Director, IFP, Ministry of Finance          is more prevalent. This identified some usual
+of the Slovak Republic                                suspects in agriculture, construction, wholesale
+                                                      and retail trade, hotels and restaurants, as well
+The second country presentation was given             as (surprisingly) also in the professional ser-
+by the tax authorities of the Slovak Republic.        vices industry. As a result an action plan was
+The tax lottery scheme in Slovakia has been           introduced to combat tax evasion. Most of the
+introduced in the second half of 2013, receiv-        plan included typical control measures, which
+ing widespread media attention and causing            made the monitoring and detection of tax
+a large increase in interest regarding the use        evaders easier from the side of the authorities.
+of such lottery schemes across Europe. The            Furthermore, it was decided to introduce the
+workshop described in this report is partly a         tax receipts lottery, which has a much stronger
+response to the interest which has followed           behavioural component and involves partici-
+the media echo on the Slovakian tax receipts          pation and support by third parties, namely
+lottery scheme.                                       normal citizens involved in consumer transac-
+                                                      tions. The lottery in this context had namely
+The presentation of the lottery scheme in Slo-        the aims of being a tool for communicating
+vakia first provided a larger picture of why the      the importance of VAT compliance to citizens,
+issue of fighting tax evasion had come about          to increase surveillance by the citizens, and ul-
+to be a major topic for government policy.            timately to improve the ability to collect taxes
+That is, while the effective tax rate (the share      more effectively. As for the case of Malta, the
+of VAT revenues in the tax base) had been ris-        logic behind the introduction of the lottery
+ing in Slovakia prior to joining the European         was to motivate consumers to ask for a receipt
+Union (EU), since Slovakia’s membership in            and to get them involved in–comparatively
+the EU in 2005 it had been significantly fall-        mild–citizen policing in daily transactions.
+ing, reaching levels that were much worse than
+EU average and also clearly lower than during         In the following, the details of practical im-
+the pre-EU era. Also the VAT gap (the differ-         plementation of the lottery in Slovakia were
+ence between collected VAT and the VAT that           described. The rules for the lottery were that
+should be collected if all transactions were le-      all receipts with value of EUR 1 or higher were
+gal) had been one of the highest in Europe            eligible to participate. Furthermore, receipts
+and almost twice the EU average in 2011. Fur-         were only valid to be registered in the lottery
+thermore, the VAT gap had been increasing             for two months after the purchase. In order
+from its low point of 18.2% in 2003 to a high         for a consumer to participate in the lottery,
+point of 40.1% in 2012. Hence, tax evasion,           receipts had to be registered using any of four
+and VAT evasion in particular, was a pressing         alternative channels: (1) online via the inter-
+issue for government revenues. For this rea-          net, (2) via a SMS text message, (3) through
+son, concerted efforts to reduce tax evasion          the National Lottery Company which served
+were launched in 2012, and the tax receipts lot-      as the operator of the lottery, or (4) through
+tery was part of these efforts.                       automatic registration by the retailer issuing
+
+14   | Improving VAT compliance – random awards for tax compliance
+the receipt. In order to be registered in the lot-     3 million submitted every two weeks. In total
+tery draw, the registration had to include the         about 10% of the population registered to par-
+unique identification number of the cash reg-          ticipate in the lottery at least once. Further de-
+ister issuing the receipt, the date and time of        tail about the participation in the lottery was
+the transaction, and the amount of the trans-          provided, including information about the
+action. Particularly the first was necessary to        structure of participation in the lottery. For
+identify and trace back the transaction, and           example, the number of individuals participat-
+was also feasible as any seller in Slovakia needs      ing in the lottery has declined before becom-
+to employ such an electronic machine, which            ing more stable around 80000, while the num-
+can be identified by the tax authorities.              ber of cash registers included in the lottery is
+                                                       more or less stable since the beginning. This
+In the following, the lottery was operated by          indicates that the monitoring of companies
+the National Lottery Company and imple-                issuing cash receipts is similar to what it was
+mented similar to a regular lottery. Prizes were       at the start. On the other hand, the number
+awarded with equal chance for every receipt,           of receipts submitted per player has increased,
+independent of the value of the purchase.              mainly driven by ‘professional’ players, i.e. in-
+Each submitted receipt had a chance of win-            dividuals who devote significant time to par-
+ning via three difference channels, named the          ticipation in the lottery. These players also ap-
+first, second and third chance. The first chance in-   pear to register more receipts than the average
+cluded a draw every two weeks in which ten             household’s purchasing power, indicating that
+prizes valued from EUR 100 to EUR 10000                these individuals are submitting tickets of pur-
+were awarded. This represents a significant            chases that they have not made themselves.
+amount and corresponds to 0.12 to 12 times             Furthermore, it is also worth noticing that
+the average monthly wage. The second chance in         these players tend to be attracted to the lottery
+turn is drawn once per month and is based on           due to gambling motives and the mispercep-
+regional characteristics. More specifically, in        tion of probabilities, as even for professional
+this draw there was one winner each from the 8         players the expected gain from participating
+administrative regions of Slovakia. The winner         in the lottery measured by the time required
+in this monthly draw was one particular cash           to register tickets is below the typical average
+register, and a second lottery amongst all re-         wage. I.e., participation of these individuals
+ceipts submitted using this register was drawn.        cannot be explained from a fully rational in-
+In this lottery both financial and non-finan-          come-maximization point of view.
+cial (a car) prizes were drawn, and under the
+current framework each winner of this lottery          There was also information provided about
+receives a EUR 5 000 cash prize. Finally, a third      the regional distribution of players, with most
+chance was used over all submitted receipts,           players from the Bratislava region, however,
+in which the winner became eligible in a TV            also indicating a significant total uptake of
+show (Cena je sprána = ‘The prize is right’).          the lottery in all regions. Additional detail was
+                                                       also provided on the distribution of submitted
+Since the introduction of the lottery scheme,          receipts by sector. Non-surprisingly, the by far
+it has proven to be popular, with 7 million re-        largest share of receipts is sourced from the re-
+ceipts registered in the first run of the lottery,     tail sector, again here with a concentration on
+and still a relatively stable number of around         big retail chains. This also hinted to a short-
+
+                                                                                         Protocols | 15
+coming of the lottery, as these chains tend to       EUR 1.6 million, which included marketing.
+issue receipts for purchases or at least formally    Total cost in 2014 is in turn estimated to be
+register the transaction anyway; hence, the ex-      another EUR 1.6 million. While this indicates
+tra gain through policing due to the lottery is      that the lottery would break-even, it is gener-
+minimal. On the contrary, the more problem-          ally judged to be of modest impact compared
+atic service industry (in terms of tax evasion) is   to other available measures in fighting tax eva-
+only responsible for 2 % of submitted receipts.      sion.
+Hence, from the big shot of the lottery only a
+small hit is reaching the main target of these       There was also some outlook with future
+problematic candidates.                              recommendations presented. This included
+                                                     measures to keep the lottery attractive, such
+There was also some first analysis on the im-        as new features in the prize scheme (similar to
+pact of the lottery in fiscal terms. The analysis    the first, second and third chance), and the goal
+of success factors focussed on small compa-          to motivate consumers to ask for receipts in
+nies, as those are suspected to be those more        small shops, restaurants and when purchasing
+likely to engage in tax evasion. For similar rea-    services. Furthermore, the additional possibil-
+sons there was also a focus on service indus-        ity for consumers to register invoices, not only
+tries. However, first analysis did not show a        cash receipts, was advocated. Finally, the need
+significant increase of revenue from particular      for further quantitative analysis was pointed
+firms from whom also more receipts had been          out.
+issued. There was, however, a higher rate of
+sales increases from the pre- to the post-lottery    Discussion: Again, the presentation was fol-
+period in small retail compared to the sales         lowed by discussion with the audience, which
+increase in larger retailers. However, the attri-    included:
+bution of this increase in not identifiable to       • questions about how to introduce the lot-
+the lottery alone, mainly due to the multiple          tery, which in Slovakia was fully adminis-
+channels with which improved tax compli-               tered by the National lottery company; this
+ance was promoted. It was also discussed that          company took care of prizes, draws, receipts
+the policing of sellers not issuing receipts has       collection and recording of tickets,
+been increased, however, the impact of this          • questions about data collected and how it
+measure (and the cost-effectiveness compared           was used; however, here only preliminary
+to other measures) has not yet been assessed.          results were available,
+                                                     • questions about cross-checking the submit-
+Finally, the costs and benefits of the lottery         ted receipts; that is, checking not only the
+were discussed. The fiscal impact of the lot-          registration of the cash register with the tax
+tery is estimated to be modest, leading to ex-         authorities, but also cross-checking if the
+tra revenue of about EUR 8 million annually            claimed purchase had been equally record-
+when extrapolating from the experience in the          ed by the register as required,
+last quarter of 2013 and when basing the ef-         • a discussion of how to best address the fact
+fect from a focus on restaurants and retailers         that there are ‘problematic candidates’ who
+(who are, however, arguably the most critical          are more prone to evasion and how it would
+sectors; i.e. most of the effect should accrue in      best be possible to target these specific sec-
+these sectors). This compares to initial costs of      tors in the lottery.
+
+16 | Improving VAT compliance – random awards for tax compliance
+APODIXI–An idea for a new                           However, the Taiwanese system appeared to be
+random awards for tax                               difficult to be introduced in Greece, as most
+                                                    cash registers would have to be changed for
+compliance scheme                                   such a scheme. Therefore a more flexible ap-
+in Greece                                           proach with a registration and award scheme
+                                                    using mobile phones was advocated. This sys-
+V. Georgiou, National Centre of Scientific Re-      tem was to work such that buyers would be
+search DEMOKRITOS, Athens, Greece                   able to register purchases to the lottery via
+                                                    SMS, including the necessary data of the re-
+The following presentation was done by the          ceipt: namely, the nine-digit fiscal code of the
+representative of a Greek research centre, out-     seller, the date and time of the transaction, as
+lining the idea and the required technology         well as the amount. The lottery participant in
+to implement a tax receipts lottery scheme in       turn would be uniquely and positively identi-
+Greece. The presentation started with some          fiable through his or her mobile phone num-
+information on the problem of tax evasion in        ber. Based on the SMS received, a comput-
+Greece in general, and of VAT evasion in par-       er server would record all data and generate
+ticular, with an estimated 30% of VAT which         draws, and prizes could be easily adjusted of-
+is evaded. In short, considering existing statis-   ten to keep interest in the lottery high. It was
+tics together with common sense suggests that       further argued why the use of mobile phones
+tax evasion of small business and of the self-      was particularly suitable for the lottery. These
+employed is a massive problem.                      included an existing infrastructure (as in
+                                                    Greece almost everyone has at least one mo-
+Consequently, attempts to reduce tax eva-           bile phone) relatively good security, high con-
+sion and to motivate consumers to contribute        venience (as receipts could be recorded during
+moving transactions from the shadow to the          periods of idle time of the user), high flexibil-
+official economy have a history. For example,       ity in rewards (as even small rewards could eas-
+fines had been introduced for consumers leav-       ily be implemented and rewards could even be
+ing the premise of a business after the pur-        paid immediately).
+chase without a fiscal receipt. After failure of
+this measure, mainly due to public criticism,       In the following, further detail on the practical
+patriotic campaigns were used, again asking         implementation was included. A method was
+consumers to demand receipts from sellers.          outlined using cryptography that allowed the
+Also tax deductions had been introduced             use of the mobile phone to streamline mon-
+on fiscal receipts submitted, however, with         etary prize collection and to facilitate small
+detrimental effect on fiscal revenues and lit-      prizes in kind. It was also outlined which
+tle effect on compliance. Also a fine for non-      further, potential real-time use of the data
+submitters of receipts had no positive effect.      generated in the process of the lottery could
+In light of the unsuccessful measures in the        be made of. For example, the data could be
+past, the idea of a tax lottery was promoted, as    used as an economic barometer, recording the
+it had been shown to be successful when be-         amount of economic activity at a certain time
+ing introduced in some Asian countries, most        in a certain place. Also the use of data for pub-
+prominently Taiwan.                                 lic communication on the issue of compliance
+                                                    was described, and the role of tourists was
+
+                                                                                     Protocols | 17
+outlined. Furthermore, one critical argument           ‘Lucky invoice’: a tax
+against the lottery was addressed, namely the          citizenship project as
+concern that the lottery could be regarded as
+gambling. However, this is not the case, as for
+                                                       an instrument to fight
+gambling lottery participants would need to            tax evasion in Portugal
+have a stake at risk. But this is not the case for
+this lottery, as the receipt is of no extra costs to   G. Delgado, Director of the IT Department,
+the consumer, provided he is not engaging in           and E. M. Sequeira, Taxpayers Quality Ser-
+illegal activity. Also according to Greek law it       vices Department, Ministry of Finance, Portugal
+would not be considered as gambling.
+                                                       The following presentation was provided by
+Finally, the presentation included a history           the Portuguese tax authorities. Portugal had
+of the evolution of the lottery to be imple-           introduced several measures to increase tax
+mented, from its original design, patenting,           compliance in VAT-relevant consumer trans-
+and a number of attempts to gain political and         actions and presented these measures. In a
+public support for the scheme. Finally, some           first effort, the presenters emphasized that the
+possibilities of use of the scheme in private in-      fight against tax evasion was not only a mat-
+dustry as well as in private-public partnerships       ter for the tax authorities, but a societal task.
+were elaborated. However, the exact form of            Therefore, the programs implemented were
+whether and how the scheme may be intro-               envisaged to be citizen projects, where the
+duced remained open.                                   state together with other actors in the commu-
+                                                       nity took efforts to increase compliance.
+Discussion: The discussion was moved to a
+break; therefore no formal protocol was pre-           The first part of the presentation was dedicat-
+pared. However, the discussion of the political        ed to the introduction of the e-invoice system.
+process was a frequent topic in the break and          This system requires all traders to always issue
+many participants from the audience highly             invoices on all transactions, even if not request-
+appreciated the idea of a relatively easy imple-       ed by the buyer. Additionally, all companies
+mentation via phone and very happy to being            had to report all invoices and their elements
+equipped better for the potential argument             on a monthly basis to the tax authorities. Fur-
+of promoting gambling in the population                thermore, in connection to the e-invoice sys-
+through the lottery scheme.                            tem, consumers were able to receive tax ben-
+                                                       efits based on their invoices, more precisely
+                                                       15 % of the paid VAT in four sectors, namely
+                                                       (1) car maintenance and repair, (2) motorcycle
+                                                       maintenance and repair, (3) accommodation
+                                                       and food services and (4) hairdressing and
+                                                       other beauty treatment. While this was not ex-
+                                                       plicitly mentioned in the presentation, these
+                                                       sectors evidently would be amongst sectors to
+                                                       be considered ‘problematic’ in terms of VAT
+                                                       compliance in most countries. The idea of the
+                                                       e-invoice system was to decrease the tax gap
+
+18 | Improving VAT compliance – random awards for tax compliance
+but also to improve enforcement of VAT col-         one coupon is assigned to each multiple of
+lection, and, amongst other things, increase        EUR 10 in the receipt. If the lowest fraction
+the fairness in the business world between          is below EUR 10, a coupon is assigned (an
+honest taxpayers and those willing to cheat.        invoice of EUR 10.20 would for example get
+Furthermore, some detail on the technical im-       two coupons assigned). There is no limit on
+plementation of the measure, mainly based on        the number of coupons per individual in each
+a central homepage usable for businesses and        draw. Every coupon has an equal chance of
+consumers, was provided. It was also shown          winning a prize in the lottery, whereas the
+that the introduction of the system had a posi-     prize is to win an Audi A4 each draw. The bi-
+tive effect in terms of generating more transac-    annual draw again provides a second chance
+tions being recorded in the official economy,       to win with the same coupons, whereas in this
+as the performance of the four sectors cho-         draw the lottery runs over three Audi A6 per
+sen to profit from the tax benefit followed a       draw.
+similar growth trend as other sectors, but per-
+formed noticeably better (2.5%-9.5% higher          To participate in the two lotteries every invoice
+growth in 2013 than other sectors compared to       issued in 2014 is valid; however, the fiscal iden-
+the previous year). Similarly, also the number      tification number of the consumer needs to be
+of companies issuing receipts increased by al-      recorded on the invoice. Invoices include also
+most 40 %.                                          consumer receipts in regular business-to con-
+                                                    sumer transactions, for example when making
+In a second step the second policy of the Por-      regular purchases. However, in this case the
+tuguese tax authorities was presented, a tax in-    consumer also has to request the inclusion of
+voice and receipts lottery on all VAT relevant      his or her fiscal identification number to be
+transactions (i.e., not only those four chosen      included. The registration of invoices is typi-
+before), called ‘Lucky Invoice Lottery’. This       cally not done by individual consumers, but
+lottery is again similar to the tax receipts lot-   by businesses. Consumers can however verify
+teries described by other countries before.         if the invoices they had requested to be regis-
+More particularly, there is one random draw         tered are uploaded, using an accessible online
+per week (on Thursday, starting from April          portal. If they cannot find an invoice which
+2014) selecting winning receipts that have          ought to have been registered, consumers can
+been submitted to the lottery. Furthermore,         register invoices themselves. In case these in-
+there are two semi-annual draws, in June and        voices are verifiable in the retailer’s account-
+December, for an ‘extraordinary lottery’. All       ing system, the respective coupons are also eli-
+draws are publicly broadcasted on TV to gain        gible for the draw. Using the online platform,
+widespread attention. The weekly draw of the        buyers can also decide that they do not want
+regular lottery works on the basis of so-called     to participate in the lottery. Furthermore, win-
+coupons. Individuals can get coupons to the         ners are informed about their winnings using
+lottery by registering invoices or having them      the online platform. Winners can then decide
+registered by sellers. The number of coupons        if they would like to claim the prize them-
+an individual receives is dependent on the          selves or if they would like to donate the prize.
+value of the receipt that is registered for the     They can also decide to receive the prize with
+lottery. The higher the amount of the pur-          or without public attention. Finally, also the
+chase, the higher the number of coupons, as         issuer of the receipt is informed about the fact
+
+                                                                                      Protocols | 19
+that one of its receipts has won in the lottery.      Impact of random awards
+The experience with the lottery scheme so             for VAT tax receipts–
+far is relatively limited. The first draw was on
+April 17, 2014 over 207 million coupons and
+                                                      the experience of Georgia
+with 7.9 million buyers and 171 000 issuer com-       D. Chachanidze, Advisor, Georgia Revenue
+panies involved. Given the size of Portugal,          Service, Department for International Relations
+this can be seen as significant participation.
+The draw was broadcasted live on television,          The last country talk was given about the VAT
+attracting 600,000 viewers. While no evalua-          receipts lottery operated in Georgia in 2012. The
+tion of the lottery scheme exists, further steps      lottery was started together with the goal to in-
+are currently in planning, including an App to        troduce GPRS-based cash registers throughout
+the platform to be usable for mobile phones.          the country. These machines allowed the Geor-
+                                                      gian Revenue Service to immediately gather in-
+Discussion: The discussion with the audience          formation about current company income on
+included some technical aspects as well as            its online servers. This was done in efforts to
+questions about the best approach to running          fight the shadow economy and to control com-
+the lottery. These included a question about          pany income, hence to be able to have efficient
+possible returned products, for example due           means of VAT collection. Again, the lottery had
+to faults in the functionality of the product.        the simple aim to motivate consumers to ask
+In this case an invoice may be registered with-       for receipts in their transactions, as it served as a
+out the purchase having taken place. Another          valid lottery ticket. Furthermore, there was again
+question evolved around how the data of the           a communication aspect, using the lottery as a
+consumer (his or her fiscal identification num-       tool to increase awareness about the necessity to
+ber) is communicated and stored, and which            have a formal receipt issued when making trans-
+role data protection issues play. Finally, it was     actions. Furthermore, it was aimed to change
+emphasised that the lottery was an integral           the formerly negative attitude towards the tax
+part of a community project of combatting             authority to be more positive. The project was
+tax evasion. Hence, similar to the case of Slo-       fully funded by the Georgia Revenue Service,
+vakia, the lottery scheme was partly described        hence not from the government’s budget. The
+as a communication tool to increase public            Revenue Service allocated about EUR 3.7 mil-
+awareness about the problem of tax evasion            lion (GEL 9 million) to the lottery.
+and the role everyone may play in helping to
+combat it.                                            The lottery was drawn on receipts every day,
+                                                      giving out a number of relatively small priz-
+                                                      es (GEL 10, 20, 50 and 100; corresponding to
+                                                      EUR 4-40). This was supplemented by a larg-
+                                                      er prize twice per month (GEL 10000 or EUR
+                                                      4087) and a prize of GEL 50000 (EUR 20 436)
+                                                      every three months. Amounts were provided
+                                                      as net payments to winners, and presented
+                                                      significant amounts compared to the average
+                                                      wage level. To administer the full process sev-
+                                                      en agencies were involved:
+
+20   | Improving VAT compliance – random awards for tax compliance
+• the Georgia Revenue Services, initiator of       Discussion: The discussion of the lottery scheme
+  the lottery                                      with the audience mainly regarded why the
+• the Georgian Lottery Company, which cre-         lottery may have been prematurely terminated.
+  ated the winning algorithm and adminis-          The speaker pointed out that the goals of the
+  tered the technical part of the lottery          lottery, i.e. the support of the introduction of
+• Georgian Mobile Operators, as it was pos-        GPRS-based cash registers and an improved
+  sible to check the receipt via mobile phone      view of the tax authority had been accom-
+• companies who own ‘fast payment ma-              plished. There had not been any statistical
+  chines’, as these provided another channel       analysis of the success of the lottery; therefore,
+  to check receipts                                its fiscal impact had not been assessed rigor-
+• Georgian banks, as they administered the         ously. Furthermore, as the lottery was intro-
+  payments of all prizes                           duced together with other measures, the im-
+• advertising companies, who promoted the          pact of just the lottery would be very difficult
+  lottery via various channels (video and audio    to determine. However, it was again pointed
+  clips, banners on the street, brochures, etc.)   out that there was a positive effect by getting
+• a call centre, to resolve misunderstandings      into the public opinion and to positively in-
+  and answer concerns, questions and com-          fluence social norms and discussions about
+  ments.                                           tax compliance.
+
+In order to participate in the lottery, cos-
+tumers had to collect the receipt issued by a      Random awards for tax
+GPRS-based cash register. They were then able      compliance–medicine for
+to check the validity of the receipt by mobile     all problems? Potential
+phone, online, or using a fast payment ma-
+chine. Receipts could be checked from the
+                                                   and limitations
+moment of issuing the receipt until the expiry     T. Hemmelgarn, DG TAXUD
+in one month. By checking the unique code of
+the receipt, the buyer automatically received      The workshop was summarized briefly in a
+the lottery result. In case of winning buyers      short discussion by the organiser. First, some
+could then bring the receipt to any bank in        of the main issues which had been important
+Georgia and collect the prize.                     for countries potentially interested in imple-
+                                                   menting the lottery scheme were reempha-
+Although the tax receipts lottery was origi-       sised. One included the issue of gambling. The
+nally envisaged to run for one year, it was ter-   argument that the lottery motivated individu-
+minated after parliamentary elections in late      als to gamble was evaluated to be not valid.
+2012. The termination was arguably due to the      As participants in the lottery do not have any
+lack of financial resources for the lottery, and   stake at risk, it cannot be considered as gam-
+as an analysis had shown that the lottery had      bling. The lottery is, besides opportunity costs
+only been effective at the first stage of imple-   of registering receipts or checking the result,
+mentation.                                         not costly in any way for individuals who are
+                                                   engaging in legal purchases. It was also point-
+                                                   ed out that the idea of introducing a lottery
+                                                   was not an issue for mere developing coun-
+
+                                                                                     Protocols | 21
+tries. On the contrary, those countries which         Also, the topic of evaluation was considered.
+had introduced the lottery were using often           While difference concerning the evaluation
+highly technologically and administratively ad­       between the countries existed, it was agreed by
+vanced techniques to carry out the lottery. It        all participating countries that further evalua-
+was also reiterated, partly from lunch-break dis-     tion would be beneficial to improve the un-
+cussions, that lotteries besides their role of mo-    derstanding of possible success factors and
+tivating consumers to ask for receipts, also serve    obstacles. This was particularly the case con-
+as data-collection tools. The possibility to use      sidering that not all sectors are equally affect-
+some of the data collected should be consid-          ed by VAT evasion, and that lotteries should
+ered when designing and implementing a tax            be able to tackle evasive behaviour particularly
+receipts lottery scheme. As such, lotteries can       in the problematic sectors.
+serve both as a carrot, being an unequivocally
+positive way to motivate consumers to ask for         Finally, there was a further summary of poten-
+receipts, but can also support the enforcement        tial recommendations from those countries
+side by allowing a better detection of evaders        with first experience aiming to inform those
+through the tax authorities directly using data       countries interested in introducing tax receipt
+generated in the process of the lottery.              lotteries. These recommendations included
+                                                      the emphasis of the necessity to communicate
+Furthermore, some common elements and dif-            the lottery well to the public and to make it as
+ferences between the lotteries were outlined.         much of a community effort as possible. In-
+These included, for example, whether prizes or        deed, a lottery scheme seemed to have a great
+winning probabilities were dependent on the           potential to trigger fruitful discussions in the
+amount of the purchase, as in the case of Malta       public on the problem of tax evasion and ways
+and Portugal, or if any purchase was participat-      to combat it. Furthermore, the necessity to
+ing in the lottery with equal chance, as in the       target problematic sectors was reemphasised.
+case of Slovakia and Georgia. There was also          Another important point was the importance
+some consideration about the potential trans-         of data–to collect data in the course of imple-
+action costs of participation–an issue which          mentation, but also the use of the generated
+would be particularly considerable when ex-           data for audits and the evaluation of policies.
+trapolating from the Maltese scheme. However,         In this context also the fact that a good IT
+it was overcome reasonably well in practice           framework should be in place was underlined.
+by the schemes used in Slovakia, Portugal and         Finally, the pitfalls of internal (inner-tax au-
+Georgia. Also the proposal for Greece would           thority) and external (public, lobby groups,
+have proven relatively low opportunity cost           etc.) stakeholder communication was men-
+for participation, even including the possibil-       tioned, which needs to be considered well.
+ity for tourists to participate in the lottery. In
+any case, however, it would have to be con-
+sidered that many actors might potentially be
+involved. One of the most critical ones, the
+public, would be the main target of discussion,
+and that there would be a good chance to trig-
+ger a positive debate about the necessity to im-
+prove tax compliance using the public.
+
+22   | Improving VAT compliance – random awards for tax compliance
+                                         TAXATION PAPERS
+
+
+Taxation Papers can be accessed and downloaded free of charge at the following address:
+http://ec.europa.eu/taxation_customs/taxation/gen_info/economic_analysis/tax_papers/index_en.htm
+
+
+The following papers have been issued.
+
+Taxation Paper No 50 (2014): Debt Bias in Corporate Taxation and the Costs of Banking Crises in the
+EU. Written by Sven Langedijk, Gaëtan Nicodème, Andrea Pagano, Alessandro Rossi
+
+Taxation Paper No 49 (2014): A wind of change? Reforms of Tax Systems since the launch of Europe
+2020. Written by Gaëlle Garnier , Endre György, Kees Heineken, Milena Mathé, Laura Puglisi, Savino
+Ruà, Agnieszka Skonieczna and Astrid Van Mierlo
+
+Taxation Paper No 48 (2014): Tax reforms in EU Member States: 2014 Report. Written by Directorate-
+General for Taxation and Customs Union and Directorate-General for Economic and Financial Affairs,
+European Commission
+
+Taxation Paper No 47 (2014): Fiscal Devaluations in the Euro Area: What has been done since the
+crisis? Written by Laura Puglisi
+
+Taxation Paper No 46 (2014): Tax Compliance Social Norms and Institutional Quality: An Evolutionary
+Theory of Public Good Provision. Written by Panayiotis Nicolaides
+
+Taxation Paper No 45 (2014): Effective Corporate Taxation, Tax Incidence and Tax Reforms:
+Evidence from OECD Countries. Written by Salvador Barrios, Gaëtan Nicodème, Antonio Jesus
+Sanchez Fuentes
+
+Taxation Paper No 44 (2014): Addressing the Debt Bias: A Comparison between the Belgian and the
+Italian ACE Systems. Written by Ernesto Zangari
+
+Taxation Paper No 43 (2014): Financial Activities Taxes, Bank Levies and Systemic Risk. Written by
+Giuseppina Cannas, Jessica Cariboni, Massimo Marchesi, Gaëtan Nicodème, Marco Petracco
+Giudici,
+Stefano Zedda
+
+Taxation Paper No 42 (2014): Thin Capitalization Rules and Multinational Firm Capital Structure.
+Written by Jennifer Blouin, Harry Huizinga, Luc Laeven and Gaëtan Nicodème
+
+Taxation Paper No 41 (2014): Behavioural Economics and Taxation. Written by Till Olaf Weber, Jonas
+Fooken and Benedikt Herrmann.
+
+Taxation Paper No 40 (2013): A Review and Evaluation of Methodologies to Calculate Tax
+Compliance Costs. Written by The Consortium consisting of Ramboll Management Consulting, The
+Evaluation Partnership and Europe Economic Research
+
+Taxation Paper No 39 (2013): Recent Reforms of Tax Systems in the EU: Good and Bad News.
+Written by Gaëlle Garnier, Aleksandra Gburzynska, Endre György, Milena Mathé, Doris Prammer,
+Savino Ruà, Agnieszka Skonieczna.
+
+Taxation Paper No 38 (2013): Tax reforms in EU Member States: Tax policy challenges for economic
+growth and fiscal sustainability, 2013 Report. Written by Directorate-General for Taxation and
+Customs Union and Directorate-General for Economic and Financial Affairs, European Commission
+
+Taxation Paper No 37 (2013): Tax Reforms and Capital Structure of Banks. Written by Thomas
+Hemmelgarn and Daniel Teichmann
+Taxation Paper No 36 (2013): Study on the impacts of fiscal devaluation. Written by a consortium
+under the leader CPB
+
+Taxation Paper No 35 (2013): The marginal cost of public funds in the EU: the case of labour versus
+green taxes Written by Salvador Barrios, Jonathan Pycroft and Bert Saveyn
+
+Taxation Paper No 34 (2012): Tax reforms in EU Member States: Tax policy challenges for economic
+growth and fiscal sustainability. Written by Directorate-General for Taxation and Customs Union and
+Directorate-General for Economic and Financial Affairs, European Commission.
+
+Taxation Paper No 33 (2012): The Debt-Equity Tax Bias: consequences and solutions. Written by
+Serena Fatica, Thomas Hemmelgarn and Gaëtan Nicodème
+
+Taxation Paper No 32 (2012): Regressivity of environmental taxation: myth or reality? Written by Katri
+Kosonen
+
+Taxation Paper No 31 (2012): Review of Current Practices for Taxation of Financial Instruments,
+Profits and Remuneration of the Financial Sector. Written by PWC
+
+Taxation Paper No 30 (2012): Tax Elasticities of Financial Instruments, Profits and Remuneration.
+Written by Copenhagen Economics.
+
+Taxation Paper No 29 (2011): Quality of Taxation and the Crisis: Tax shifts from a growth perspective.
+Written by Doris Prammer.
+
+Taxation Paper No 28 (2011): Tax reforms in EU Member States. Written by European Commission
+
+Taxation Paper No 27 (2011): The Role of Housing Tax Provisions in the 2008 Financial Crisis. Written
+by Thomas Hemmelgarn, Gaetan Nicodeme, and Ernesto Zangari
+
+Taxation Paper No 26 (2010): Financing Bologna Students' Mobility. Written by Marcel Gérard.
+
+Taxation Paper No 25 (2010): Financial Sector Taxation. Written by European Commission.
+
+Taxation Paper No 24 (2010): Tax Policy after the Crisis --- Monitoring Tax Revenues and Tax Reforms
+in EU Member States --- 2010 Report. Written by European Commission.
+
+Taxation Paper No 23 (2010): Innovative Financing at a Global Level. Written by European
+Commission.
+
+Taxation Paper No 22 (2010): Company Car Taxation. Written by Copenhagen Economics.
+
+Taxation Paper No 21 (2010): Taxation and the Quality of Institutions: Asymmetric Effects on FDI.
+Written by Serena Fatica.
+
+Taxation Paper No 20 (2010): The 2008 Financial Crisis and Taxation Policy. Written by Thomas
+Hemmelgarn and Gaëtan Nicodème.
+
+Taxation Paper No 19 (2009): The role of fiscal instruments in environmental policy.' Written by Katri
+Kosonen and Gaëtan Nicodème.
+
+Taxation Paper No 18 (2009): Tax Co-ordination in Europe: Assessing the First Years of the EU-
+Savings Taxation Directive. Written by Thomas Hemmelgarn and Gaëtan Nicodème.
+
+Taxation Paper No 17 (2009): Alternative Systems of Business Tax in Europe: An applied analysis of
+ACE and CBIT Reforms. Written by Ruud A. de Mooij and Michael P. Devereux.
+
+Taxation Paper No 16 (2009): International Taxation and multinational firm location decisions. Written
+by Salvador Barrios, Harry Huizinga, Luc Laeven and Gaëtan Nicodème.
+Taxation Paper No 15 (2009): Corporate income tax and economic distortions. Written by Gaëtan
+Nicodème.
+
+Taxation Paper No 14 (2009): Corporate tax rates in an enlarged European Union. Written by
+Christina Elschner and Werner Vanborren.
+
+Taxation Paper No 13 (2008): Study on reduced VAT applied to goods and services in the Member
+States of the European Union. Final report written by Copenhagen Economics.
+
+Taxation Paper No 12 (2008): The corporate income tax rate-revenue paradox: evidence in the EU.
+Written by Joanna Piotrowska and Werner Vanborren.
+
+Taxation Paper No 11 (2007): Corporate tax policy and incorporation in the EU. Written by Ruud A. de
+Mooij and Gaëtan Nicodème.
+
+Taxation Paper No 10 (2007): A history of the 'Tax Package': The principles and issues underlying the
+Community approach. Written by Philippe Cattoir.
+
+Taxation Paper No 9 (2006): The Delineation and Apportionment of an EU Consolidated Tax Base for
+Multi-jurisdictional Corporate Income Taxation: a Review of Issues and Options. Written by Ana
+Agúndez-García.
+
+Taxation Paper No 8 (2005): Formulary Apportionment and Group Taxation in the European Union:
+Insights from the United States and Canada. Written by Joann Martens Weiner.
+
+Taxation Paper No 7 (2005): Measuring the effective levels of company taxation in the new member
+States : A quantitative analysis. Written by Martin Finkenzeller and Christoph Spengel.
+
+Taxation Paper No 6 (2005): Corporate income tax and the taxation of income from capital. Some
+evidence from the past reforms and the present debate on corporate income taxation in Belgium.
+Written by Christian Valenduc.
+
+Taxation Paper No 5 (2005): An implicit tax rate for non-financial corporations: Definition and
+comparison with other tax indicators. Written by Claudius Schmidt-Faber.
+
+Taxation Paper No 4 (2005): Examination of the macroeconomic implicit tax rate on labour derived by
+the European Commission. Written by Peter Heijmans and Paolo Acciari.
+
+Taxation Paper No 3 (2005): European Commission Staff Working Paper.
+
+Taxation Paper No 2 (2004): VAT indicators. Written by Alexandre Mathis.
+
+Taxation Paper No 1 (2004): Tax-based EU own resources: an assessment. Written by Philippe
+Cattoir.
+                          HOW TO OBTAIN EU PUBLICATIONS
+
+Free publications:
+• one copy:
+  via EU Bookshop (http://bookshop.europa.eu);
+• more than one copy or posters/maps:
+  from the European Union’s representations (http://ec.europa.eu/represent_en.htm);
+  from the delegations in non-EU countries (http://eeas.europa.eu/delegations/index_en.htm);
+  by contacting the Europe Direct service (http://europa.eu/europedirect/index_en.htm) or
+  calling 00 800 6 7 8 9 10 11 (freephone number from anywhere in the EU) (*).
+  (*) The information given is free, as are most calls (though some operators, phone boxes or hotels may charge you).
+
+
+Priced publications:
+• via EU Bookshop (http://bookshop.europa.eu).
+
+Priced subscriptions:
+• via one of the sales agents of the Publications Office of the European Union
+  (http://publications.europa.eu/others/agents/index_en.htm).
+                    KP-AC-14-051-EN-N
+
+
+
+
+ISBN 978-92-79-44640-5
+    doi:10.2778/609727
+

@@ -1,0 +1,1144 @@
+                                                                          Public Finance Review
+                                                                                   39(1) 124-149
+                                                                         ª The Author(s) 2011
+Fighting Income Tax                                                    Reprints and permission:
+                                                            sagepub.com/journalsPermissions.nav
+Evasion with Positive                                          DOI: 10.1177/1091142110381639
+                                                                          http://pfr.sagepub.com
+
+Rewards
+
+Cécile Bazart1 and Michael Pickhardt2
+
+
+Abstract
+This article provides experimental evidence regarding the influence of
+positive rewards on income tax evasion behavior. In particular, the authors
+experimentally test the impact of positive rewards in the form of individual
+lottery winnings for fully compliant taxpayers. Among other things, the
+authors find that these positive rewards lead to a higher rate of tax
+compliance. Moreover, there are two gender effects. Males not only evade
+taxes to a much higher extent than females they also show a stronger
+positive response to the lottery scheme. This allows us to draw some
+interesting policy recommendations on the efficient use of rewards as a
+complement of deterrence policies for fighting tax evasion.
+
+Keywords
+tax evasion, tax compliance, lottery, rewards, public goods
+
+The problem of tax evasion is usually addressed with negative sanctions
+such as fines or even imprisonment for noncompliant taxpayers (Allingham
+
+
+1
+    University of Montpellier I, Montpellier, France
+2
+    University of Muenster, Muenster, Germany
+
+Corresponding Author:
+Michael Pickhardt, Institut für Finanzwissenschaft, University of Münster, Wilmergasse 6-8,
+48143 Münster, Germany
+Email: michael@pickhardt.com
+
+
+124
+Bazart and Pickhardt                                                       125
+
+
+and Sandmo 1972). However, success of these measures has been rather
+limited (Kirchler, Hoelzl, and Wahl 2008; Pickhardt and Sarda 2006; Frey
+and Jegen 2001). This article deals with the alternative option of giving
+positive rewards to fully compliant taxpayers instead of focusing only on
+sanctioning noncompliant taxpayers. The purpose of this article is to test such
+a combination of positive rewards and sanctions in an experimental setting.
+   The article proceeds as follows. The next section provides some
+background on tax evasion and positive rewards. The section Procedure
+introduces the experimental design. The section Strategies deals with strat-
+egy issues, the section on Results provides experimental results, and the
+final section offers policy recommendations.
+
+
+Background
+Following Becker’s (1968) work on the economics of crime and Arrow’s
+(1970) work on optimal portfolio analysis under uncertainty, Allingham and
+Sandmo (1972) developed the first model of rational, utility maximizing
+taxpayers making their decisions under uncertainty. They conclude that
+an increase in deterrence parameters (e.g., probability of detection and level
+of the penalty on undeclared income) will ceteris paribus always lead to an
+increase in actually declared income. Yet, the theoretical analysis of
+Allingham and Sandmo has been criticized on the grounds that their
+findings are not in line with empirical evidence on income tax compliance.
+For example, based on real values of taxation and deterrence parameters,
+Alm, McClelland, and Schulze (1992) argue that individuals pay more taxes
+than expected utility theory suggests.1 In fact, a large fraction of subsequent
+literature is devoted to the question of why people pay taxes. As a conse-
+quence characteristics of the tax exchange, legitimacy, respect and trust
+between taxpayers and tax authorities, tax morale, or a sense of civic duty
+are considered as important aspects in tax compliance level explanations
+(Kirchler, Hoelzl, and Wahl 2008; Feld and Frey 2007; Andreoni, Erard,
+and Feinstein 1998). Bazart (2000, 2002) provides a comprehensive
+overview concerning relevant literature, Torgler (2002) surveys the
+literature on experiments dealing with tax morale and tax compliance, and
+Slemrod and Yitzhaki (2002) offer a more general overview regarding tax
+avoidance, tax evasion, and tax administration.
+    Positive incentives for compliant taxpayers are a comparatively new
+issue. In the early nineties, Falkinger and Walther (1991) introduced
+positive rewards as a complementary measure besides traditional deterrent
+measures. They show that the combination of the deterrent system (i.e., a
+
+                                                                           125
+126                                                 Public Finance Review 39(1)
+
+
+penalty on evaded tax) with a pecuniary reward (i.e., a reward per dollar of
+paid taxes) is welfare improving in comparison with a pure deterrent system
+as described in Allingham and Sandmo (1972). The aforementioned theore-
+tical work has been complemented by empirical research. For example, pos-
+itive rewards were first tested experimentally by Alm, Jackson, and McKee
+(1992), who allowed for different reward schemes. Compliant taxpayers
+could either participate in a lottery scheme or, alternatively, could receive
+a fixed lump sum reward. Their conclusion confirmed the efficiency of pos-
+itive incentives on taxpayers’ tax compliance and underlines the efficiency
+advantage of the lottery scheme in ensuring true reporting. Furthermore,
+evidence from large-scale field experiments and actual application of lot-
+tery schemes in China, Korea, the Philippines, and Taiwan, with respect
+to business related taxes (e.g., sales and value-added taxes) suggests that
+positive rewards in the form of lottery schemes indeed lead to higher tax
+compliance rates and even to higher tax revenues (Wan 2009). Moreover,
+Torgler (2003) provided an experimental test of the relative impact of var-
+ious factors (e.g., fiscal exchange and moral suasion), including positive
+rewards, on tax compliance. This field experiment was conducted in Costa
+Rica with taxpayers having different professions. The highest rate of tax
+compliance was achieved under the positive reward scheme. It is worth not-
+ing, however, that the analysis of tax compliance regarding the control vari-
+able ‘‘gender’’ did not show any considerable difference between male and
+female subjects.
+    Recently, Feld and Frey (2007) have described the characteristics of
+the psychological tax contract existing between taxpayers and tax author-
+ities and emphasized the need for a joint use of negative and positive
+incentives. In this context, it is worth noting that Kirchler (2007) and
+Kirchler, Hoelzl, and Wahl (2008) analyzed the impact of negative
+(power) and positive (trust) incentives on tax compliance. For example,
+the provision of public goods may favor taxpayers’ compliance and Alm,
+Jackson, and McKee (1992), Alm, McClelland, and Schulze (1992),
+Kirchler (2007), and Kirchler, Hoelzl, and Wahl (2008), provide evidence
+that supports this view. Yet, although the provision of public goods may
+be considered as a positive reward for taxpayers, it must be stressed that
+due to nonrivalness in consumption or the impossibility of applying the
+price-exclusion principle, noncompliant taxpayers may benefit from the
+provision of public goods in exactly the same way as compliant taxpayers
+do. Therefore, it is worth analyzing the influence of positive rewards that
+accrue exclusively to fully compliant taxpayers and in a way that avoids
+any deviation from true reporting due to social interaction (Spicer and
+
+126
+Bazart and Pickhardt                                                       127
+
+
+Becker 1980). The experimental design that we examine in this article
+follows these routes.
+
+
+Experimental Design
+In this section, we give a general overview of our experimental design,
+followed by specific details that link our design to Allingham and Sandmo
+(1972) and Alm, Jackson, and McKee (1992).
+
+General Aspects
+Sessions were conducted in a noncomputerized ‘‘paper-and-pencil’’ fashion
+at the Chemnitz University of Technology, Germany, and at the University
+of Montpellier I, France. A typical session lasted about ninety minutes.
+Subjects were drawn from first-year students of the business administration
+and economics faculty and had no prior experience with participating in an
+experiment. There were seven subjects per session, with five subjects
+participating as ‘‘acting subjects,’’ one subject performing the role of the
+‘‘institution,’’ and another subject performing the role of the ‘‘public good
+calculator.’’ The two roles ‘‘institution’’ and ‘‘public good calculator’’ were
+performed by subjects with a view to keep the process transparent and
+credible for the acting subjects and to limit the experimenter’s role to a
+neutral coordination task.
+    Each of the five acting subjects received an income of 100 tokens per
+round (i.e., W ¼ 100) and was told that he or she is supposed to give
+20 of the 100 tokens in each round to a third party called ‘‘institution.’’ It
+was made clear in the instruction sheet that compliance with the ‘‘give-
+twenty-rule’’ was randomly audited by the institution and that a penalty
+applied, if it was found that a subject had not acted according to the rule.
+In the first block of six rounds, all voluntary tax payments to the institution
+plus enforced payments (reimbursement and penalty) due to an audit were
+pooled and paid back to the subjects as a public good. The second block of
+six rounds was then characterized by an increase in the detection or auditing
+rate. However, subjects could freely choose between this higher auditing
+rate and the prevailing auditing rate. To encourage opting for the higher
+auditing rate, there was a positive incentive in the form of an individual
+lottery winning for fully compliant taxpayers. Finally, the third block was
+characterized by an increase in the tax rate on undeclared income (i.e., the
+penalty rate). Bazart and Pickhardt (2007) essentially applied the same
+design but considered three additional alternatives in which either just
+
+                                                                           127
+128                                                  Public Finance Review 39(1)
+
+
+public goods, just a lottery scheme, or neither public goods nor a lottery
+scheme were offered.
+   Regarding monetary incentives, each subject received a show-up fee of
+five euros. In addition, one of the five acting subjects was randomly
+selected at the end of the session and received 1 percent of his or her total
+earnings over the eighteen rounds in cash. This total amount could reach
+almost thirty euros, depending on a subject’s performance. The institution
+and the public good calculator received another five euros as compensation
+for not being able to participate in the one percent cash scheme. Monetary
+incentives and their possible range were mentioned in the initial instruction
+sheet and, in addition, were explained by the experimenter before the
+experiment started. In particular, it was made clear to subjects that earnings
+were paid out in euro cash right after the end of the session.
+
+
+Procedure
+After seating, subjects’ conditions of anonymity were respected in all
+sessions so that any communication among acting subjects was impossible.
+In addition, the institution and the public good calculator were always
+visually separated from the five acting subjects by room dividers, so that
+any kind of identification or communication was impossible. Each acting
+subject received an instructions sheet, an earnings record sheet, and a sub-
+mission form; all are available on request. The institution and the public
+good calculator received the same instructions as the five acting subjects
+and some additional instructions explaining their specific role and job in the
+experiment; they also received specific record sheets. All subjects were told
+to read the instructions sheet quietly. When everybody had finished read-
+ings, the experimenter went through the instructions orally and answered
+questions. The experimenter also gave subjects some examples followed
+by a few questions to check whether they had fully understood the instruc-
+tions. Thereafter, the experimenter assigned an ID number (1–5) to each
+acting subject to ensure anonymity between the acting subjects on one hand
+and the institution and the public good calculator on the other hand. The
+instruction sheet also informed subjects that three blocks of six rounds each
+would be played and that they would receive new instructions after each
+block. At the beginning of a new block, when each subject had finished
+readings, we used the same procedure as before the first block to ensure that
+the subjects had fully understood the new instructions. However, during
+each block, no communication was allowed, and the experimenter did not
+answer any questions or observed any individual decisions.
+
+128
+Bazart and Pickhardt                                                        129
+
+
+    First block. At the beginning of each round, subjects choose the amount
+they wish to contribute to the institution and simultaneously record this
+amount on their earnings record sheet and the submission form. Subjects are
+supposed to contribute 20 tokens of their income of 100 tokens. Hence, the
+tax rate y on declared income X is y ¼ 0.2.2 Subjects place their submission
+forms facedown in front of them, with their ID number written on the back
+of the form, and the experimenter collects these submission forms. Next, the
+institution applies its auditing scheme; that is, the subject representing the
+institution tosses a coin. If the coin shows tails, no auditing takes place;
+however, if the coin shows its face value, one card in the first block is drawn
+from a set of cards with numbers one to five, which are taken from the
+popular UNO card game, and the subject with the corresponding ID number
+is audited. Hence, each subject may be selected for auditing with the
+probability r ¼ 1/2  1/5 ¼ 0.1. During an audit, the institution learns the
+true income of the audited subject. If the institution finds that the subject
+has contributed less than twenty tokens, the tax rate on non-declared income
+p ¼ 0.3 is due. The institution records any amounts due on the relevant
+submission form and passes all forms on to the public good calculator.
+    The subject representing the ‘‘public good calculator’’ then calculates
+the public good payoff, G, according to equation (1) in the first block:
+                                           !
+                            Xn
+                                              l
+                                Ci þ R þ P  ¼ G;                            ð1Þ
+                            i¼1
+                                              n
+
+where the sum of Ci denotes the voluntarily declared contributions of all
+five subjects, R refers to the reimbursement of evaded tax, P is the penalty
+paid by the audited subject if found to be a tax evader, l can be interpreted
+as an efficiency parameter, and n is the number of acting subjects. The
+calculation procedure in equation (1) represents a modified version of the
+aggregation technology ‘‘average’’ and coincides with the technology
+‘‘summation’’ for the special case of n ¼ l (Cornes 1993). The total public
+good payoff G then accrues simultaneously to all acting subjects according
+to equation (2):
+                G ¼ G1 ¼ G2 ¼    ¼ Gn ;     i ¼ 1; 2; . . . ; n;         ð2Þ
+where Gi refers to the public good payoff received by the ith subject
+(Samuelson 1954; Pickhardt 2006). Once G is calculated, the experimenter
+writes G on a board so that all acting subjects can see it. Thereafter, the
+acting subjects calculate their total earnings of that round. The next round
+then starts in exactly the same way as the first round with the experimenter
+
+                                                                            129
+130                                                     Public Finance Review 39(1)
+
+
+distributing a new submission form to each acting subject. After a total of
+six rounds, the first block is completed.
+   Second block. In principle, the six rounds of the second block are run in
+much the same way as in the first block. The major difference is the
+introduction of a lottery scheme where lottery winnings serve as a positive
+reward for fully compliant taxpayers. In particular, we allow subjects to
+choose freely between the prevailing value of r and a somewhat higher
+value of r. If they wish to choose the prevailing rate of r, then they need
+to join the ‘‘beta group’’; if they wish to choose a somewhat higher value
+of r they need to join the ‘‘alpha group.’’ Coins are therefore tossed sepa-
+rately for the two groups. The procedure for the beta group is exactly the
+same as in the first block; that is, one card is drawn from a stack of UNO
+cards representing the IDs of the beta group members. However, if an audit
+takes place in the alpha group, two cards from a stack of UNO cards
+representing the alpha group members are drawn and the submission
+forms of the corresponding subjects are audited. To motivate subjects
+to join the alpha group, their members are entitled to participate in the
+lottery scheme. In particular, alpha group subjects that are audited (i.e.,
+either one or two) and are found to be in full compliance with the
+‘‘give-twenty-rule’’ (Ci¼ yX ¼ 20) are entitled to continue with partici-
+pating in the lottery scheme. If both audited subjects are entitled to con-
+tinue, one card is drawn and the subject with the corresponding ID
+number wins a lottery payoff L of seventy-two tokens.3 Note, however,
+that according to equation (3) below, any lottery winnings are deducted
+from total revenue and therefore actual lottery winnings will reduce the
+amount of the public good G:
+                                             !
+                        X n
+                                                 l
+                             Ci þ R þ P  L  ¼ G:                       ð3Þ
+                         i¼1
+                                                 n
+
+If there is no audit, then there is no lottery, and no member of the alpha
+group receives the lottery payoff L. This procedure ensures that the lottery
+payoff L is paid to fully compliant taxpayers only. In addition, it is worth
+noting that the subjects in both the alpha and the beta groups are no longer
+faced with a decision under risk, where the probability of auditing is known,
+but instead are faced with a decision under uncertainty as in the real world.
+This is because the probability of auditing now depends on how many
+subjects join the alpha or beta group, so that with n ¼ 5 ¼ na þ nb, r-alpha
+equals 0.5  (2/na) ∀ na  2 and 0.5  (1/na) for na ¼ 1 and thus can vary from
+0.2 to 0.5; in contrast, r-beta is 0.5  (1/nb) ∀ nb, and can vary from 0.1 to 0.5.
+
+130
+Bazart and Pickhardt                                                      131
+
+
+    Third block. The third block is run in much the same way as the second
+block. The only difference with the second block is that the penalty rate
+is increased from 50 percent of evaded tax to 100 percent of evaded tax,
+which amounts to a tax rate on undeclared income of p ¼ 0.4.
+    Finally, it is worth noting that, apart from differences in parameter
+values, our design differs in two aspects from that of Alm, Jackson, and
+McKee (1992). First, in our design, all subjects receive a fixed and equal
+income, whereas subject income is variable over a certain range in Alm,
+Jackson, and McKee (1992). Second, in our lottery scheme, the probabil-
+ities of auditing and lottery winnings are determined endogenously over a
+certain range but are fixed in Alm, Jackson, and McKee (1992).
+
+
+Strategies
+Our theoretical background is in line with Yitzhaki’s (1974) extension
+that introduces a penalty on unpaid taxes.4 In particular, we specify a
+Von-Neumann-Morgenstern utility function of the same kind but with two
+differences. First, we use a linear utility function, which therefore excludes
+the strictly concave case discussed by Allingham and Sandmo (1972). Sec-
+ond, following our design described in the preceding section, a public good
+is provided that benefits taxpayers and evaders alike. Thus, equation (4)
+represents the indirect expected utility EU of the risk neutral representative
+ith subject in the experiment:
+EUi ¼ ð1  rÞðW  yXi Þ þ r½W  yXi  pðW  Xi Þ
+        (                     "                             #! )
+                    X
+                    n1                       X
+                                              n1             l
+      þ     yXi þ y     Xj þ r pðW  Xi Þ þ p       W  Xj    :   ;
+                    j¼1                       j¼1
+                                                                n
+                                                                          ð4Þ
+where r is the probability that the subject or taxpayer is audited by the
+institution or tax authorities, W is the exogenously given income that is
+known by the subject but not by the institution, y is the constant tax rate
+on declared income, X is the income actually declared by the subject (and
+the subject’s actual decision variable), p is the constant tax rate on unde-
+clared income, including reimbursement of evaded taxes (which corresponds
+to R in equation [1]) and a penalty on unpaid taxes (which corresponds to P
+in equation [1]). The index j denotes what the other four subjects in the
+group may contribute to the public good. The first-order derivative of
+equation (4) is
+
+                                                                          131
+132                                                   Public Finance Review 39(1)
+
+
+
+              qEUi                                   l
+                   ¼ yð1  rÞ  ry þ rp þ ðy  rpÞ  :                      ð5Þ
+               qXi                                   n
+Setting equation (5) equal to zero and rearranging yields
+                                   rp ¼ y:                                   ð6Þ
+If condition (6) holds, then any rational, expected utility maximizing sub-
+ject is indifferent between tax compliance and tax evasion. However, for
+rp > y, a subject will fully comply with its taxes; for rp < y, a subject will
+fully evade its taxes. In addition, despite the provision of a public good
+(given the parameter values), rational, expected utility maximizing subjects
+will fully evade taxes. Then, with parameter values set at r ¼ 0.1, y ¼ 0.2, p ¼
+0.3, l ¼ 3, W ¼ 100, and n ¼ 5, it follows from equation (4) that the expected
+payoff in the first block is 106 tokens, as shown by equation (7):
+          EUi ¼ ð0:9Þð100Þ þ 0:1ð70Þ þ ½ð3 þ 12Þ  3=5 ¼ 106;               ð7Þ
+where the public good contributions come from expected enforced pay-
+ments due to audits. In the second and third blocks, the probability of an
+audit depends on whether the subject has joined the alpha or beta group and
+on how many other subjects have joined these groups. With n ¼ 5 subjects,
+six alternative subject allocations are conceivable, and the expected payoff
+per subject and round must be calculated for each allocation and each group
+separately. Table 1 gives an overview with respect to the conceivable allo-
+cations in each of the three blocks. Essentially, the expected payoff of a sub-
+ject in the alpha group EUa is calculated according to equation (8):
+EUai ¼ fð1  ra ÞðW  yXai Þ þ ra ½W  yXai  pðW  Xai Þg
+       hXna                           Xnb                           i l
+     þ           yXai þ jpðW  Xai Þ þ        yXbj þ jpðW  Xbj Þ  jL 
+       
+             i¼1
+                      
+                                          j¼1                            n
+            2
+     þ j jL ;
+            na
+                                                                             ð8Þ
+where na denotes the number of subjects in the alpha group and j denotes
+the probability of either tossing a coin or drawing a card from a stack of two
+cards, with j ¼ 0.5. Note, however, that the first term in equation (8) can be
+simplified, if it is assumed that all subjects in the alpha group declare their
+true income, with W ¼ Xai. This assumption can be made because any rational,
+payoff maximizing subject will join the alpha group only if she is prepared to
+declare her true income; otherwise, the subject cannot win the lottery and
+
+132
+Bazart and Pickhardt                                                                        133
+
+
+Table 1. Expected Individual Payoffs per Round and Block (in Tokens)
+
+#1 Block
+                  All Subjects
+
+               Base     PG        EP
+                 97      9       106
+
+#2 Block
+                  Alpha-Group                                          Beta-Group
+
+No.            Base     PG         L        EP             No.     Base         PG        EP
+A0              –        –         –         –             B5        97          9       106
+A1               80      0        36       116             B4        96.25       0        96.25
+A2               80     11.4      18       109.4           B3        95         11.4     106.4
+A3               80     23.4      12       115.4           B2        92.5       23.4     115.9
+A4               80     35.4       9       124.4           B1        85         35.4     120.4
+A4_1             80     30         9       119            A_1        94         30       124
+A5               80     38.4       7.2     125.6           B0         –          –         –
+
+#3 Block
+                  Alpha-Group                                          Beta-Group
+
+No.            Base     PG         L        EP             No.     Base         PG        EP
+A0              –        –         –         –             B5        96         12       108
+A1               80      2.4      36       118.4           B4        95          2.4      97.4
+A2               80     14.4      18       112.4           B3        93.3       14.4     107.7
+A3               80     26.4      12       118.4           B2        90         26.4     116.4
+A4               80     38.4       9       127.4           B1        80         38.4     118.4
+A4_1             80     31.2       9       120.2          A_1        92         31.2     123.2
+A5               80     38.4       7.2     125.6           B0         –          –         –
+
+Note: Base denotes the expected payoff base value, PG denotes the expected payoff from pub-
+lic good provision, L denotes the expected payoff from the lottery, and EP denotes the total
+expected payoff per subject in tokens, that is, Base þ PG [þL]. No. denotes the allocation with
+A and B referring to the alpha and beta groups, respectively, and the attached number denotes
+the number of subjects in either the alpha or beta group. A4_1 denotes the expected payoff of
+each of the four compliant subjects when a ‘‘black sheep’’ strategy is pursued with five subjects
+in the alpha group, of which only four are fully compliant and one is a tax evader (the ‘‘black
+sheep’’). A_1 denotes the expected payoff of the ‘‘black sheep.’’
+
+
+
+would be faced with a higher probability of an audit compared to the beta
+group, as two cards rather than just one card are drawn from the alpha stack.
+Conversely, it can be assumed that only evaders will join the beta group.
+Hence, for simplicity, the first term in equation (8) can be reduced to the certain
+payoff from declaring the true income. This is shown in equation (8a):
+
+                                                                                            133
+134                                                  Public Finance Review 39(1)
+
+
+                      hXna                              i l
+ EUai ¼ ðW  yXai Þ þ        yX ai þ jpðW  X bj Þ    jL  
+                      
+                         i¼1                                 n
+                                                                           ð8aÞ
+              2
+       þ j jL ;
+             na
+
+with W ¼ Xai ∀ i, Xbj ¼ 0 ∀ j, and na  2. The second term in equation (8a)
+denotes the expected payoff from the public good. Within the squared
+bracket, the first term denotes the sum of voluntary tax payments from the
+alpha group (which will be certain) and the second term denotes the
+expected enforced tax payments (reimbursement and penalty) from the beta
+group. The probability of the enforced tax payments is simply that of
+tossing the coin in the beta group, because if there is an audit, the audited
+subject will be a tax evader who has declared no income at all, with
+Xbj ¼ 0. In fact, it can be assumed that only tax evaders will join the beta
+group because any rational payoff maximizing subject who is prepared to
+fully declare true income will join the alpha group, and for the given para-
+meter values, any rational payoff maximizing subject in the beta group will
+choose to declare no income at all. Hence, there will be no voluntary tax
+payments from the beta group. The third term within the square bracket
+refers to the lottery payment that will be made with the probability of
+tossing the coin in the alpha group, because the lottery wining L will be paid
+out whenever there is an audit in the alpha group.
+   Finally, the third term in equation (8a) denotes the expected payoff from
+the lottery, where the first j denotes the probability of an audit due to
+tossing the coin, the term 2/na denotes the probability that the ith subject
+is drawn, if two cards from the alpha stack are drawn and the second
+j denotes the probability that the ith subject’s ID number is drawn from the
+stack of two cards representing the IDs of the two audited subjects partici-
+pating in the lottery. Note, however, that equation (8a) is defined only for
+na  2, because for na ¼ 1 the third term is reduced to just j  L.
+   The expected payoff of a subject in the beta group is calculated
+according to equation (9):
+                                     
+  EUbi ¼ ð1  rb ÞðW  yXbj Þ þ rb W  yXbj  pðW  Xbj Þ
+             hXna               Xnb                               i l ð9Þ
+           þ             yX ai þ      yX bj þ jpðW    X bj Þ    jL  ;
+                     i¼1          j¼1                                 n
+where rb denotes the probability of an audit in the beta group, with j  1/nb,
+which compares to ra ¼ j  2/na for the alpha group in equation (8). For
+nb ¼ 5, equation (9) corresponds to equation (4).
+
+134
+Bazart and Pickhardt                                                           135
+
+
+    To analyze optimal behavior patterns under the lottery scheme, we first
+consider the second block and suppose again that all subjects are in the beta
+group (i.e., allocation A0B5, table 1). Each single subject has an incentive
+to join the alpha group, if all others stay in the beta group, because with an
+expected payoff of 116 tokens (allocation A1B4, table 1), the subject join-
+ing the alpha group would be better off. Yet, if all others also join the alpha
+group, each subject would be even better off with an expected payoff of
+125.6 tokens (allocation A5B0, table 1). Hence, if all subjects are in the beta
+group (allocation A0B5, table 1), each subject has an incentive to join the
+alpha group irrespectively of what the others do. Likewise, irrespectively
+of what the subject under consideration does, all others have an incentive
+to join the alpha group. Moreover, if all subjects have joined the alpha
+group, no subject has an incentive to deviate and rejoin the beta group or
+pursue a ‘‘black sheep’’ strategy,5 because in both cases, the expected
+payoff would be lower than in allocation A5B0 (either 120.4 tokens
+[A4B1] or 124 tokens [A4_1] for the black sheep case); see table 1 and fig-
+ure 1. Thus, allocation A5B0 represents a Pareto-optimal Nash equilibrium,
+in which every subject fully contributes its taxes.
+    Regarding this full contribution equilibrium, the expected net revenue of
+the government would be sixty-four tokens per round and the forgone
+thirty-six tokens (j  L) due to the lottery could be interpreted as informa-
+tion rent that needs to be paid to subjects or taxpayers in exchange for
+revealing their private information concerning their taxable income. Hence,
+for the given parameter constellation, any government that expects total
+income tax evasion in excess of thirty-six tokens per round (i.e., on average
+7.2 tokens per individual), for the given parameter values, could benefit
+from the introduction of the lottery scheme.
+    In the third block, the penalty rate on evaded tax is raised from 50 percent to
+100 percent, and the tax rate on undeclared income is therefore p ¼ 0.4. As
+shown in table 1, the higher penalty rate increases the incentive of each sin-
+gle subject to join the alpha group but only at the margin. This is because
+the negative effect of the higher penalty on the expected payoff from full
+tax evasion is compensated to some extent by a higher public good payoff.
+    To summarize, rational and utility maximizing individuals would fully
+evade their taxes in the first block but would have an incentive to fully pay
+their taxes in both the second and third blocks, given parameter values.
+This is because of the introduction of individual lottery winnings for fully
+compliant taxpayers and because a public good is provided. More precisely,
+if a subject deviates from declaring its true income, the increase in expected
+
+
+                                                                               135
+136                                                                     Public Finance Review 39(1)
+
+
+
+                Coin
+
+
+       1/2                     1/2
+
+                                       #1 Card
+  80
+                       1/5                     4/5
+
+                                                        #2 Card
+                       #2 Card
+         3/4               1/4
+                                       1/4                        3/4
+        80
+                             80 + 72                                    Two fully compliant are drawn
+
+                         3/4
+                                             1/4         2/4                     2/4
+                        80
+                                             80 + 72
+                                                   80
+                                                                           1/2              1/2
+
+                                                                         80
+                                                                                             80 + 72
+
+
+Figure 1. Probability and payoff calculation ‘‘black sheep’’ strategy, #2 block
+Probability A4_1 for a representative fully compliant taxpayer
+
+Expected payoff (base and lottery) for a representative fully compliant taxpayer (A4_1)
+
+       1       1 1 3      1 1 1       1 4 1 3      1 4 1 1
+          80 þ    80 þ    152 þ     80 þ     152
+       2       2 5 4      2 5 4       2 5 4 4      2 5 4 4
+                1 4 3 2      1 4 3 2 1      1 4 3 2 1
+               þ     80 þ      80 þ      152
+                2 5 4 4      2 5 4 4 2      2 5 4 4 2
+               ¼ 0:875  80 þ 0:125  152 ¼ 89
+Expected payoff for the ‘‘black sheep’’ (A_1)
+   1        1 1      1 4 1      1 4 3
+      100 þ   70 þ    70 þ    100 ¼ 0:8  100 þ 0:2  70 ¼ 94
+   2        2 5      2 5 4      2 5 4
+Expected public good payoff
+                 1       1 4 3             1 1
+                    80 þ    ð80  72Þ þ   1  ð80 þ 30  72Þ
+                 2       2 5 4             2 5
+
+                              1 4 1                  3
+                        þ         ð80 þ 30  72Þ  ¼ 30
+                              2 5 4                  5
+
+
+
+
+136
+Bazart and Pickhardt                                                            137
+
+
+individual base payoff does not compensate the decrease in expected lottery
+winnings and the expected individual public good payoff.
+
+
+Results
+Results from nine sessions are presented in table 2. Five of these nine
+sessions were conducted in Chemnitz/Germany (C1–C5) and four in
+Montpellier/France (M1–M4). All results in table 2 are denoted in tokens,
+except ‘‘M/F,’’ which denotes the number of males and females, respectively;
+‘‘checked,’’ which denotes the number of audited subjects; and ‘‘TC-Ratio,’’
+which refers to the percentage share of full compliances (i.e., the numerator
+shows how often subjects have given  P twenty P tokens). ‘‘Declared’’ refers to the
+sum of all voluntary contributions ( Ci ¼ yXi) actually made by the five act-
+ing subjects in the relevant block of six rounds, ‘‘Enforced’’ are taxes or reimbur-
+sements paid due to an audit, ‘‘P’’ are penalties paid due to noncompliance, ‘‘Net
+Rev.’’ refers to total net revenue collected by the government (Declared þ
+Enforced þ P) with figures in parenthesis denoting expected net revenue, and
+‘‘Payoff’’ denotes the aggregate payoff of all subjects in a block of six rounds.
+   A Wilcoxon–Mann–Whitney rank-sum test on the items Declared, TC-
+Ratio, Net Revenue, and Payoff shows that in most cases, we cannot reject
+the null hypothesis that the figures are drawn from the same population. In
+addition, if the relevant differences between blocks are considered for each
+of these four items, in all cases we cannot reject the null hypothesis that the
+figures are drawn from the same population. Hence, although there might be
+some differences regarding the impact of the penalty and with respect to full
+compliance behavior, we conclude that in general there is no significant dif-
+ference between subject behavior in Chemnitz and Montpellier, so that we
+can analyze all nine sessions jointly.
+
+First Block Results
+With respect to the first block, it follows from Declared in table 2 that the
+actual voluntary contribution level or tax compliance level is substantially
+higher than that calculated for rational, expected utility maximizing sub-
+jects in the preceding section, that is, zero.6 However, the TC-Ratio shows
+that the level of full compliance is substantially lower. Furthermore, the
+actual number of audits (twenty-four) is sufficiently close to the expected
+value of twenty-seven. In other words, audits have generated additional rev-
+enue, and, therefore, net revenue exceeds voluntary contributions
+(Declared) in each case. Note, however, that in contrast to Declared, which
+
+                                                                                137
+138
+      Table 2. Results per Block and Session for Chemnitz and Montpellier (in Tokens)
+                                                      Chemnitz                                               Montpellier                               Average
+
+                                C1           C2          C3          C4           C5           M1          M2           M3           M4        CA       MA          TA
+      (M/F)                    (2/3)        (2/3)       (2/3)       (3/2)        (0/5)        (2/3)       (1/4)        (3/2)        (1/4)     (9/16)   (7/13)     (16/29)
+
+      #1 block
+        Declared                349         241         337          252          458         396          295          277         424       327       348        337
+        TC-Ratio                0/30        4/30        3/30         1/30         4/30       11/30         7/30         1/30       15/30      2/30      9/30       5/30
+        Enforced (Checked)     18 (2)      20 (2)      19 (2)       60 (4)       10 (2)      39 (4)       54 (4)       21 (2)      20 (2)      26        34         30
+        P (50%)                  9           10          9.5          30            5         19.5          27          10.5        10         13        17         15
+
+        Net Rev.                376         271        365.5         342          473         455          376         308.5        454       366       398         382
+                                (90)        (90)        (90)         (90)         (90)        (90)         (90)         (90)        (90)      (90)      (90)        (90)
+
+        Payoff                 3,706       3,542       3,729        3,580        3,941       3,949        3,682        3,617       3,940      3,700    3,797       3,743
+      #2 block
+
+        Declared                410          532         495         420          374          440         469          404          587       446      475         461
+        TC-Ratio               10/30        25/30       23/30       15/30        16/30        22/30       21/30        19/30        28/30     18/30    23/30       20/30
+        Enforced (Checked)   44 (a ¼ 5;   3 (a ¼ 4;   0 (a ¼ 6;   20 (a ¼ 4;   60 (a ¼ 5;   0 (a ¼ 2;   20 (a ¼ 2;   40 (a ¼ 6;   0 (a ¼ 4;     25       15          20
+                               b ¼ 5)      b ¼ 1)      b ¼ 2)       b ¼ 1)       b ¼ 3)      b ¼ 1)       b ¼ 2)       b ¼ 2)      b ¼ 1)
+        P (50%)                  22          1.5          0           10           30           0           10           20           0        13        8          10
+         ()Lottery              72          144         216         144          216           72         144          216          144       187      144         166
+
+        Net Rev.                404        392.5        279          306          248         368          354          248         443        297      353         325
+                               (384)       (384)       (384)        (384)        (384)       (384)        (384)        (384)       (384)      (384)    (384)       (384)
+
+        Payoff                 3,535       3,791       3,629        3,611        3,518       3,706        3,758        3,586       3,884      3,617    3,734       3,669
+
+                                                                                                                                                               (continued)
+      Table 2 (continued)
+                                                         Chemnitz                                                  Montpellier                               Average
+
+                                   C1           C2           C3          C4           C5            M1           M2           M3           M4        CA       MA         TA
+      (M/F)                       (2/3)        (2/3)        (2/3)       (3/2)        (0/5)         (2/3)        (1/4)        (3/2)        (1/4)     (9/16)   (7/13)    (16/29)
+      #3 block
+
+        Declared                  491           482         500         476           528          505          492           580          600       495      544       519
+        TC-Ratio                 20/30         23/30       24/30       19/30         22/30        24/30        24/30         29/30        30/30     19/30    27/30     24/30
+        Enforced (Checked)     41 (a ¼ 4;   0 (a ¼ 12;   0 (a ¼ 8;   46 (a ¼ 7;    1 (a ¼ 6;    50 (a ¼ 8;   18 (a ¼ 6;    0 (a ¼ 4;    0 (a ¼ 4;     18       7         13
+                                 b ¼ 3)       b ¼ 1)      b ¼ 0)       b ¼ 4)       b ¼ 1)        b ¼ 2)       b ¼ 1)       b ¼ 0)       b ¼ 0)
+        P (100%)                   41            0           0           46            1            50           18            0            0        18        7        13
+         ()Lottery               144           432         288         288           216          288          216           144          144       274      198       236
+
+        Net Rev.                  429            50         212          280          314          317           312          436          456       257      360       309
+                                 (384)         (384)       (384)        (384)        (384)        (384)         (384)        (384)        (384)     (384)    (384)     (384)
+
+        Payoff                   3,878         3,096       3,430        3,608        3,628        3,624         3,624        3,872        3,912     3,528    3,758     3,630
+
+      Note: M/F refers to the number of male/female subjects. Declared denotes total voluntary contributions (maximum 600). TC-Ratio denotes total compliance ratio, which is
+      measured as the number of full compliances (frequency of twenty) over the total number of tax payments per block (i.e., 5  6 ¼ 30). Enforced denotes reimbursements
+      enforced due to an audit. Checked denotes the number of checked or audited subjects. P denotes penalty payments due to an audit. Lottery denotes lottery winnings. Net
+      Rev. denotes the net income of the government (Declared þ Enforced þ P[Lottery]). Figures in parentheses denote expected net revenue per block according to section
+      four; for example, for the first block in all sessions, 90 is calculated from 100  97 ¼ 3 and 356 ¼ 90. Payoff denotes total payoff per block.
+
+
+
+
+139
+140                                                    Public Finance Review 39(1)
+
+
+may vary from 0 to 600 tokens, Net Revenue may in principle vary from 0
+to 660 tokens, where 660 tokens implies that there is always just one tax
+evader and this tax evader is always audited.
+
+
+Second and Third Block Results
+First of all, it is worth noting that in none of the sessions, the theoretically
+expected full contribution environment (i.e., Declared ¼ 600) has emerged,
+except for session M4, third block. This notwithstanding, a comparison of
+the Declared figures in the second and third blocks with those in the first
+block demonstrates that the lottery scheme has a strong and positive influ-
+ence on tax compliance (table 2). A Wilcoxon signed ranks test shows that
+we can reject the null hypothesis of no difference in Declared after imple-
+mentation of the lottery scheme at the 5 percent level. In particular, we can
+conclude that voluntary contributions made in both the second and the third
+blocks are significantly higher (1 percent level) than in the first block. In
+addition, they are significantly higher (5 percent level) in the third block
+than in the second block.
+    Essentially, the same result holds true if we compare the TC-Ratios.
+Wilcoxon signed ranks test results for the TC-Ratio allow rejection of the
+null hypothesis in all cases at the 1 percent level. In comparison with the
+Declared figures, this indicates that the lottery scheme not only yields a
+higher level of tax compliance but that this increase is predominantly
+achieved by a much higher rate of full compliance. This further indicates
+that our scheme of rewarding only fully compliant taxpayers does work
+with respect to tax compliance.
+    However, although in some cases we observe that our scheme yields
+higher net revenues and/or a higher payoff in either the second or third block
+(table 2), these results are statistically not significant. Therefore, we conclude
+that the scheme neither increases net revenue for the government nor payoff
+for the subjects. Yet, at this point, it must be emphasized that in sessions C5,
+M1, and M4, the Declared figures of the first block already exceed the
+expected revenue of 384 tokens in the second and third blocks. Therefore,
+in these sessions, the scheme could not have worked because the level of ini-
+tial tax compliance was too high. Likewise, in sessions C1, C3, and M2, net
+revenue of the first block is fairly close to the expected revenue level of 384
+tokens, and thus even under extremely favorable circumstances, the scheme
+could have worked only at the margin. In the remaining three sessions (C2,
+C4, and M3), the scheme worked with respect to net revenue and/or payoff,
+except where extremely unfavorable odds have prevented that (i.e., session
+
+140
+Bazart and Pickhardt                                                          141
+
+
+C2, third block). To put it differently, the scheme has not significantly
+increased either net revenue for the government or payoff for the subjects
+because the initial rate of tax compliance was too high in most of the sessions.
+
+
+Gender Results
+To test for possible gender effects, we first did a Wilcoxon–Mann–Whitney
+test on the individual Declared results of all forty-five subjects. Regarding
+the sixteen male subjects, we find a p value of .34, and thus, we cannot
+reject the null hypothesis that they are drawn from the same population;
+likewise, with respect to the twenty-nine female subjects, we find a p value
+of .28 (see Siegel and Castellan 1988). Hence, we can conclude that both
+males and females show the same behavior pattern in Chemnitz and in
+Montpellier and that we can, therefore, analyze them jointly. However,
+regarding males versus females, we find a p value of .0008. Thus, we can
+reject the null hypothesis at the 1 percent level and conclude that males and
+females do not show the same behavioral pattern. Put differently, regarding
+a subject’s voluntary tax compliance behavior, it does not matter whether
+the subject is French or German, but it does matter whether the subject is
+male or female. In this context, it is worth noting that Alm and Torgler
+(2006), based on data from the World Values Survey, find some differences
+in tax morale between taxpayers in France and Germany. However, the dif-
+ference between France and Germany seems to be much smaller than dif-
+ferences between other European countries or between European
+countries and the United States.
+    Moreover, gender-specific results presented in table 3 and results from a
+Wilcoxon signed ranks test show that the lottery scheme has a positive
+impact on tax compliance for both female and male taxpayers. In particular,
+for the joint set, we can reject the null hypothesis of no differences in each
+case at the 1 percent level and conclude that the lottery scheme has
+increased tax compliance for both males and females. The only exception
+is the difference between the third and second block. Regarding males,
+we cannot reject the null hypothesis of no difference, but with respect to
+females, we can reject the null hypothesis at the 5 percent level. Therefore,
+we conclude that the penalty increase had no impact on male behavior but
+did influence the behavior of females to some extent. This supports the view
+expressed earlier that individuals may react differently to instruments used
+for fighting tax evasion.
+    Furthermore, results presented in table 3, first block, support the finding of
+Spicer and Becker (1980) that ceteris paribus ‘‘males evade a greater
+
+                                                                              141
+      Table 3. Gender-Specific Results per Block and Session for Chemnitz and Montpellier
+
+                                        Chemnitz                              Montpellier                      Average
+
+
+
+
+142
+                        C1       C2        C3       C4      C5       M1       M2       M3      M4      CA       MA           TA
+      (M/F)            (2/3)    (2/3)     (2/3)    (3/2)   (-/5)    (2/3)    (1/4)    (3/2)   (1/4)   (9/16)   (7/13)      (16/29)
+
+      #1 block
+
+        Males            2       2         2         3      –        2        1         3       1       9       7            16
+        Declared        67       15        59       29      –        50      33        64      20      41       49           44
+        TC-Ratio       0/12     0/12      1/12     1/18     –       0/12     0/6      1/18     1/6      –       –            –
+        Enforced         8       10        14       60      –        24      10         1      20       –       –            –
+        P (50%)          4       5         7        30      –        12       5        0.5     10       –       –            –
+
+        Net Rev.       145       45       139      176      –       135       48     192.5     50      56       61           58
+
+        Payoff         1,491    1,480    1,504     2,245    –      1,620     772     2,163    822      747      768          756
+      #1 block
+
+        Females          3       3          3        2      5        3         4        2       4      16       13           29
+        Declared        72       70        73       83      92      99        66       43      101     79       81           80
+        TC-Ratio       0/18     4/18      2/18     0/12    4/30    11/18     7/24     0/12    14/24     –       –            –
+        Enforced        10       10         5        0      10      15        44       20       0       –       –            –
+        P (50%)          5       5         2.5       0      5       7.5       22       10       0       –       –            –
+
+        Net Rev.       231      226       227      166     473      320      328      116     404      83       90           86
+
+        Payoff         2,220    2,062    2,225     1,445   3,941   2,299    2,910    1,454    3,118    743      752          747
+      #2 block
+
+        Males            2       2         2         3      –        2         1        3      1        9       7            16
+        Declared        82      120        95       70      –        40       90       85     120      89       78           84
+
+                                                                                                                        (continued)
+      Table 3 (continued)
+
+                                      Chemnitz                            Montpellier                     Average
+
+                       C1      C2        C3       C4      C5      M1      M2      M3      M4      CA       MA           TA
+      (M/F)           (2/3)   (2/3)     (2/3)    (3/2)   (-/5)   (2/3)   (1/4)   (3/2)   (1/4)   (9/16)   (7/13)      (16/29)
+        TC-Ratio      5/12    12/12     9/12     10/18    –      4/12     3/6    12/18    6/6      –        –            –
+        Enforced       8        0        0        20      –       0       10      20       0       –        –            –
+        P (100%)       4        0        0        10      –       0        5      10       0       –        –            –
+         ()Lottery    –        –        –        144     –       –        –      144     72       –        –            –
+
+        Net Rev.      175     240       190       96      –       80     105      140     48      78       53           67
+
+        Payoff        1,487   1,431    1,367     2,250    –      1,550   718     2,160   816      726      749          736
+      #2 block
+
+        Females         3       3        3         2       5       3       4       2       4      16        13          29
+        Declared       82       97      102      105       75     120     95      75      117     89       104          96
+        TC-Ratio      5/18    13/18    14/18     5/12    16/30   18/18   18/24   7/12    22/24     –        –           –
+        Enforced       36       3        0         0       60      0      10      20       0       –        –           –
+        P (100%)       18      1.5       0         0       30      0       5      10       0       –        –           –
+         ()Lottery    72      144      216        –      216      72     144     72       72      –        –           –
+
+        Net Rev.      229     153        89      210     248     288     364      108    395      58       89           72
+
+        Payoff        2,048   2,360    2,262     1,361   3,518   2,156   3,040   1,426   3,068    722      745          732
+      #3 block
+
+        Males           2       2        2         3      –       2       1        3      1        9        7           16
+        Declared       86      105       80       83      –       80     120      113    120      88       106          96
+
+
+
+
+143
+        TC-Ratio      6/12    10/12     8/12     11/18    –      8/12    6/6     17/18   6/6       –        –           –
+
+                                                                                                                   (continued)
+      Table 3 (continued)
+
+
+
+
+144
+                                             Chemnitz                                        Montpellier                              Average
+
+                            C1        C2         C3         C4         C5         M1         M2         M3        M4         CA         MA          TA
+      (M/F)                (2/3)     (2/3)      (2/3)      (3/2)      (-/5)      (2/3)      (1/4)      (3/2)     (1/4)      (9/16)     (7/13)     (16/29)
+        Enforced            15         0          0         40          –         40          0         0          0          –           –           –
+        P (100%)            15         0          0         40          –         40          0         0          0          –           –           –
+         ()Lottery          –        216        144        72          –         72          –        144         –          –           –           –
+
+        Net Rev.           201         -6         16        258         –        168        120        196        120         52         86          67
+
+        Payoff            1,504      1266       1441       2075         –       1,412       667       2,389       754        698        746         719
+      #3 block
+
+        Females             3          3          3          2         5          3          4          2          4         16          13          29
+        Declared           107         91        113       113        106        115        93         120        120        106        111         108
+        TC-Ratio          14/18      13/18      16/18      8/12      22/30      16/18      18/24      12/12      24/24        –          –           –
+        Enforced           26          0          0          6         1          10        18          0          0          –          –           –
+        P (100%)           26          0          0          6         1          10        18          0          0          –          –           –
+         ()Lottery        144        216        144       216        216        216        216         –         144         –          –           –
+
+        Net Rev.           230         56        196        10         314       149        192        240        336         50         69          59
+
+        Payoff            2,324      1,830      1,989      1,533      3,628     2,212      2,957      1,483      3,158       707        755         728
+
+      Note: M/F refers to the number of male and female subjects. Declared denotes voluntary contributions per capita and block of 6 rounds for either
+      males or females; multiplying these figures with the number of males and females, respectively, and adding the values for males and females gives the
+      corresponding values in table 2. TC-Ratio denotes total compliance ratio, which is measured as the number of full compliances (i.e., twenty tokens
+      given) over the total number of tax payments per block for males and females. Enforced denotes reimbursements enforced due to an audit. Penalty
+      denotes penalty payments due to an audit. Lottery denotes lottery winnings. Net Rev. denotes the net income of the government per block from
+      either males or females; adding up of the male and female figures gives the corresponding value in table 2. Payoff denotes payoff per block for males
+      and females; again adding these up yields relevant figures in table 2.
+Bazart and Pickhardt                                                         145
+
+
+percentage of their taxes than females’’; see also Baldry (1987) for similar
+results. In fact, in the first block, males contributed on average only forty-
+four tokens per block, whereas females contributed on average eighty tokens
+per block. In addition, inspection of the TC-Ratios shows that females more
+often show a full compliance behavior than males do. In both cases, essen-
+tially the same is true for the Chemnitz and the Montpellier subset.
+    In addition, positive rewards in the form of the lottery scheme had a
+much stronger impact on males than on females. Inspection of table 3 shows
+that males have increased their average voluntary contribution from forty-
+four tokens in the first block to eighty-four tokens in the second block and
+thus by a factor of 1.9. In contrast, females have increased their average vol-
+untary contribution from eighty tokens in the first block to ninety-six tokens
+in the second block and thus just by a factor of 1.2. Comparing the third and
+the first block yields a similar result.
+    Finally, it should be stressed that in general, the results support the find-
+ings of Alm, Jackson, and McKee (1992) with respect to the influence of
+positive rewards on compliant taxpayers.
+
+
+Policy Recommendations and Concluding Remarks
+In this article, we have tested a new experimental design for analyzing the
+impact of positive rewards on individual tax compliance. Important features
+of the design are that it applies for fully compliant taxpayers only and that
+the probability of an audit is endogenously determined. To this extent, the
+design is close to a real-world environment. Evidence from various sessions
+suggests that positive rewards in the form of individual lottery winnings for
+fully compliant taxpayers have a strong positive impact on tax compliance,
+as they pull potential tax evaders into the compliant taxpayer domain. In
+addition, our results suggest that this positive impact on tax compliance
+is particularly strong for male taxpayers. Furthermore, our results confirm
+the findings of others that male taxpayers evade a greater percentage of their
+taxes than females. Yet, it has been demonstrated in the section on Strate-
+gies that the lottery scheme implies some costs (i.e., an information rent)
+and can therefore be revenue enhancing for the government only if the
+actual net revenue before the introduction of the lottery scheme is below
+a certain threshold. The results presented in the section on Results support
+this view.
+   Taken together, our findings imply that the introduction of individual
+lottery winnings for fully compliant taxpayers will be successful in terms
+of an overall revenue increase in economies with a low rate of tax
+
+                                                                             145
+146                                                        Public Finance Review 39(1)
+
+
+compliance and a high share of male taxpayers. As such circumstances may
+predominantly prevail in developing countries, introducing individual lot-
+tery winnings for fully compliant taxpayers might be a promising tax policy
+option for developing countries. In fact, the positive experience made by a
+number of developing countries in Asia, who apply a lottery scheme with
+respect to sales taxes and the like, further supports this view (Wan 2009).
+    This notwithstanding, we wish to emphasize that any form of implemen-
+tation would require that the results shown in this article and in the previous
+literature on positive rewards are repeatedly confirmed in both laboratory
+experiments and field experiments using similar as well as alternative
+designs. In addition, a discussion on how such reward schemes can be incor-
+porated into income tax laws is urgently needed. These tasks delineate a fur-
+ther research agenda.
+
+Notes
+1. Assuming that individuals have a low relative risk aversion, they conclude that
+   less than 14 percent of actual incomes should be declared. In fact, risk aversion
+   has to be increased to extreme values to end up with more realistic figures of 70
+   percent to 90 percent of income declared.
+2. For simplicity, we have chosen the amount of tax due yX as the actual decision
+   variable, rather than X as in Allingham and Sandmo (1972). Because y is exogen-
+   ously given and constant, the actual decision variable remains declared income
+   X, with yX ¼ 20 implying X ¼ W and yX ¼ 0 implying X ¼ 0, where W denotes
+   true income.
+3. The lottery winnings were set at seventy-two tokens to create a full contribution
+   environment.
+4. We assume a tax rate of y ¼ 0:2. Now denote by s the sanction rate, with s ¼ 0.5.
+   Hence, any evader who is audited and detected has to payðyW  yXi Þþ
+   s  ðyW  yXi Þ ¼ ðy þ syÞ  ðW  Xi Þ. Thus, p ¼ ðy þ syÞ ¼ 0:3.
+5. The term ‘‘black sheep strategy’’ refers to an allocation in which a tax evader
+   joins the alpha group. This allocation is denoted as A4_1 in table 1, which means
+   that there are five subjects in the alpha group, four fully compliant ones, and a
+   noncompliant one. This may make sense on the grounds that the probability of
+   detection is lower in the alpha group than in the beta group. For example, in allo-
+   cation A4B1, the probability of detection in the beta group is r ¼ .5, but just .2 if
+   the subject joins the alpha group as a black sheep. Payoffs associated with a black
+   sheep strategy are shown in table 1 in italics. In addition, it follows that for tax
+   evaders, the probability of auditing r actually varies only from 0.1 (for B5)
+   to 0.25 (for B2) and is therefore not identical with the range of r-beta, that is,
+   0.1 to 0.5.
+
+146
+Bazart and Pickhardt                                                          147
+
+
+6. The contribution levels are by and large in line with results from public goods
+   games in the laboratory or classroom (Ledyard 1995; Pickhardt 2005), where
+   subjects contribute 40 to 60 percent of their endowment voluntarily.
+
+Acknowledgments
+The authors are indebted to John Duffy, Thomas Kuhn, and Jean Louis
+Rullière for valuable comments and suggestions and to Marc Willinger,
+head of the LEEM Laboratory of Experimental Economics at the University
+of Montpellier, for comments, financial support, and assistance in running
+some of the sessions. The authors bear full responsibility for all possible
+errors or shortcomings.
+
+Declaration of Conflicting Interests
+The authors declared no conflicts of interest with respect to the authorship
+and/or publication of this article.
+
+Funding
+The authors diclosed receipt of the following financial support for the
+research and/or authorship of this article: Some of the Montpellier sessions
+were funded by the Laboratory of Experimental Economics of Montpellier
+(LEEM).
+
+References
+Allingham, Michael G., and Agnar Sandmo. 1972. Income tax evasion: A theoreti-
+   cal analysis. Journal of Public Economics 1:323-38.
+Alm, James, Betty R. Jackson, and Michael McKee. 1992. Deterrence and beyond:
+   Toward a kinder gentler IRS. In Why people pay taxes—Tax compliance and
+   enforcement, ed. Joel Slemrod, 311-29. Ann Arbor, MI: The University of Michi-
+   gan Press.
+Alm, James, Gary H. McClelland, and William D. Schulze. 1992. Why do people
+   pay taxes? Journal of Public Economics 48:21-38.
+Alm, James, and Benno Torgler. 2006. Cultural differences and tax morale in the
+   United States and in Europe. Journal of Economic Psychology 27:224-46.
+Andreoni, James, Brian Erard, and Jonathan Feinstein. 1998. Tax compliance. Jour-
+   nal of Economic Literature 36:818-60.
+Arrow, Kenneth J. 1970. Essays in the theory of risk-bearing. Amsterdam, The
+   Netherlands: North-Holland.
+Baldry, Jonathan C. 1987. Income tax evasion and the tax schedule: Some experi-
+   mental results. Public Finance 42:357-83.
+
+                                                                              147
+148                                                       Public Finance Review 39(1)
+
+
+Bazart, Cécile. 2000. La fraude fiscale: mode´lisation du face-a`-face Etat-Contribu-
+   ables. Thèse de doctorat, Université Montpellier I.
+Bazart, Cécile. 2002. Les comportements de fraude fiscale: Le face-a-face
+   contribuables—administration fiscale. Revue Francaise d’Economie 16:
+   171-212.
+Bazart, Cécile, and Michael Pickhardt. 2007. A note on fighting income tax evasion
+   with positive rewards: First experimental evidence. Paper presented at the Annual
+   Conference of The Association for Public Economic Theory, Nashville, TN. July
+   5-9, 2007.
+Becker, Gary S. 1968. Crime and punishment: an economic approach. Journal of
+   Political Economy 76:169-217.
+Cornes, Richard. 1993. Dyke maintenance and other stories: Some neglected types
+   of public goods. Quarterly Journal of Economics 107:259-71.
+Falkinger, Josef, and Herbert Walther. 1991. Rewards versus penalties: On a new
+   policy against tax evasion. Public Finance Quarterly 19:67-79.
+Feld, Lars P., and Brunno S. Frey. 2007. Tax compliance as the result of psycholo-
+   gical tax contract: The role of incentives and responsive regulation. Law & Pol-
+   icy 29:102-120.
+Frey, Brunno S., and Reto Jegen. 2001. Motivation crowding theory. Journal of
+   Economic Surveys 15:589-611.
+Kirchler, Erich. 2007. The economic psychology of tax behavior. Cambridge: Cam-
+   bridge University Press.
+Kirchler, Erich, Erik Hoelzl, and Ingrid Wahl. 2008. Enforced versus voluntary tax
+   compliance: The ‘‘slippery slope’’ framework. Journal of Economic Psychology
+   29:210-25.
+Ledyard, John O. 1995. Public goods: A survey of experimental research. In The
+   handbook of experimental economics, ed. John H. Kagel and Alvin E. Roth,
+   111-94. Princeton, NJ: Princeton University Press.
+Pickhardt, Michael. 2005. Teaching public goods theory with a classroom game.
+   Journal of Economic Education 36:145-59.
+Pickhardt, Michael. 2006. Fifty years after Samuelson’s ‘‘The Pure Theory of Public
+   Expenditure’’: What are we left with? Journal of the History of Economic
+   Thought 28:439-60.
+Pickhardt, Michael, and Jordi Sarda. 2006. Size and scope of the underground econ-
+   omy in Germany. Applied Economics 38:1707-13.
+Samuelson, Paul A. 1954. The pure theory of public expenditure. Review of Eco-
+   nomic and Statistics 36:387-89.
+Siegel, Sidney, and N. John Castellan, Jr. 1988. Nonparametric statistics for the
+   behavioral sciences. New York, NY: McGraw-Hill.
+
+
+
+148
+Bazart and Pickhardt                                                            149
+
+
+Slemrod, Joel, and Shlomo Yitzhaki. 2002. Tax avoidance, evasion and administra-
+   tion. In Handbook of public economics, Vol. 3, ed. Alan J. Auerbach and Martin
+   Feldstein, 1423-70. Amsterdam, The Netherlands: North Holland.
+Spicer, Michael W., and Lee A. Becker. 1980. Fiscal inequity and tax evasion: An
+   experimental approach. National Tax Journal 33:171-75.
+Torgler, Benno. 2002. Speaking to theorists and searching for facts: Tax morale and
+   tax compliance in experiments. Journal of Economic Surveys 16:657-83.
+Torgler, Benno. 2003. Beyond punishment: A tax compliance experiment with tax-
+   payers in Costa Rica. Revista de Anàlisis Economico 18:27-56.
+Wan, John. 2009. The lottery receipt. Paper presented at the International Confer-
+   ence on Econometrics and the World Economy, Fukuoka University, Japan.
+   March 23-24, 2009.
+Yitzhaki, Shlomo. 1974. A note on income tax evasion. A theoretical analysis. Jour-
+   nal of Public Economics 3:201-2.
+
+Bios
+Cécile Bazart is an associate professor at the University Montpellier I since 2003.
+After a doctorate in economics on tax evasion behavior in 2000, she continued her
+research on determinants of tax evasion behavior. She is currently a member of
+LAMETA and the Laboratory of Experimental Economics of Montpellier (LEEM).
+Her main research areas are in the field of Public Economics, from taxation and tax
+evasion to energy and environmental economics.
+Michael Pickhardt is an acting interim chair of the Institute of Public Economics I,
+University of Muenster, Germany. He received his doctorate in economics from
+Bergische University Wuppertal, Germany. One of his main research areas is the
+analysis of tax evasion and the shadow economy. He also works on public goods
+theory, transport economics, and energy economics.
+
+
+
+
+                                                                                149
+

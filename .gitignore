@@ -1,0 +1,30 @@
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.xdv
+main.pdf
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code: stato dei sensori
+.claude/sensori_state.json
+
+# Cartella di build di LaTeX (latexmk -outdir=build, usata da scripts/check_thesis.py)
+build/
