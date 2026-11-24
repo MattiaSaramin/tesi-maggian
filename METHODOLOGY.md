@@ -394,6 +394,133 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
     originale), mascherato prima della lettura; tutti gli altri comandi
     stampavano solo conteggi, hash, codici e intestazioni.
 
+### Brief 02 — Bozze dei capitoli I e II
+
+- **Data:** 2026-11-24.
+- **Brief:** `docs/briefs/brief_02_bozze_cap1_cap2.md` (committato con questo
+  record).
+- **Commit:** `447aad2` (`references.bib`); `38e3232` (macro `\act`,
+  multibib, sensori C1 e C3); `473c159` (`lottery_dates.csv`,
+  `legal-sources.md`, note nuove e note corrette, PDF e testi di Allingham e
+  Kahneman); `c023060` (script e Table 1); `2709b5c` (bozze e
+  `websites-to-add.md`); questo record con `CLAUDE.md` e METHODOLOGY §5 nel
+  commit che lo introduce. Nessun push.
+- **Bibliografia (correzioni fatte in Zotero in conversazione il 24/11/2026,
+  entrate con `447aad2`):** `fenochietto2021` con il secondo autore Benítez;
+  `fooken2015` con gli autori Fooken, Hemmelgarn, Herrmann, titolo ripulito,
+  serie «Taxation Papers» n. 51, editore e luogo, anno 2015; `poniatowski2025`
+  con gli 11 autori persona e il titolo «VAT gap in Europe: Report 2025»;
+  `banfi2019` con nome, data e sito; `nosenzo2014` con nomi per esteso e «van
+  der Veen»; nuove `allingham1972` e `kahneman1979`. 20 voci; tutte le chiavi
+  delle note in `literature/` esistono. Controlli verdi prima del commit.
+- **Prodotto:**
+  - `preamble.tex`: `\act{}` e multibib (`\newcites{web}{Websites}`,
+    `\bibliographystyleweb{apalike}`); `main.tex`: elenco Websites dopo i
+    References, con voce nell'indice. Nessun `latexmkrc`: latexmk (TeX Live
+    2026) lancia già BibTeX su `web.aux` (in `build/` compare `web.bbl`).
+  - `scripts/check_thesis.py`: C1 riconosce le varianti `web` e `\nocite`;
+    C3 accetta `\act{` come fonte; C6 con il secondo generatore e `results/`
+    fra le cartelle sorvegliate.
+  - `literature/allingham_1972.md`, `literature/kahneman_1979.md`
+    (formule e passi controllati sulle immagini delle pagine del PDF, non sul
+    testo OCR); `reading-list.md`; `legal-sources.md`; `websites-to-add.md`
+    (13 pagine).
+  - `code/02_lottery_table.py` → `results/tab_eu_lotteries.tex` (Table 1).
+  - `sections/01-vat-evasion.tex` (1.1, 1.2), `sections/02-receipt-lotteries.tex`
+    (2.1, 2.2, 2.3). Passate con la skill humanizer: tolte le etichette in
+    corsivo a inizio paragrafo, una frase d'annuncio, un passaggio fuori posto.
+- **Controlli e detector** (copia della repository nello scratchpad):
+
+  | Prova | Input cattivo | Esito |
+  |---|---|---|
+  | C3 | «The lottery started in 2021.» e «The lottery started in 2021 \act{Law 232/2016}.» | AVVISO solo sulla prima frase |
+  | C1 | `\citepweb{chiave_inesistente}` | ROSSO: chiave segnalata con file e riga; anche C2 rosso («Citation `chiave_inesistente' undefined») |
+  | multibib | `\citepweb{banfi2019}` | Banfi nel PDF sotto «Websites», assente dai References; copia buttata |
+
+  `python scripts/check_thesis.py --tutto`: VERDE alla chiusura.
+- **Portogallo, data di fine (brief §6.1):** nessuna fonte letta dice se le
+  fatture emesse durante l'interruzione del 2023 generavano cupões. Lette:
+  Portal das Finanças, «Retoma dos Sorteios Fatura da Sorte» (9/6/2023: tutte
+  le estrazioni del primo semestre 2023 recuperate in giugno e luglio; quelle
+  di gennaio l'8/6); dnoticias.pt (2/2/2023: le estrazioni di gennaio con i
+  cupões delle fatture «desde o início do ano»); noticiasaominuto.com (nessuna
+  risposta). Il PDF «Fatura_Sorte_Sorteios_Dez_2023» non è stato letto come
+  testo. Decisione: `end_date` resta `2023-12`; la nota del CSV dice che la
+  questione è aperta. `end_year` e finestre invariati.
+- **Fonti normative** (dettagli in `legal-sources.md`). Lette (estratti,
+  WebFetch del 24/11/2026): l. 232/2016, art. 1, co. 540-544, **testo
+  originario** dalla Gazzetta Ufficiale; DL 34/2020, art. 141 (Normattiva);
+  DL 183/2020, art. 3, co. 9-10 (Normattiva); l. 178/2020, art. 1, co. 1095
+  (Gazzetta Ufficiale: la limitazione ai pagamenti elettronici cercata dal
+  brief). Non lette: testo vigente e modifiche successive dei co. 540-544
+  (blocco «commi 501-600» di Normattiva non raggiungibile, HTTP 500); terzo
+  periodo del co. 540 come modificato; provvedimento ADM-Agenzia delle
+  Entrate del 29/1/2021 (numero e testo non trovati; citato solo nella guida
+  dell'Agenzia delle Entrate); provvedimento del 5/3/2020. Al CSV, riga IT,
+  aggiunti gli URL della Gazzetta Ufficiale (l. 232/2016) e di Normattiva
+  (DL 183/2020).
+- **Dati di partecipazione italiani:** non trovati in fonti primarie (una
+  ricerca: solo stampa e siti di consumatori). La frase non c'è.
+- **Pagine del PDF:** 25 in tutto; capitolo I pp. 3-6, capitolo II pp. 7-12
+  (sotto le lunghezze indicative del brief: circa 4 e 6 pagine contro 4-5 e
+  7-8).
+- **Segnaposto aperti (17):** 1.1 e 1.2 nessuno; 2.1 undici `WEB:` (MT, SK,
+  RO, PL, SI, CZ, EL, LT, LV, HR due volte); 2.2 sei (`WEB:` camera.it e due
+  volte la guida dell'Agenzia delle Entrate; provvedimento del 29/1/2021;
+  rimborso al consumatore; terzo periodo del co. 540).
+- **Avvisi rimasti:** C3 nessuno. C4 uno, «robust» in 2.3: è il termine
+  statistico usato da Fenochietto e Benítez per Mattos et al. (2013),
+  lasciato. Overfull box solo per gli URL lunghi dentro i `\placeholder`
+  (spariscono con le citazioni).
+- **Scelte e limiti:**
+  - Burger e Schoeman e Wilks et al. citati senza pagina (pagine del
+    postprint o assenti), nessuna citazione letterale da loro. Nessun valore
+    del VAT gap dei paesi nelle bozze.
+  - Nosenzo et al.: il brief diceva che i bonus «funzionano meno di quanto
+    prevede ciascuna delle due teorie». La nota e il testo (pp. 628, 633,
+    635) dicono un'altra cosa: i bonus non riducono lo shirking (50% contro
+    44%, non significativo) e non lo alzano quanto prevede Nash (70%); i
+    modelli con avversione alle perdite (IBE, QRE) descrivono meglio i dati.
+    La bozza scrive questo.
+  - Kahneman e Tversky distinguono la sovrappesatura (overweighting) dalla
+    sovrastima (overestimation) delle probabilità piccole (p. 281); Banfi
+    parla di «sovrastimare». La bozza usa «overweighted» e cita la
+    distinzione.
+  - Table 1: nome greco reso in inglese («Programme of public draws»), perché
+    T1 non stampa l'alfabeto greco; nome croato senza date. Grecia con inizio
+    gennaio 2017 (acquisti retroattivi, dal CSV) e stato «Ongoing» come nel
+    CSV.
+  - In 2.2 il confronto con il Brasile è più sfumato di quanto previsto dal
+    brief: la guida dell'Agenzia delle Entrate (giugno 2021) descrive un
+    controllo degli scontrini sul portale e la segnalazione degli esercenti
+    che rifiutano il codice; il DL 183/2020, art. 3, co. 10, fa partire dal
+    1/3/2021 il terzo periodo del co. 540. L'assenza di rimborso al
+    consumatore resta un segnaposto.
+  - Il titolo della bibliografia nel PDF è «Bibliography» (`\bibname` della
+    classe report), mentre l'indice dice «References»: difetto precedente,
+    non toccato. Da decidere (Mattia).
+  - Overleaf con multibib: non provato (lo controlla Mattia).
+- **Discrepanze trovate:**
+  - **Pagine sbagliate nelle note, corrette:** Fenochietto e Benítez una
+    pagina più alte dei numeri stampati (sezione sulle lotterie pp. 14-17;
+    meccanismo p. 14, non 15; conclusione p. 22, non 23; Mattos et al. e
+    Argentina p. 15). Fooken et al. una o due pagine più basse (Malta
+    pp. 12-13; Slovacchia pp. 14-16, costi e benefici p. 16; Portogallo
+    pp. 18-20, «no evaluation» p. 20; Georgia pp. 20-21). Poniatowski et al.:
+    costi della lotteria maltese a p. 54, non pp. 52-53. Le pagine del brief
+    (§7: Fenochietto p. 15 e p. 23; Fooken pp. 13-15 e p. 19; Poniatowski
+    pp. 52-53 per i costi) seguono le note vecchie: nelle bozze ci sono le
+    pagine corrette.
+  - Slovacchia: la registrazione non era solo a mano; Fooken et al.
+    (pp. 14-15) elencano anche la registrazione automatica da parte del
+    venditore.
+  - Portogallo: la ripresa delle estrazioni il 30/03/2023 (record del brief
+    01) non è confermata dal Portal das Finanças, che data all'8/6/2023 le
+    estrazioni di gennaio.
+  - Fenochietto e Benítez danno per il Brasile un rimborso del 20% (p. 15),
+    Naritomi del 30% (p. 3044): il 20% è il valore dopo agosto 2015
+    (Fenochietto, p. 15). La bozza usa Naritomi.
+
 ## 5. Convenzioni
 
 - **Paper.** PDF in `literature/papers/<primoautore>_<anno>.pdf`; una seconda
@@ -414,3 +541,23 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   `scripts/check_thesis.py`, ignorata da git).
 - **Brief.** `docs/briefs/brief_NN_<nome>.md`; ognuno si chiude con un record
   in §4.
+- **Atti normativi** (decisione di Mattia, 24/11/2026, brief 02 §4). Si citano
+  solo nel testo, per articolo e comma, con `\act{...}` (definita in
+  `preamble.tex`, stampa il testo così com'è e serve a C3); mai in
+  bibliografia né in un elenco a parte. Atti italiani: la prima volta per
+  esteso in inglese («Law No. 232 of 11 December 2016, Article 1, paragraph
+  540»), poi abbreviati («Law 232/2016»). Atti stranieri: designazione
+  ufficiale come pubblicata, con una breve glossa in inglese la prima volta.
+  Intervalli senza trattini («paragraphs 540 to 544»). Un atto entra nel testo
+  solo se la sua riga in `literature/legal-sources.md` dice che il testo
+  dell'articolo è stato letto; altrimenti `\placeholder{...}`. Le voci
+  normative già in Zotero restano lì e non si citano.
+- **Siti web** (decisione di Mattia, 24/11/2026, brief 02 §5). Elenco
+  «Websites» separato dopo i References, con `multibib` sulla stessa
+  `references.bib`: `\citepweb{key}`, `\citetweb{key}` (anche `\citeweb`,
+  `\citealpweb`, `\citealtweb`, `\nociteweb`). latexmk lancia BibTeX anche su
+  `web.aux` senza configurazione. Claude non scrive voci: una pagina che
+  serve va come `\placeholder{WEB: <url>}` nel testo e come riga in
+  `literature/websites-to-add.md`; Mattia la aggiunge in Zotero (tipo «Web
+  Page») e in un passaggio successivo il segnaposto diventa citazione. Negli
+  URL dentro `\placeholder` i caratteri `%` e `_` vanno scritti `\%` e `\_`.

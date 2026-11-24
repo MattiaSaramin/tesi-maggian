@@ -32,11 +32,14 @@ Se una regola qui e una in `METHODOLOGY.md` divergono, vale `METHODOLOGY.md`.
 | `sections/` | un file per capitolo, più `titlepage.tex` |
 | `references.bib` | esportato da Zotero (Better BibTeX): **mai modificarlo** |
 | `literature/` | una nota per paper (da `_template.md`), `reading-list.md`, `ch3-reference-options.md` |
+| `literature/legal-sources.md` | una riga per atto normativo citato: che cosa è stato letto e dove |
+| `literature/websites-to-add.md` | pagine web da inserire in Zotero (Mattia), con la chiave proposta |
 | `literature/papers/` | PDF; `txt/` = testo estratto: leggi questo, non i PDF |
 | `data/raw/` | file scaricati, mai modificati; `data/README.md` li descrive |
 | `data/processed/` | solo output degli script in `code/` |
 | `data/manual/` | tabelle compilate a mano da fonti citate (`lottery_dates.csv`); si modificano solo con un record in METHODOLOGY §4 |
 | `code/` | script Python che producono ogni tabella, figura e numero del testo |
+| `results/` | tabelle generate da `code/` (es. `tab_eu_lotteries.tex`), incluse con `\input{results/...}`: mai a mano |
 | `figures/` | figure generate e logo Ca' Foscari (`UNIVE_eng.png`) |
 | `scripts/` | `check_thesis.py` (sensori) e `style_blocklist.txt` |
 | `admin/` | corrispondenza con la relatrice, scadenze |
@@ -79,20 +82,24 @@ in basso al centro. Scrivendo:
   shows», `\citep{key}` a fine frase o paragrafo, `\citep[p.~20]{key}` per le
   citazioni letterali. Note a piè di pagina solo per spiegazioni, mai per i
   riferimenti.
-- Fonti normative per articolo e comma (es. art. 2447-bis, co. 1, lett. a),
-  c.c.).
-- Siti web consultati in un elenco «Websites» separato (da impostare al primo
-  che serve).
+- Atti normativi solo nel testo, per articolo e comma, dentro `\act{...}`:
+  `\act{Law No.~232 of 11 December 2016, Article~1, paragraph~540}`. Mai in
+  bibliografia. Prima di citarne uno, la sua riga in
+  `literature/legal-sources.md` deve dire che il testo è stato letto
+  (METHODOLOGY §5).
+- Siti web nell'elenco «Websites» separato (multibib): `\citepweb{key}` o
+  `\citetweb{key}`. Una pagina non ancora in Zotero va come
+  `\placeholder{WEB: <url>}` più una riga in `literature/websites-to-add.md`.
 
 ## Sensori automatici (`.claude/hooks/sensori.py`)
 
 - `python scripts/check_thesis.py [--tutto]` esegue: C1 chiavi `\cite` in
   `references.bib`; C2 compilazione `latexmk` in `build/` senza citazioni o
-  riferimenti non definiti; C3 cifre in frasi senza `\cite` né `\placeholder`
+  riferimenti non definiti; C3 cifre in frasi senza `\cite`, `\act` né `\placeholder`
   (avviso); C4 lineette e voci di `scripts/style_blocklist.txt` (avviso);
   C5 pagine e `\placeholder` aperti; C6 se `code/` o `data/` sono cambiati,
-  rigenera i CSV in una cartella temporanea e li confronta con quelli
-  committati. Bloccanti: C1, C2, C6.
+  rigenera i CSV e le tabelle di `results/` in una cartella temporanea
+  e li confronta con quelli committati. Bloccanti: C1, C2, C6.
 - **A fine turno:** se il diff di `sections/`, `preamble.tex`, `main.tex`,
   `code/` o `data/` è cambiato dall'ultimo verde, partono i controlli; rossi,
   il turno non si chiude (dopo 3 tentativi sullo stesso diff si chiude e
