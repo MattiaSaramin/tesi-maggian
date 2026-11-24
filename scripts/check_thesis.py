@@ -44,8 +44,9 @@ C3_EXCLUDED = {"titlepage.tex"}
 # globale OUT (percorso di uscita) e una funzione main().
 GENERATORS = [
     ("code/01_extract_vat_gap.py", "data/processed/vat_compliance_gap_2000_2024.csv"),
+    ("code/02_lottery_table.py", "results/tab_eu_lotteries.tex"),
 ]
-C6_WATCHED = ["code", "data"]
+C6_WATCHED = ["code", "data", "results"]
 
 # Varianti natbib e, con il suffisso «web», quelle che multibib definisce per
 # l'elenco Websites (\citepweb, \citetweb, \citeweb, \citealpweb, \citealtweb,
