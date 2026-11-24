@@ -67,22 +67,40 @@ def read_excel() -> pd.DataFrame:
 
 
 def read_pdf() -> pd.DataFrame:
-    text = subprocess.run(["pdftotext", "-layout", str(PDF), "-"],
-                          capture_output=True, text=True, check=True).stdout
+    # Codifica esplicita, così non dipende dalla codifica di sistema né da `python -X utf8`.
+    # -enc UTF-8: xpdf (il pdftotext di Git) scrive Latin-1 di default. Anche con -enc
+    # xpdf 4.00 emette qualche byte non valido fuori dalla tabella: errors="replace"
+    # li sostituisce; le righe della Tabella 205 sono ASCII e non cambiano.
+    text = subprocess.run(["pdftotext", "-enc", "UTF-8", "-layout", str(PDF), "-"],
+                          capture_output=True, text=True, encoding="utf-8",
+                          errors="replace", check=True).stdout
     # The first occurrence of the title is in the list of tables at the start of the report.
     start = text.rindex("Table 205. VAT compliance gap")
     block = text[start:text.index("Table 206.", start)]
-    rows, eu = [], ["EU_average", "EU_median"]
+    rows, aggregates = [], []
     for line in block.splitlines():
         tokens = re.findall(r"(-?\d+\.\d%|\.)", line)
         if len(tokens) != len(YEARS):
             continue
         m = re.match(r"\s*([A-Z]{2})", line)
-        code = m.group(1) if m else eu.pop(0)  # EU rows carry no code: average, then median
-        for year, tok in zip(YEARS, tokens):
-            rows.append({"country": code, "year": year,
-                         "gap_pct": None if tok == "." else float(tok.rstrip("%"))})
+        code = m.group(1) if m else None
+        if code in (None, "EU"):
+            # Righe UE: senza codice con poppler, con l'etichetta «EU» con xpdf.
+            aggregates.append(tokens)
+            continue
+        rows += pdf_rows(code, tokens)
+    if len(aggregates) != len(AGGREGATES):
+        sys.exit(f"Table 205 in the PDF: {len(aggregates)} aggregate rows found, "
+                 f"{len(AGGREGATES)} expected (EU average, EU median). Nothing written.")
+    for code, tokens in zip(AGGREGATES.values(), aggregates):  # average, then median
+        rows += pdf_rows(code, tokens)
     return pd.DataFrame(rows)
+
+
+def pdf_rows(code: str, tokens: list) -> list:
+    return [{"country": code, "year": year,
+             "gap_pct": None if tok == "." else float(tok.rstrip("%"))}
+            for year, tok in zip(YEARS, tokens)]
 
 
 def check_pdf(df: pd.DataFrame) -> int:
