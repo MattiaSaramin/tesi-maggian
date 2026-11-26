@@ -770,6 +770,22 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
     lettura di Normattiva con il browser integrato; compilazione di
     `data/manual/lottery_dates.csv` dalle fonti verificate (brief 01).
   - Nessuna correzione fatta: decide Mattia.
+- **Correzione della sezione IA** (decisa in conversazione il 26/11/2026):
+  testo di `sections/00-ai-use.tex` sostituito con quello dato da Mattia,
+  commento iniziale e tre `\placeholder` invariati.
+  - Ricerca delle fonti: ora «searching for literature beyond the papers
+    suggested by the supervisor», cioè la letteratura oltre i paper indicati
+    dalla relatrice.
+  - Metodo del capitolo III: ora l'autore «chose the approach … among
+    options prepared with the AI tools», coerente con
+    `literature/ch3-reference-options.md` preparato in conversazione.
+  - Controllo delle affermazioni sui paper: ora ognuna viene dal testo o da
+    una nota scritta da quel testo, con le pagine, come dice la regola di §3.
+  - Usi non nominati: punto nuovo sulla raccolta delle date delle lotterie e
+    dei testi ufficiali degli atti e sull'inserimento delle voci in Zotero.
+  - `check_thesis.py --tutto` VERDE: C3 e C4 con i soli avvisi già noti,
+    nessuno sulla sezione IA; segnaposto aperti i tre della sezione IA;
+    PDF ancora di 28 pagine.
 
 ## 5. Convenzioni
 
