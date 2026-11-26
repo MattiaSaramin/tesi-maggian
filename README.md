@@ -2,7 +2,7 @@
 
 Working title. Bachelor's thesis (Final Thesis) by Mattia Saramin,
 Bachelor's Degree Programme in Economics, Markets and Finance, Ca' Foscari
-University of Venice. Supervisor: Ch.ma Prof.ssa Valeria Maggian. Planned for the
+University of Venice. Supervisor: Prof. Valeria Maggian. Planned for the
 extraordinary session of April 2027, academic year 2025/2026.
 
 The thesis asks what the literature says about receipt lotteries as a tool
@@ -76,7 +76,6 @@ latexmk -pdf -outdir=build main.tex
 
 The PDF is then `build/main.pdf`. There are two bibliographies, References
 and Websites (package multibib), and latexmk runs BibTeX on both.
-On Overleaf, compile with pdfLaTeX and BibTeX.
 
 ## Data and tables
 

@@ -875,6 +875,9 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
     descritto nella sezione sui sensori), `.gitattributes`.
   - `build/` è nella mappa ma ignorato, come la mappa stessa dice.
   - Mappa non corretta: decide Mattia.
+- **Correzioni di Mattia** (26/11/2026, in conversazione, dopo il record):
+  nel README la relatrice è «Prof. Valeria Maggian» (non più come nel
+  frontespizio) e la riga su Overleaf in «Building the PDF» è tolta.
 
 ## 5. Convenzioni
 
