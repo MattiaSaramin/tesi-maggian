@@ -789,6 +789,93 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   - Commento in testa a `sections/00-ai-use.tex` aggiornato: rinvia a
     questa correzione.
 
+### Brief 04b — README della repository
+
+- **Data:** 2026-11-26.
+- **Brief:** `docs/briefs/brief_04b_readme.md` (committato con questo
+  record).
+- **Commit:** `4be0707` (`README.md`, `CLAUDE.md`, METHODOLOGY §5); questo
+  record con il brief. Nessun push: Mattia controlla prima come GitHub
+  mostra il README.
+- **Numerazione:** brief 04b, fuori serie. Il capitolo III resta al brief
+  05, come già scritto in questo §4 e in `literature/legal-sources.md`.
+- **Prodotto:**
+  - `README.md` (nuovo, 135 righe), in inglese: titolo e paragrafo iniziale,
+    Status, Repository layout, Requirements, Building the PDF, Data and
+    tables, Checks, Bibliography and sources, How the work is organised,
+    Access and copyright. Nessun risultato, nessuno stato dei capitoli,
+    nessun numero dai dati, nessun dato di `admin/`, niente matricola né
+    email.
+  - `CLAUDE.md`: riga di `README.md` nella mappa; regola «README» (si
+    aggiorna nello stesso brief che cambia cartelle, comandi di build o
+    script di `code/`); `README.md` fra i documenti in inglese nella
+    sezione Lingua, per restare allineato a §5 (non chiesto dal brief).
+  - METHODOLOGY §5, Lingua: `README.md` fra i documenti in inglese.
+  - Sezione sull'IA: il brief non cambia come si usa l'IA;
+    `sections/00-ai-use.tex` non toccato.
+- **Lingua:** inglese, come `data/README.md` e la tesi (brief §2.1), da
+  confermare con Mattia.
+- **Verifica da un clone pulito** (`git clone` della repository locale al
+  commit `4be0707` nello scratchpad, PowerShell, comandi come scritti nel
+  README; primo `pdftotext` nel PATH quello di TeX Live):
+
+  | Comando | Esito |
+  |---|---|
+  | `latexmk -pdf main.tex` | exit 0; `main.pdf` nella radice, 28 pagine; BibTeX eseguito su `main.aux` e `web.aux` |
+  | `latexmk -pdf -outdir=build main.tex` | exit 0; `build/main.pdf`, 28 pagine; BibTeX su entrambi |
+  | `python -X utf8 code/01_extract_vat_gap.py` | exit 0; i due controlli OK, 925 righe scritte |
+  | `python code/02_lottery_table.py` | exit 0; 12 righe scritte |
+  | `python scripts/check_thesis.py` | VERDE; C6 saltato (nessuna modifica di contenuto) |
+  | `python scripts/check_thesis.py --tutto` | VERDE; C6 OK, 2 generatori |
+
+  Nessun file non tracciato mancante (logo, `references.bib` e PDF del
+  report sono tracciati). Dopo lo script 01, `git status` segna il CSV
+  come modificato: pandas su Windows lo scrive con fine riga CRLF, git lo
+  normalizza a LF (`.gitattributes`) e `git diff` è vuoto. Comportamento
+  dello script, non del README; non corretto. Clone cancellato alla fine.
+- **Percorsi e link** (script nello scratchpad: link Markdown relativi e
+  percorsi in `` `...` `` contro `git ls-files`, più `README.md` stesso;
+  provato prima su un file con `docs/nonexistent.md` e `code/03_fake.py`,
+  entrambi segnalati): 23 link, tutti esistenti. Dei 31 percorsi in codice,
+  7 segnalati e accettati: sono nomi relativi alla cartella della stessa
+  riga o frase (`raw/`, `processed/`, `manual/` in `data/`; `txt/` in
+  `literature/papers/`; `check_thesis.py`, `style_blocklist.txt` in
+  `scripts/`) e l'estensione `.xlsx`. `main.pdf` e `build/` non sono
+  tracciati: il README li dà come generati e ignorati.
+- **Stile** (C4 non legge il README; regole applicate a mano con uno
+  script nello scratchpad, stesse espressioni di C4 per lineette e
+  blocklist; provato prima su una riga con «—» e «crucial», entrambi
+  segnalati): 9 segnalazioni, tutte accettate. Lineette: i separatori
+  `|---|` delle tabelle Markdown e l'opzione `--tutto`. Blocklist: «key»
+  una volta, come sostantivo (chiave di `\cite`). Prosa riletta con la
+  skill humanizer: nessuna modifica.
+- **Controlli:** `python scripts/check_thesis.py --tutto` VERDE prima del
+  primo commit e alla chiusura: C1, C2, C6 OK; C3 e C4 con i soli avvisi già
+  noti (data della Table 1, «robust»); 28 pagine, 3 `\placeholder` aperti.
+- **Scelte e limiti:**
+  - Python: nessuna versione minima scritta nella repository; il README
+    dice «Python 3» e la versione con cui gli script sono stati eseguiti
+    (3.14.10). Pacchetti esterni: pandas e openpyxl (quest'ultimo non è
+    importato: lo usa pandas per gli `.xlsx`, come dice la docstring di
+    `code/01_extract_vat_gap.py`). TeX Live 2026 dal percorso di latexmk.
+  - Università: il frontespizio ha solo il logo; «Ca' Foscari University of
+    Venice» viene dal nome del modello ufficiale e da METHODOLOGY §1.
+  - Relatrice scritta come nel frontespizio («Ch.ma Prof.ssa Valeria
+    Maggian»).
+  - Ordine degli script: 01 poi 02, come numerati; 02 non usa l'output di
+    01.
+  - Condizioni di riuso dei dati della Commissione non lette: il README
+    indica solo la fonte.
+  - Nessun `requirements.txt` né altro file di ambiente.
+- **Discrepanze trovate (mappa di `CLAUDE.md` rispetto a `git ls-files`):**
+  - `figures/`: la mappa dice «figure generate e logo»; tracciato c'è solo
+    il logo (e `.gitkeep`).
+  - Tracciati ma non nella mappa: `literature/legal/` (testo della
+    determinazione 32051/RU), `.claude/` (hook e impostazioni; l'hook è
+    descritto nella sezione sui sensori), `.gitattributes`.
+  - `build/` è nella mappa ma ignorato, come la mappa stessa dice.
+  - Mappa non corretta: decide Mattia.
+
 ## 5. Convenzioni
 
 - **Paper.** PDF in `literature/papers/<primoautore>_<anno>.pdf`; una seconda
