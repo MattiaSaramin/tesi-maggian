@@ -799,7 +799,7 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   `literature/_template.md`. `literature/reading-list.md` tiene lo stato delle
   letture.
 - **Lingua.** `METHODOLOGY.md`, brief, commenti, docstring e commit in
-  italiano. Tesi, note sui paper e `data/README.md` in inglese.
+  italiano. Tesi, note sui paper, `data/README.md` e `README.md` in inglese.
 - **Tabelle manuali:** `data/manual/` contiene tabelle compilate a mano da
   fonti citate (non scaricate, non generate da uno script). Si modificano
   solo con un record in §4.

@@ -27,6 +27,7 @@ Se una regola qui e una in `METHODOLOGY.md` divergono, vale `METHODOLOGY.md`.
 
 | Dove | Cosa |
 |---|---|
+| `README.md` | pagina per chi apre la repository su GitHub, in inglese; non contiene regole: le regole stanno qui e in METHODOLOGY |
 | `main.tex` | solo `\input` e lo stretto necessario: niente pacchetti qui |
 | `preamble.tex` | tutti i pacchetti e l'impaginazione |
 | `sections/` | un file per capitolo, più `titlepage.tex` |
@@ -69,6 +70,8 @@ file e git di consultazione con `--no-optional-locks`.
 - **Sezione sull'IA** (`sections/00-ai-use.tex`): deve restare coerente con i
   record di METHODOLOGY §4; si aggiorna a ogni brief che cambia come si usa
   l'IA.
+- **README.** `README.md` si aggiorna nello stesso brief che cambia la
+  struttura delle cartelle, i comandi di build o gli script di `code/`.
 - **Decide Mattia** che cosa entra nella tesi: proponi, abbozza, segnala
   problemi; non riscrivere sezioni approvate senza che te lo chieda.
 - **Git.** Commit locali sì, in italiano; push mai senza conferma esplicita
@@ -132,4 +135,4 @@ BibTeX).
 ## Lingua
 
 `METHODOLOGY.md`, brief, commenti, docstring e commit in italiano. Tesi, note
-sui paper e `data/README.md` in inglese.
+sui paper, `data/README.md` e `README.md` in inglese.
