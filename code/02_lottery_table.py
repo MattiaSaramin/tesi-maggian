@@ -7,6 +7,8 @@ sezione, non qui.
 
 Colonne: paese, nome della lotteria, inizio, fine o stato, presenza nel
 confronto del capitolo III. Date a livello di mese (P3 di METHODOLOGY §2).
+Le due colonne p{} (lotteria, fine o stato) sono allineate a sinistra
+(pacchetto array in preamble.tex): giustificate davano spazi larghi.
 
 Uso (dalla radice della repository):
     python code/02_lottery_table.py
@@ -89,7 +91,7 @@ def build(rows):
         r"% Non modificare a mano.",
         r"\begin{threeparttable}",
         r"\small",
-        r"\begin{tabular}{@{}lp{4.3cm}lp{3.2cm}c@{}}",
+        r"\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{4.3cm}l>{\raggedright\arraybackslash}p{3.2cm}c@{}}",
         r"\toprule",
         r"Country & Lottery & Start & End or status & In comparison \\",
         r"\midrule",

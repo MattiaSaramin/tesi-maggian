@@ -35,6 +35,9 @@
 \usepackage{graphicx}
 \graphicspath{{figures/}}
 \usepackage{booktabs}
+% array: colonne p{} allineate a sinistra nella Table 1
+% (>{\raggedright\arraybackslash}p{...}, code/02_lottery_table.py)
+\usepackage{array}
 \usepackage{threeparttable}
 \usepackage[font=small,labelfont=bf]{caption}
 
@@ -91,6 +94,10 @@
 \usepackage{multibib}
 \newcites{web}{Websites}
 \bibliographystyleweb{apalike}
+% Voci di entrambi gli elenchi allineate a sinistra: con gli URL lunghi le
+% righe giustificate uscivano molto spaziate (brief 04, §4.3).
+\usepackage{etoolbox}
+\AtBeginEnvironment{thebibliography}{\raggedright}
 
 % --- Legal acts: cited in the text only, by article and paragraph, never
 %     in the bibliography (Department guide; brief 02, §4). \act{...}
