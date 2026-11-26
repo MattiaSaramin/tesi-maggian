@@ -786,6 +786,8 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   - `check_thesis.py --tutto` VERDE: C3 e C4 con i soli avvisi già noti,
     nessuno sulla sezione IA; segnaposto aperti i tre della sezione IA;
     PDF ancora di 28 pagine.
+  - Commento in testa a `sections/00-ai-use.tex` aggiornato: rinvia a
+    questa correzione.
 
 ## 5. Convenzioni
 
