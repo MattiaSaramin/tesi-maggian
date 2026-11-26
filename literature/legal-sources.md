@@ -37,7 +37,8 @@ the "commi 501-600" block of Law 232/2016 or comma 1095 of Law 178/2020
   prizes, according to the Revenue Agency guide): not read.
 - Joint determination of the Customs and Monopolies Agency and the Revenue
   Agency of 28 May 2021, no. 168441/RU (further prizes): not read, not cited.
-- For brief 04 (concurrent Italian measures): Legislative Decree No. 127 of 5
+- For brief 05 (concurrent Italian measures; called brief 04 until the
+  Ateneo rules became brief 04 on 26/11/2026): Legislative Decree No. 127 of 5
   August 2015, Art. 2, para 1 (electronic transmission of daily receipts, a
   precondition of the lottery according to the preamble of Determination
   32051/RU) and the cashback scheme of 2020-2021: neither read.

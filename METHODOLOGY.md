@@ -9,7 +9,8 @@ in §4 fa parte del lavoro, non è un extra.
 Tesi triennale in Economia, mercati e finanza (Ca' Foscari), relatrice
 Prof.ssa Valeria Maggian. In inglese, da 10 a 30 pagine («non va a peso ma a
 contenuto»). Obiettivo: sessione straordinaria di aprile 2027 (scadenze in
-`admin/deadlines.md`).
+`admin/deadlines.md`). La sessione appartiene all'a.a. 2025/2026; la tesi va
+caricata dal 5 all'11 marzo 2027.
 
 **Domanda.** Che cosa dice la letteratura sulle lotterie degli scontrini come
 strumento contro l'evasione IVA, e che cosa mostra il VAT gap dei paesi UE
@@ -545,6 +546,9 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   IVA) esce dal testo; l'abrogazione del co. 540 dal 2027 va in una nota a piè
   di pagina, non nel testo; la revisione diventa il brief 03 e il capitolo III
   passa al brief 04.
+- *Nota aggiunta con il brief 04 (26/11/2026):* il brief 04 è diventato
+  l'adeguamento alle regole d'Ateneo; il capitolo III e le misure concomitanti
+  italiane passano al brief 05. Il testo sopra resta com'era.
 
 ### Brief 03 — Revisione dei capitoli I e II
 

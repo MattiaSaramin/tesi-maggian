@@ -30,6 +30,7 @@ Se una regola qui e una in `METHODOLOGY.md` divergono, vale `METHODOLOGY.md`.
 | `main.tex` | solo `\input` e lo stretto necessario: niente pacchetti qui |
 | `preamble.tex` | tutti i pacchetti e l'impaginazione |
 | `sections/` | un file per capitolo, più `titlepage.tex` |
+| `sections/00-ai-use.tex` | dichiarazione sull'uso dell'IA (dopo l'indice, prima dell'introduzione) |
 | `references.bib` | esportato da Zotero (Better BibTeX): **mai modificarlo** |
 | `literature/` | una nota per paper (da `_template.md`), `reading-list.md`, `ch3-reference-options.md` |
 | `literature/legal-sources.md` | una riga per atto normativo citato: che cosa è stato letto e dove |
@@ -65,6 +66,9 @@ file e git di consultazione con `--no-optional-locks`.
   input noto come cattivo.
 - **Prosa.** Inglese accademico semplice. Prima di consegnarla passala con la
   skill humanizer: niente lineette, niente «not X but Y», niente enfasi.
+- **Sezione sull'IA** (`sections/00-ai-use.tex`): deve restare coerente con i
+  record di METHODOLOGY §4; si aggiorna a ogni brief che cambia come si usa
+  l'IA.
 - **Decide Mattia** che cosa entra nella tesi: proponi, abbozza, segnala
   problemi; non riscrivere sezioni approvate senza che te lo chieda.
 - **Git.** Commit locali sì, in italiano; push mai senza conferma esplicita
@@ -74,7 +78,8 @@ file e git di consultazione con `--no-optional-locks`.
 
 Impaginazione già impostata in `preamble.tex`: margini, Times 12 pt,
 interlinea 1,5, capitoli in numeri romani su pagina dispari, numeri di pagina
-in basso al centro. Scrivendo:
+in basso al centro. Nel frontespizio l'anno accademico è 2025/2026 (sessione
+straordinaria, a.a. precedente; brief 04). Scrivendo:
 
 - Tabelle e figure: didascalia descrittiva, riga `\source{...}`, anni e unità
   dei dati. Si citano come «Table 1», mai «the table below».
