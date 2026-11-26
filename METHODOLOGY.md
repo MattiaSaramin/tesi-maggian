@@ -669,6 +669,108 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   - `check_thesis.py --tutto` VERDE: C3 un avviso (la data della Table 1),
     C4 un avviso («robust»), zero segnaposto.
 
+### Brief 04 — Adeguamento alle regole d'Ateneo
+
+- **Data:** 2026-11-26.
+- **Brief:** `docs/briefs/brief_04_regole_ateneo.md` (committato con questo
+  record).
+- **Commit:** `d4729ad` (frontespizio e sezione sull'IA); `0103a84`
+  (impaginazione, script, Table 1 rigenerata); `4642c7b` (scadenze,
+  METHODOLOGY §1, `CLAUDE.md`, `.gitignore`, numerazione); questo record con
+  il brief. Nessun push.
+- **Prodotto:**
+  - `sections/titlepage.tex`: Academic Year 2025/2026. Il resto invariato.
+  - `sections/00-ai-use.tex` (nuovo), incluso in `main.tex` dopo l'indice:
+    `\chapter*` con voce nell'indice, testo del brief §3.2 alla lettera, tre
+    `\placeholder` lasciati aperti.
+  - `code/02_lottery_table.py`: colonne «Lottery» e «End or status» con
+    `>{\raggedright\arraybackslash}p{...}`; `array` in `preamble.tex`;
+    `results/tab_eu_lotteries.tex` rigenerato (cambia solo la riga
+    `tabular`).
+  - `sections/02-receipt-lotteries.tex`: Table 1 da `[htbp]` a `[!htb]`.
+    Contenuto, didascalia e `\source` invariati.
+  - `preamble.tex`: `etoolbox` e `\AtBeginEnvironment{thebibliography}{\raggedright}`.
+  - `main.tex`: `\pagenumbering{gobble}` spostato prima del frontespizio.
+  - `admin/deadlines.md` riscritto; METHODOLOGY §1; `CLAUDE.md` (mappa,
+    regola sulla sezione IA, a.a. nel frontespizio); `.gitignore` con
+    `Saramin_*.pdf`; numerazione dei brief (sotto).
+- **Impaginazione, voce per voce** (PDF di `build/`, 28 pagine):
+
+  | Voce | Esito |
+  |---|---|
+  | Ordine delle parti | frontespizio, indice, sezione IA, introduzione, capitoli I-IV, conclusioni, References, Websites. OK, invariato salvo la sezione IA |
+  | Margini e giustificazione | `geometry` 3/3/2,5/2,5 cm; testo giustificato (default). OK, invariato |
+  | Carattere e interlinea | `mathptmx` (font incorporati: NimbusRomNo9L, cioè Times), 12 pt, `\onehalfspacing`. OK, invariato |
+  | Note a piè di pagina | `\footnotesize` ridefinito a 11 pt; `setspace` le tiene a interlinea singola. OK, invariato |
+  | Numeri di pagina | in basso al centro. **Corretto:** la pagina bianca dopo il frontespizio stampava «2»; ora frontespizio, pagina bianca e indice non hanno numero |
+  | Titoli dei capitoli | 14 pt, grassetto, centrati, «Chapter II» poi titolo, pagina nuova. OK, invariato |
+  | Titoli dei paragrafi | 12 pt, grassetto, rientrati, «2.1.» poi titolo. OK, invariato |
+  | Sottoparagrafi | 12 pt corsivo, stesso rientro (formato in `preamble.tex`; nessun sottoparagrafo nel testo per ora). OK, invariato |
+  | Parti principali su pagina dispari | tutte su pagina fisica dispari (sezione IA p. fisica 5, numero 1), con pagina bianca prima se serve. OK |
+  | Tabelle | Table 1 con numerazione propria, didascalia, nota e `\source` sotto, date a livello di mese. **Corretto:** prima stava da sola in una pagina (p. 10, metà vuota); ora è in cima a p. 10, la pagina dopo il rinvio (p. 9), seguita dal testo. Colonne senza spazi larghi |
+
+  Elenchi bibliografici (prova §4.3): con le voci allineate a sinistra gli
+  underfull `\hbox` passano da 13 (3 nei References, 10 nei Websites; il
+  brief ne contava 18, conteggio di prima) a 0, senza overfull nuovi; titoli,
+  voci dell'indice (References p. 21, Websites p. 23) e ordine invariati.
+  Tenuta.
+- **Prova PDF/A** (copia nello scratchpad, build vera intatta):
+  `\usepackage[a-2b]{pdfx}` dopo `babel`, `\usepackage[hidelinks]{hyperref}`
+  sostituito da `\hypersetup{hidelinks}` (pdfx carica hyperref: caricarlo di
+  nuovo con opzioni darebbe un conflitto), `main.xmpdata` con titolo,
+  autore, lingua `en-GB`, soggetto e parole chiave.
+  - Compila senza errori (latexmk, 28 pagine). Testo estratto identico a
+    quello della build vera; titoli e voci «References» e «Websites» e
+    citazioni multibib invariati.
+  - Il PDF dichiara la conformità: XMP con `pdfaid:part` 2 e
+    `pdfaid:conformance` B, PDF 1.7, output intent `GTS_PDFA1`, metadati
+    (titolo, autore, soggetto) letti da `pdfinfo`, font tutti incorporati.
+  - Nessun validatore disponibile (veraPDF, qpdf, Ghostscript assenti):
+    conformità dichiarata, non verificata.
+  - Nella build vera cambierebbero: la riga di `pdfx` in `preamble.tex`, la
+    riga di `hyperref` diventata `\hypersetup`, un file `main.xmpdata` nella
+    radice (anche su Overleaf). Avvisi in più: pdfx porta i colori in RGB
+    (`\placeholder` rosso compreso). L'avviso `Hfootnote.1` c'è già nella
+    build vera.
+- **Numerazione dei brief:** il rinvio al «brief 04» per il capitolo III non
+  è nel record del brief 03 ma nel passaggio del 24/11/2026 che lo precede:
+  testo lasciato com'era, con una riga di nota sotto. In
+  `literature/legal-sources.md` («Acts not yet looked for») ora c'è brief 05.
+- **Controlli:** `python scripts/check_thesis.py` dopo ogni gruppo;
+  `--tutto` VERDE alla chiusura (C1, C2, C6 OK; C6 con la Table 1 nuova).
+  C3: un avviso, quello già accettato nel brief 03 (data della Table 1);
+  nessun avviso sulla sezione IA. C4: un avviso («robust»), già noto.
+  Segnaposto aperti: i tre della sezione IA. Nessun controllo nuovo.
+  Pagine (numeri stampati): sezione IA p. 1, introduzione p. 3, capitolo I
+  pp. 5-8, capitolo II pp. 9-14, References p. 21, Websites p. 23.
+- **Scelte e limiti:**
+  - `[!htb]` invece di `[!htbp]`: con la `p` la tabella finiva comunque in
+    una pagina di soli float, perché a p. 9 non c'è spazio.
+  - In `admin/deadlines.md` le fonti sono l'elenco del brief §9 in fondo al
+    file, non una per riga: il brief non dice quale pagina dà ogni data.
+  - Non corretti, fuori dalle voci del brief: le pagine bianche fra le parti
+    stampano il numero (stile `plain`); l'ultima riga della `\source` della
+    Table 1 è centrata dal `\centering` della tabella; tre avvisi pdfTeX
+    «destination with the same identifier (name{page.})» per le pagine senza
+    numero, già presenti prima del brief; due underfull `\vbox` nel capitolo
+    II, già presenti.
+- **Discrepanze trovate (bozza della sezione IA rispetto ai record):**
+  - «searching for sources»: i record documentano ricerche web per le date
+    delle lotterie (brief 01) e per i dati italiani (brief 02); che la
+    ricerca dei paper sia stata fatta con l'IA non è scritto (il passaggio
+    del 23-24/11 dice solo che le note sono state scritte in conversazione).
+  - «The author decided … the method of Chapter III»: il record del passaggio
+    del 23-24/11 spiega la scelta di Burger e Schoeman ma non dice chi l'ha
+    presa.
+  - «Claims about a paper were checked against the paper's text»: la regola
+    di §3 ammette anche la nota del paper come fonte; il controllo sul testo
+    è documentato per alcune affermazioni (brief 02 e 03), non per tutte.
+  - Usi documentati che la bozza non nomina: correzioni e una voce
+    (`lsm2023`) inserite in Zotero in conversazione (brief 02, brief 03);
+    lettura di Normattiva con il browser integrato; compilazione di
+    `data/manual/lottery_dates.csv` dalle fonti verificate (brief 01).
+  - Nessuna correzione fatta: decide Mattia.
+
 ## 5. Convenzioni
 
 - **Paper.** PDF in `literature/papers/<primoautore>_<anno>.pdf`; una seconda
