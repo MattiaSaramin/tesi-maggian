@@ -752,8 +752,8 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
     stampano il numero (stile `plain`); l'ultima riga della `\source` della
     Table 1 è centrata dal `\centering` della tabella; tre avvisi pdfTeX
     «destination with the same identifier (name{page.})» per le pagine senza
-    numero, già presenti prima del brief; due underfull `\vbox` nel capitolo
-    II, già presenti.
+    numero, già presenti prima del brief; due underfull `\vbox` (pp. 7 e
+    10), non esaminati.
 - **Discrepanze trovate (bozza della sezione IA rispetto ai record):**
   - «searching for sources»: i record documentano ricerche web per le date
     delle lotterie (brief 01) e per i dati italiani (brief 02); che la
