@@ -957,7 +957,47 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   - «Fatura da Sorte» viene dalla Table 1, non dalla 2.3.
   - Main finding di Naritomi: solo il 21%, come dice il brief; il 25,9% e il
     9,3% restano nel testo.
+  - C3 legge una tabella scritta nel testo come una sola frase: una `\cite`
+    in qualunque riga copre le cifre di tutte le altre. Per le tabelle del
+    capitolo III il controllo riga per riga (o cella per cella) va previsto
+    nel brief 05.
 - **Discrepanze trovate:** nessuna nuova fra 2.3, note e testi.
+- **Correzione del 27/11/2026** (in conversazione, dopo il riepilogo; commit
+  `475ccf2`, solo `sections/02-receipt-lotteries.tex`):
+  - Wilks: la data del sondaggio non c'è. Verificato in
+    `literature/papers/txt/wilks_2019.txt`, sezione «Data and method»
+    (righe 318-326: n = 942, snowball, questionario online, nessuna data) e
+    nel resto del testo: le sole date sono quelle editoriali (ricezione
+    18/7/2018, revisione, download 2019) e quelle del contesto portoghese.
+    Il segnaposto diventa «survey date not reported»; `\placeholder` aperti:
+    zero.
+  - Celle cambiate (nessun fatto tolto o aggiunto, citazioni e pagine
+    uguali): Setting di Naritomi («São Paulo state, Brazil; Nota Fiscal
+    Paulista, whole programme (rebates, lottery prizes, complaints)») e sua
+    Data and method («Administrative tax returns of firms in a single state,
+    2004 to 2011 (p. 3046); retail vs wholesale, before and after»); Setting
+    di Wan («Beijing and Tianjin, China; lottery receipt system») e Data and
+    method («Panel of 37 districts, 1998 to 2003 (pp. 615-617); regression
+    on observational data; adoption varies mainly between the two cities»);
+    Setting della Slovacchia («Slovakia, national receipt lottery») e Data
+    and method («Estimate of the Slovak authorities, not a study:
+    extrapolation from the last quarter of 2013 in restaurants and retail
+    (p. 16)»); Setting di Wilks («Portugal, Fatura da Sorte; survey date not
+    reported»); Setting di Burger e Schoeman («Six EU lotteries») e Data and
+    method («Descriptive comparison of the Commission's VAT gap figures
+    before and after each start, country by country; no tests, no countries
+    without a lottery»). «Panel» viene da «observational panel data» della
+    versione precedente.
+  - Larghezze delle colonne da 2,1/2,7/2,9/2,1/3,5 cm a 2,0/2,4/3,6/1,9/3,4
+    cm (totale invariato, 13,3 cm); corpo `\small`, margini e interlinea
+    invariati.
+  - Spazio: la tabella sta in cima a p. 12 della numerazione (p. 16 del
+    PDF), circa quattro quinti della pagina, e sotto seguono due righe di
+    testo. Compilata con il `main.tex` di lavoro (sezione IA commentata, non
+    toccato né committato): con la sezione IA attiva la pagina può
+    spostarsi.
+  - `check_thesis.py --tutto` VERDE, solo gli avvisi già noti (data della
+    Table 1, «robust»); nessun avviso C4 sulle celle; nessun overfull box.
 
 ## 5. Convenzioni
 
