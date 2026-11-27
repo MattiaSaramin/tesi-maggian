@@ -879,6 +879,86 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   nel README la relatrice è «Prof. Valeria Maggian» (non più come nel
   frontespizio) e la riga su Overleaf in «Building the PDF» è tolta.
 
+### Brief 04c — Tabella e sintesi nella sezione 2.3
+
+- **Data:** 2026-11-27.
+- **Brief:** `docs/briefs/brief_04c_tabella_2_3.md` (committato con questo
+  record).
+- **Origine:** commento ricorrente di chi ha letto i capitoli I e II il
+  27/11/2026 (discutere di più i risultati, tabelle e grafici di confronto).
+  Mattia ha deciso di accoglierlo solo con una tabella e un paragrafo di
+  sintesi nella 2.3; niente figure, capitoli III e IV non toccati.
+- **Numerazione:** brief 04c, fuori serie come il 04b. Il capitolo III resta
+  al brief 05.
+- **Commit:** `b7ddbd7` (solo `sections/02-receipt-lotteries.tex`, annullabile
+  da solo); questo record con il brief. Nessun push.
+- **Prodotto:**
+  - Table 2 (`tab:evidence`), float `[!htb]` dopo il primo capoverso della
+    2.3: cinque colonne `p{}` (`booktabs`, `\small`), righe Naritomi, Wan,
+    Slovacchia (da `fooken2015`), Wilks, Burger e Schoeman; riga `\source`
+    con la compilazione dell'autore e gli studi lasciati fuori (Mattos et al.
+    attraverso Fenochietto e Benítez; Fenochietto e Benítez e il report della
+    Commissione come rassegne e valutazioni).
+  - Rimando: frase nuova all'inizio del primo capoverso («Table~\ref{tab:evidence}
+    summarises the studies discussed in this section.»). Nessun'altra frase
+    esistente toccata.
+  - Paragrafo di sintesi (145 parole senza le citazioni) prima dell'ultimo
+    paragrafo della 2.3, passato con la skill humanizer (nessuna modifica).
+  - Sezione sull'IA: il brief non cambia come si usa l'IA;
+    `sections/00-ai-use.tex` non toccato. `README.md` e indice (§2) invariati.
+- **Pagine citate** (brief §4.2; tutte uguali a quelle della 2.3 per la
+  stessa affermazione):
+
+  | Affermazione | Chiave | Pagina | Dove |
+  |---|---|---|---|
+  | +21% del fatturato dichiarato nel retail in quattro anni | `naritomi2019` | pp. 3033-3034 | tabella, paragrafo |
+  | programma con rimborsi, premi e reclami | `naritomi2019` | pp. 3033-3034 | paragrafo |
+  | periodo dei dati, 2004-2011 | `naritomi2019` | p. 3046 | tabella (fatto nuovo, vedi sotto) |
+  | 37 distretti, 1998-2003; almeno 17,1%; nessun effetto sul gettito totale | `wan2010` | pp. 615-617 | tabella, paragrafo |
+  | stima slovacca: ultimo trimestre 2013, 8 milioni contro 1,6, giudicata modesta | `fooken2015` | p. 16 | tabella, paragrafo |
+  | 931 consumatori, campione autoselezionato, premio al 6,4% | `wilks2019` | nessuna (PDF senza numeri di pagina) | tabella, paragrafo |
+  | confronto descrittivo, gap più bassi «possibly not always» | `burger2021` | nessuna, come nella 2.3 | tabella, paragrafo |
+  | Mattos et al. noto attraverso Fenochietto e Benítez | `fenochietto2021` | p. 15 | `\source` |
+
+  «Close to one between two cities» (Wan) è un'osservazione della nota, non
+  di Wan: senza citazione, come nella 2.3.
+- **Controlli:**
+  - Prova di C3 (brief §4.1): una riga di prova con «1998» e nessuna
+    `\cite` dentro la tabella non è stata segnalata. Il sensore divide in
+    frasi solo su punto, riga vuota o comando d'ambiente: le righe della
+    tabella diventano una frase sola e la `\cite` della riga di Naritomi
+    copre la cifra. Sensore non modificato; riga tolta. Controllo a mano:
+    ogni cella con una cifra ha la sua citazione nella stessa cella
+    (Setting di Naritomi e Wan, Data and method di Slovacchia e Wilks, tutte
+    le Main finding con cifre); le celle di Burger e Schoeman non hanno
+    cifre.
+  - C4: nessun avviso nuovo (resta solo «robust»); intervalli scritti «to»
+    nelle celle, trattini solo dentro le opzioni di `\citep`, che C4 toglie.
+  - Compilazione: nessun overfull box nel log. Table 2 su una pagina intera,
+    p. 13 della numerazione (p. 17 del PDF), compilata con il `main.tex` di
+    lavoro di Mattia (sezione IA commentata, modifica non committata e non
+    toccata): con `main.tex` di HEAD la pagina può spostarsi. La riga
+    `\source` arriva vicina al numero di pagina, senza sovrapporsi.
+  - `python scripts/check_thesis.py --tutto` VERDE: C1, C2, C6 OK; C3 e C4
+    con i soli avvisi già noti; 28 pagine, 1 `\placeholder` aperto (quello
+    della tabella; la sezione IA era esclusa dalla compilazione).
+- **Segnaposto:** cella Setting di Wilks, `\placeholder{survey period}`: né
+  la nota né il testo danno il periodo del sondaggio (il testo ha solo le
+  date di ricezione e revisione dell'articolo, 2018).
+- **Scelte e limiti:**
+  - Naritomi, periodo dei dati: non è nella 2.3 né nella nota. La nota
+    indica la sezione II per il programma; nella sezione II del testo
+    (`literature/papers/txt/`) i dati delle imprese vanno da gennaio 2004 a
+    dicembre 2011, p. 3046. Preso da lì, con la pagina.
+  - Naritomi, «retail vs wholesale, before and after»: dalla nota (p. 3033),
+    come nell'esempio del brief.
+  - Ogni cella con cifre ha la sua citazione, anche dove la riga ne ha già
+    una: più ingombro, ma ogni numero ha la fonte accanto.
+  - «Fatura da Sorte» viene dalla Table 1, non dalla 2.3.
+  - Main finding di Naritomi: solo il 21%, come dice il brief; il 25,9% e il
+    9,3% restano nel testo.
+- **Discrepanze trovate:** nessuna nuova fra 2.3, note e testi.
+
 ## 5. Convenzioni
 
 - **Paper.** PDF in `literature/papers/<primoautore>_<anno>.pdf`; una seconda
