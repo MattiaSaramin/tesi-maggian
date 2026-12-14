@@ -1037,6 +1037,109 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   - `check_thesis.py --tutto` VERDE, solo gli avvisi già noti (data della
     Table 1, «robust»); nessun avviso C4 sulle celle; nessun overfull box.
 
+### Brief 05a — Correzioni della relatrice ai capitoli I e II
+
+- **Data:** 2026-12-14.
+- **Brief:** `docs/briefs/brief_05a_correzioni_relatrice.md` (committato con
+  questo record).
+- **Origine:** mail della relatrice del 14/12/2026 sui capitoli I e II
+  (testo in §2 e in `admin/supervisor.md`): riferimenti mancanti («?») e
+  pagina solo nelle citazioni letterali, come nelle istruzioni del
+  Dipartimento (§3); sul capitolo III, richiesta di un approccio tipo diff in
+  diff, registrata in §2 e lasciata al brief 05.
+- **Numerazione:** brief 05a, fuori serie come il 04b e il 04c. Il capitolo
+  III resta al brief 05.
+- **Commit:** `a4ebd8c` (pagine nelle citazioni, solo
+  `sections/01-vat-evasion.tex` e `sections/02-receipt-lotteries.tex`);
+  `f4ab5ab` (C7 in `scripts/check_thesis.py`, regole in §3 e §5,
+  `CLAUDE.md`, `README.md`, `.gitignore`); `f4b92ec` (relatrice:
+  `admin/supervisor.md` e §2); questo record con il brief. Nessun push.
+- **Causa dei «?»:** il PDF inviato (`904394_tesi_capitoli_I-II.pdf`,
+  1/12/2026) era compilato nella radice senza BibTeX su `web.aux`; le 17
+  citazioni indefinite del suo log erano tutte `\citepweb` (diagnosi del
+  brief §1). Il sorgente era giusto: C2 compila in `build/` con latexmk.
+  Rimedio: regola sul PDF da consegnare (§5, `CLAUDE.md`, `README.md`);
+  `904394_*.pdf` in `.gitignore`.
+- **Prodotto:**
+  - Pagine (brief §3.1), con uno script usa e getta non committato: 79
+    citazioni con pagina nell'opzione prima (26 nel capitolo I, 53 nel II;
+    righe: 26 e 52, perché la riga 68 del capitolo II ne ha due), 5 rimaste
+    nelle citazioni letterali, 74 spostate nei commenti `% <chiave> p. N`.
+    Per chiave (prima = letterali + commenti): allingham1972 2 = 0 + 2;
+    banfi2019 5 = 0 + 5; bazart2011 4 = 1 + 3; fenochietto2021 8 = 0 + 8;
+    fooken2015 17 = 0 + 17; kahneman1979 4 = 1 + 3; naritomi2019 12 = 0 +
+    12; nosenzo2014 4 = 0 + 4; pomeranz2015 4 = 1 + 3; poniatowski2025 13 =
+    2 + 11; wan2010 6 = 0 + 6. Verifica indipendente sul sorgente: le coppie
+    (chiave, pagina) di HEAD coincidono con opzioni rimaste più commenti, e
+    tolte opzioni e commenti nessuna riga cambia. Verifica sul PDF
+    (`pdftotext`, confronto parola per parola con il PDF di prima): le sole
+    differenze sono le pagine tolte, i numeri di pagina e le sillabazioni
+    spostate. Nessuna citazione con pagina negli altri file di `sections/`.
+  - Citazioni letterali tenute con la pagina: `pomeranz2015` p. 2544 (cap.
+    I, riga 16), `bazart2011` pp. 135, 140--141 (riga 112), `kahneman1979`
+    p. 281 (riga 129), `poniatowski2025` p. 53 (cap. II, riga 288),
+    `poniatowski2025` p. 51 (riga 320).
+  - C7 in `scripts/check_thesis.py` (avviso): citazione con «p.» o «pp.»
+    nell'opzione senza un `\enquote` prima di lei nella stessa frase, con la
+    segmentazione di C3; docstring aggiornata.
+  - Regole: aggiunta datata alla regola sui numeri (§3); voci «Pagine nelle
+    citazioni» e «PDF da consegnare» in §5; `CLAUDE.md` (riga sulle pagine,
+    C7, sezione Build senza Overleaf e senza la compilazione nella radice);
+    `README.md` (Building the PDF e riga di C7, in inglese).
+  - `docs/rewrite/LEGGIMI.md` (file non tracciato di Mattia): solo il punto
+    sulle citazioni riportate da Claude, ora senza pagina e con il commento.
+  - Relatrice: `admin/supervisor.md` (Cronologia, Indicazioni, Prossimo
+    contatto) e §2 (vincoli, capitolo III). P1-P12 non toccati.
+  - Sezione sull'IA: il brief non cambia come si usa l'IA;
+    `sections/00-ai-use.tex` non toccato.
+- **Controlli:**
+  - Prova di C7 (§3, detector prima di crederci), con file temporanei in
+    `sections/` poi tolti: `\citep[p.~1]{...}` senza virgolette, 1 avviso;
+    con `\enquote` prima, 0; citazione con pagina prima di un `\enquote`
+    nella stessa frase, 1. Sulle versioni di HEAD dei capitoli I e II, 74
+    avvisi: le stesse 74 citazioni spostate dallo script. Sui file nuovi, 0.
+  - `python scripts/check_thesis.py --tutto` VERDE: C1, C2, C6 OK; C3 e C4
+    con i soli avvisi già noti (stessi di prima della modifica: «Status as
+    of November 2026», «robust»); C7 nessuno; 28 pagine, 0 `\placeholder`.
+  - `build/main.log` senza citazioni o riferimenti indefiniti;
+    `pdftotext build/main.pdf` senza «(?)».
+  - Pagine del PDF (compilato con il `main.tex` di lavoro di Mattia, sezione
+    IA commentata, non toccato né committato; numerazione stampata = pagina
+    del PDF meno 4): Pomeranz p. 2544 a p. 7 del PDF; «last mile» p. 7, senza
+    pagina (vedi sotto); Bazart e Pickhardt e Kahneman e Tversky p. 9;
+    Poniatowski et al. p. 53 a p. 15, p. 51 a p. 17. Nessun'altra citazione
+    nel testo ha la pagina.
+  - Table 1 a p. 12 del PDF (rimandi a pp. 11 e 13), Table 2 a p. 16
+    (rimandi a pp. 15 e 17): stesse pagine di prima della modifica.
+- **Scelte e limiti:**
+  - Regola di §3.1 applicata alla lettera: la citazione deve chiudere o
+    seguire il `\enquote` nella stessa frase. Nel capitolo II, riga 286,
+    `fooken2015` p. 20 sta nella stessa frase di «has never been estimated
+    to date» ma prima della citazione, su un'altra affermazione: pagina
+    spostata nel commento.
+  - C7 è più stretto del brief («frase senza `\enquote`»): guarda se il
+    `\enquote` viene prima della citazione, come la regola di §3.1; così
+    segnala anche il caso di `fooken2015` p. 20. Limite come C3: una tabella
+    scritta nel testo è una frase sola.
+  - File di compilazione nella radice non cancellati (brief §3.3):
+    `main.aux`, `main.bbl`, `main.blg`, `main.log`, `main.out`,
+    `main.synctex.gz`, `main.toc`, `web.aux` (nessun `web.bbl`).
+  - Le modifiche di lavoro di `main.tex`, `README.md` (riga su
+    `docs/rewrite/`) e `admin/deadlines.md` non sono del brief e non sono
+    nei commit; per il commit del `README.md` la riga di Mattia è stata tolta
+    e poi rimessa identica nel file di lavoro.
+- **Discrepanze trovate:**
+  - «last mile» (capitolo I, riga 37) è una citazione letterale senza
+    citazione nella sua frase: la pagina stava nella citazione di fine
+    capoverso (`naritomi2019` pp. 3032--3033), che è una parafrasi ed è
+    passata nel commento. Nel PDF la citazione letterale resta senza pagina,
+    contro le istruzioni del Dipartimento. Nel testo di Naritomi
+    (`literature/papers/txt/naritomi_2019.txt`, riga 96) l'espressione è a
+    p. 3032. Proposta per Mattia, non applicata perché cambia il testo
+    stampato: `\citep[p.~3032]{naritomi2019}` subito dopo «of the VAT».
+  - Il brief conta «26 righe» e «52 righe»: giusto per le righe; le
+    citazioni sono 26 e 53.
+
 ## 5. Convenzioni
 
 - **Paper.** PDF in `literature/papers/<primoautore>_<anno>.pdf`; una seconda
