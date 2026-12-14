@@ -45,6 +45,28 @@ La sua «1.3» è diventata la 1.2 dopo aver tolto la sezione su
 Allingham-Sandmo. Sul modello ad agenti proposto come estensione non si è
 espressa: resta fuori finché Mattia non decide altrimenti.
 
+Testo della mail del 14/12/2026, risposta ai capitoli I e II (da
+`admin/supervisor.md`; il «file allegato» sono le istruzioni del
+Dipartimento per la prova finale):
+
+> ci sono alcune referenze mancanti --> ? e va inserita la pagine del rif.
+> bibliografico solo per citazioni letterali, come indicato nel file
+> allegato. Per il resto va bene.
+>
+> Rispetto all'ultimo capitolo, il paper che cita non è affidabile, dato il
+> giornale in cui è stato pubblicato (non un top journal). Non ho capito cosa
+> vuole fare: nel paper lei cita altri studi che hanno dimostrato gli effetti
+> della lotteria nei paesi che l'hanno implementata. Fare un confronto tra
+> paesi implica un approccio econometrico di tipo ad esempio diff in diff,
+> dato che deve tenere in considerazione il trend del paese. Inoltre il modo
+> in cui è stato introdotto ha un peso (quanto è difficoltoso partecipare dal
+> punto di vista pratico, ad esempio). Di che tipo di dati sta parlando? Ha
+> un VAT gap per anno per paese? Può provare a fare questo esercizio, con
+> tutti i limiti del caso: la scelta di introdurre questo tipo di strumento
+> non è casuale, ad esempio.
+
+Le correzioni formali ai capitoli I e II (pagine, «?») sono nel brief 05a.
+
 ### Capitolo III
 
 Approccio di riferimento: Burger e Schoeman (2021), confronto descrittivo del
@@ -55,6 +77,17 @@ dopo (Italia compresa). Opzione A (più B per l'Italia) di
 `literature/ch3-reference-options.md`, che contiene il ragionamento, le
 alternative scartate e i punti ancora da verificare. Da confermare con la
 relatrice quando riceve i capitoli I e II.
+
+Aggiunta del 14/12/2026 (mail della relatrice, sopra; brief 05a). La
+relatrice non considera affidabile il paper di riferimento, per la rivista
+in cui è pubblicato, e chiede un approccio tipo diff in diff, che tenga conto
+del trend di ciascun paese e del modo in cui la lotteria è stata introdotta
+(per esempio quanto è difficile partecipare in pratica), con i limiti del
+caso (la scelta di adottare la lotteria non è casuale). Burger e Schoeman
+(2021) non è più il riferimento metodologico del capitolo III. La nuova
+impostazione andrà in un'aggiunta alla pre-registrazione (P13 in poi) prima
+di qualunque stima, dopo la conferma della relatrice; P1-P12 restano come
+sono. Brief 05.
 
 ### Pre-registrazione del capitolo III
 
