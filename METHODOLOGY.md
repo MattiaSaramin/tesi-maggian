@@ -1139,6 +1139,31 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
     stampato: `\citep[p.~3032]{naritomi2019}` subito dopo «of the VAT».
   - Il brief conta «26 righe» e «52 righe»: giusto per le righe; le
     citazioni sono 26 e 53.
+- **Correzione del 14/12/2026** (in conversazione, dopo il riepilogo; un
+  commit con `sections/01-vat-evasion.tex`, `admin/supervisor.md` e questo
+  punto):
+  - «last mile» (capitolo I, riga 37): aggiunto `\citep[p.~3032]{naritomi2019}`
+    dopo «of the VAT», prima del punto. Motivo: era una citazione letterale
+    senza pagina (vedi Discrepanze sopra), contro le istruzioni del
+    Dipartimento (§3) e la mail della relatrice del 14/12/2026. Pagina
+    verificata in `literature/papers/txt/naritomi_2019.txt`: la riga 96 sta
+    dopo il piè di pagina «3031» (riga 77) e l'intestazione di p. 3032 dopo
+    il salto pagina (riga 78), prima di quella di p. 3033 (riga 138). Il
+    commento `% naritomi2019 p. 3032` sulla riga precedente resta (riguarda
+    la parafrasi). Nessun'altra parola del testo cambiata.
+  - `admin/supervisor.md`: la mail con i capitoli I e II è del 2/12/2026
+    (data confermata da Mattia), al posto di «Inizio dicembre 2026 (data da
+    verificare)»; in Cronologia la risposta di Mattia del 14/12/2026 (dati
+    sul VAT compliance gap per paese e anno dal Report 2025, proposta di diff
+    in diff con adozione scaglionata e Stati membri senza lotteria come
+    controllo, promemoria sull'accettazione 11-17 dicembre, richiesta di
+    accordo sull'uso dell'IA; PDF corretto non allegato); «Prossimo
+    contatto»: in attesa della conferma della relatrice sull'impostazione
+    del capitolo III.
+  - Controlli: `python scripts/check_thesis.py --tutto` VERDE, C3 e C4 con i
+    soli avvisi già noti, C7 nessuno, 28 pagine, 0 `\placeholder`. Nel PDF
+    (`build/main.pdf`, p. 7): «"last mile" of the VAT (Naritomi, 2019,
+    p. 3032)». Nessuna citazione indefinita nel log, nessun «(?)».
 
 ## 5. Convenzioni
 
