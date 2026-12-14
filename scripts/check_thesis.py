@@ -16,6 +16,11 @@ Controlli (METHODOLOGY §3, brief 00 §5.2):
     C6  se code/ o data/ sono cambiati rispetto a HEAD: rigenera ogni CSV
         in una cartella temporanea e lo confronta con quello in
         data/processed/                                              bloccante
+    C7  pagine nelle citazioni in sections/*.tex: citazione con «p.» o
+        «pp.» nell'opzione senza un \\enquote prima di lei nella stessa
+        frase (stessa segmentazione di C3). La pagina va stampata solo
+        nelle citazioni letterali; nelle altre sta nel commento
+        «% <chiave> p. N» a fine riga (METHODOLOGY §5, brief 05a)    avviso
 
 Codice di uscita: 0 se tutti i controlli bloccanti sono verdi, 1 altrimenti.
 """
@@ -242,6 +247,27 @@ def c4():
     return warnings, len(pats)
 
 
+# --- C7 ----------------------------------------------------------------------
+
+PAGE = re.compile(r"\bpp?\.")
+
+
+def c7():
+    """Citazioni con pagina che non seguono un \\enquote nella stessa frase.
+
+    Le frasi sono quelle di sentences(), quindi i commenti (dove stanno le
+    pagine delle parafrasi) sono già tolti. Limite: una tabella scritta nel
+    testo è una frase sola, e un \\enquote in una cella copre le citazioni
+    delle celle successive."""
+    warnings = []
+    for path in sorted(SECTIONS.glob("*.tex")):
+        for n, sent in sentences(path):
+            for m in CITE.finditer(sent):
+                if m.group(1) and PAGE.search(m.group(1)) and "\\enquote" not in sent[:m.start()]:
+                    warnings.append(f"{rel(path)}:{n}: {m.group(0)} senza \\enquote prima, nella frase")
+    return warnings
+
+
 # --- C6 ----------------------------------------------------------------------
 
 def git_changed(paths):
@@ -381,6 +407,11 @@ def main():
     w4, npat = c4()
     print(f"C4 stile ({npat} voci in blocklist): {'nessun avviso' if not w4 else f'AVVISO, {len(w4)}'}")
     for line in w4:
+        print(f"    {line}")
+
+    w7 = c7()
+    print(f"C7 pagine fuori dalle citazioni letterali: {'nessuna' if not w7 else f'AVVISO, {len(w7)}'}")
+    for line in w7:
         print(f"    {line}")
 
     print(f"C5 riepilogo: {c5(ok2)}")

@@ -103,6 +103,11 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   viene da una fonte citata (con pagina) o da un generatore committato in
   `code/`. I CSV in `data/processed/` e le tabelle generate non si modificano
   a mano. Testo o numero non pronto: `\placeholder{}`.
+  Aggiunta del 14/12/2026 (brief 05a): «fonte citata (con pagina)» resta
+  vero, ma la pagina si trova nel commento `% <chiave> p. N` sulla stessa
+  riga del sorgente; nel testo stampato la pagina compare solo nelle
+  citazioni letterali (istruzioni del Dipartimento, §3; relatrice,
+  14/12/2026). Vedi §5, «Pagine nelle citazioni».
 - **Regola sulle fonti.** Nessuna fonte, chiave, pagina o citazione inventata.
   Ogni affermazione su un paper viene dalla sua nota in `literature/` o dal
   testo in `literature/papers/txt/`. Ogni chiave `\cite` esiste in
@@ -1039,3 +1044,21 @@ Fissata il 24/11/2026 nel brief 01, prima di calcolare qualunque confronto (comm
   `literature/websites-to-add.md`; Mattia la aggiunge in Zotero (tipo «Web
   Page») e in un passaggio successivo il segnaposto diventa citazione. Negli
   URL dentro `\placeholder` i caratteri `%` e `_` vanno scritti `\%` e `\_`.
+- **Pagine nelle citazioni** (istruzioni del Dipartimento, §3; relatrice,
+  14/12/2026; brief 05a). La pagina si stampa solo nelle citazioni
+  letterali: la citazione chiude o segue, nella stessa frase, un
+  `\enquote{...}` con il testo dell'autore, e resta `\citep[p.~N]{chiave}`.
+  In tutte le altre citazioni la pagina non va nell'opzione: va in un
+  commento in fondo alla stessa riga del sorgente, `% <chiave> p. N` (o
+  `pp. N--M`; più citazioni sulla riga separate da `;`), con uno spazio
+  prima del `%` e mai prima di testo che deve stampare. In una riga di
+  tabella che finisce con `\\` il commento va dopo `\\`. Le citazioni dei
+  siti non hanno pagina. C7 di `scripts/check_thesis.py` avvisa se una
+  citazione con pagina non segue un `\enquote` nella stessa frase.
+- **PDF da consegnare** (brief 05a). Un PDF da mandare a chiunque
+  (relatrice, lettori) è solo `build/main.pdf` prodotto da
+  `python scripts/check_thesis.py --tutto` VERDE, copiato con un nome
+  `904394_tesi_<contenuto>.pdf` o `Saramin_tesi_<contenuto>.pdf` (ignorati
+  da git). Mai un PDF compilato nella radice dall'editor: il PDF dei
+  capitoli I e II dell'1/12/2026 era compilato così, senza BibTeX su
+  `web.aux`, e le citazioni dei siti uscivano «?».

@@ -64,18 +64,17 @@ Compiling the thesis and running the checks create files that git ignores
 From the repository root, in PowerShell:
 
 ```powershell
-latexmk -pdf main.tex
-```
-
-The PDF is `main.pdf` in the repository root. To keep the build files in a
-separate folder:
-
-```powershell
 latexmk -pdf -outdir=build main.tex
 ```
 
-The PDF is then `build/main.pdf`. There are two bibliographies, References
-and Websites (package multibib), and latexmk runs BibTeX on both.
+The PDF is `build/main.pdf`. There are two bibliographies, References
+and Websites (package multibib), and latexmk runs BibTeX on both. A build
+that does not run BibTeX on `web.aux` prints the website citations as "?".
+
+A PDF sent to anyone is `build/main.pdf` after
+`python scripts/check_thesis.py --tutto` has passed, copied as
+`904394_tesi_<content>.pdf` or `Saramin_tesi_<content>.pdf` (git ignores
+both).
 
 ## Data and tables
 
@@ -127,6 +126,7 @@ an error if a blocking check fails.
 | C4 | Dashes and the phrases in `scripts/style_blocklist.txt` in `sections/` | warning |
 | C5 | Number of pages and open `\placeholder` items, from the LaTeX log | summary |
 | C6 | Runs each script in `code/` into a temporary folder and compares the output with the committed file | yes |
+| C7 | Citations with a page number that do not follow a quotation (`\enquote`) in the same sentence; the page of a paraphrase goes in a source comment | warning |
 
 The hook in [.claude/hooks/sensori.py](.claude/hooks/sensori.py) runs only
 inside Claude Code. When Claude ends a turn, it runs `check_thesis.py` if

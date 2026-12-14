@@ -90,6 +90,9 @@ straordinaria, a.a. precedente; brief 04). Scrivendo:
   shows», `\citep{key}` a fine frase o paragrafo, `\citep[p.~20]{key}` per le
   citazioni letterali. Note a piè di pagina solo per spiegazioni, mai per i
   riferimenti.
+- Pagina stampata solo nelle citazioni letterali (dopo un `\enquote{...}`);
+  nelle altre la pagina va in un commento a fine riga, `% <chiave> p. N`
+  (METHODOLOGY §5; C7 avvisa).
 - Atti normativi solo nel testo, per articolo e comma, dentro `\act{...}`:
   `\act{Law No.~232 of 11 December 2016, Article~1, paragraph~540}`. Mai in
   bibliografia. Prima di citarne uno, la sua riga in
@@ -107,7 +110,8 @@ straordinaria, a.a. precedente; brief 04). Scrivendo:
   (avviso); C4 lineette e voci di `scripts/style_blocklist.txt` (avviso);
   C5 pagine e `\placeholder` aperti; C6 se `code/` o `data/` sono cambiati,
   rigenera i CSV e le tabelle di `results/` in una cartella temporanea
-  e li confronta con quelli committati. Bloccanti: C1, C2, C6.
+  e li confronta con quelli committati; C7 citazioni con pagina che non
+  seguono un `\enquote` nella stessa frase (avviso). Bloccanti: C1, C2, C6.
 - **A fine turno:** se il diff di `sections/`, `preamble.tex`, `main.tex`,
   `code/` o `data/` è cambiato dall'ultimo verde, partono i controlli; rossi,
   il turno non si chiude (dopo 3 tentativi sullo stesso diff si chiude e
@@ -129,8 +133,12 @@ straordinaria, a.a. precedente; brief 04). Scrivendo:
 
 ## Build
 
-`latexmk -pdf main.tex` (o `-outdir=build`), oppure Overleaf (pdfLaTeX,
-BibTeX).
+`latexmk -pdf -outdir=build main.tex`, o `python scripts/check_thesis.py`
+(C2 compila allo stesso modo). Un PDF da mandare a chiunque è solo
+`build/main.pdf` prodotto da `python scripts/check_thesis.py --tutto` VERDE,
+copiato come `904394_tesi_<contenuto>.pdf` o `Saramin_tesi_<contenuto>.pdf`.
+Mai un PDF compilato nella radice dall'editor: senza BibTeX su `web.aux` le
+citazioni dei siti escono «?» (brief 05a).
 
 ## Lingua
 

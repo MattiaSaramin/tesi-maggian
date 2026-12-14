@@ -14,6 +14,7 @@
 main.pdf
 # Estratti generati per la relatrice (es. Saramin_tesi_capitoli_I-II.pdf)
 Saramin_*.pdf
+904394_*.pdf
 
 # Python
 __pycache__/
